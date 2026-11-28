@@ -15,17 +15,17 @@
     },
     "youtube": {
       "posts_with_numbers": 5,
-      "floor": 24,
+      "floor": 40,
       "formats": {
         "answer": {
           "posts": 5,
-          "median_views": 24,
+          "median_views": 40,
           "best_views": 97,
-          "best_vs_floor": 4.04,
+          "best_vs_floor": 2.42,
           "state": "trial"
         }
       }
     }
   },
-  "at": "2026-11-28T07:57:05Z"
+  "at": "2026-11-28T17:37:11Z"
 }

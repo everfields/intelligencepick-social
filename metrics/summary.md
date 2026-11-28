@@ -1,4 +1,4 @@
-# Social numbers (2026-11-28T07:57:05Z)
+# Social numbers (2026-11-28T17:37:11Z)
 
 A blank is a number the network did not give, never a zero.
 
@@ -13,9 +13,9 @@ A blank is a number the network did not give, never a zero.
 
 ## youtube
 
-- posts with numbers: 5; floor (median of the last 20): 24
-- followers: 0; follows per 1,000 views (7 days): 
+- posts with numbers: 5; floor (median of the last 20): 40
+- followers: 1; follows per 1,000 views (7 days): 4.59
 
 | Format | Posts | Median views | Best | Best ÷ floor | State |
 |---|---|---|---|---|---|
-| answer | 5 | 24 | 97 | 4.04 | trial |
+| answer | 5 | 40 | 97 | 2.42 | trial |
