@@ -1,0 +1,21 @@
+{
+  "id": "2026-W50-answer-skincare-set-carry-on-3-4-oz-youtube",
+  "network": "youtube",
+  "format": "answer",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-answer-skincare-set-carry-on-3-4-oz.mp4",
+    "sha256": "fa4d29a55cd7560c342b88a7d7f1452a663674704d7b512736a86f7ac272e5df",
+    "kind": "video"
+  },
+  "caption": "For air travel, each liquid item must be 3.4 oz (100 ml) or less. Kits sold as travel sets do not always meet airport liquid rules. Claude picks CeraVe; GPT picks The Ordinary The Daily Set. https://1billionmodels.com/beauty-and-personal-care/skin-care-products/skin-care-sets-and-kits?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+  "title": "Can a skincare set go in your carry-on? What Claude and GPT would buy",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-06T00:10:00Z"
+}
