@@ -1,0 +1,21 @@
+{
+  "id": "2026-W50-answer-mattress-trial-100-nights-tiktok",
+  "network": "tiktok",
+  "format": "answer",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-answer-mattress-trial-100-nights.mp4",
+    "sha256": "1cbc6a08ffc569dc936bc495077b189b87a0ae693ac8693d1eb8578c7994df14",
+    "kind": "video"
+  },
+  "caption": "Side sleepers: medium to medium-soft. Back sleepers: medium to medium-firm. Stomach sleepers and heavier sleepers: firm. Claude picks the Ashley Chime Hybrid; GPT picks the Saatva Classic. 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. AI-made video.",
+  "title": "How long should a mattress trial be? What Claude and GPT would buy",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-06T00:05:00Z"
+}
