@@ -1,0 +1,21 @@
+{
+  "id": "2026-W50-answer-dog-gift-box-power-chewer-tiktok",
+  "network": "tiktok",
+  "format": "answer",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-answer-dog-gift-box-power-chewer.mp4",
+    "sha256": "5289433151d8f46723adee3035248d0236caced3ef8d844eaa71384dabdfd9dd",
+    "kind": "video"
+  },
+  "caption": "Pick the set labelled for the dog's weight class. Toys and chews that are too small for a large dog are a choking hazard. Claude picks BARK; GPT picks Bonne et Filou Dog Macarons. 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. AI-made video.",
+  "title": "Will a dog gift box survive a power chewer? What Claude and GPT would give",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-06T00:12:00Z"
+}
