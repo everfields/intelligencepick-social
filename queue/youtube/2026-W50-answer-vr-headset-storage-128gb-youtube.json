@@ -1,0 +1,21 @@
+{
+  "id": "2026-W50-answer-vr-headset-storage-128gb-youtube",
+  "network": "youtube",
+  "format": "answer",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-answer-vr-headset-storage-128gb.mp4",
+    "sha256": "3a1f64517520d6a91904395f3b553d36b7f928f6249898de38f1dfba3077c12c",
+    "kind": "video"
+  },
+  "caption": "Treat 128GB as the minimum for a games library, because storage cannot be expanded on Quest headsets. Modern standalone games are large and there is no card slot. Claude and GPT choose the same product: Meta Quest 3.\nType 1billionmodels.com/standalone-virtual-reality-headsets for every pick and check. https://1billionmodels.com/video-games/virtual-reality-hardware-and-accessories/standalone-virtual-reality-hardware-and-accessories/standalone-virtual-reality-headsets?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+  "title": "How much storage does a VR headset need? The headset Claude and GPT pick",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-06T00:01:00Z"
+}
