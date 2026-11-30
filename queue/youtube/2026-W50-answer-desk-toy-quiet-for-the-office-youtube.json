@@ -1,0 +1,21 @@
+{
+  "id": "2026-W50-answer-desk-toy-quiet-for-the-office-youtube",
+  "network": "youtube",
+  "format": "answer",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-answer-desk-toy-quiet-for-the-office.mp4",
+    "sha256": "a468bb60ef34eb5ab10ef43f94d7b95ef8e8a7f252df937cd2334aeabbd2cb57",
+    "kind": "video"
+  },
+  "caption": "In shared offices, prefer silent toys such as putty, magnets or sand over clicking Newton's cradles. A desk toy that annoys coworkers ends up in a drawer. Claude picks Speks; GPT picks the Antsy Labs Fidget Cube. https://1billionmodels.com/toys-and-games/toys-and-games-activities-and-amusements/executive-desk-toys?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+  "title": "Which desk toy won't annoy your coworkers? What Claude and GPT would give",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-06T00:16:00Z"
+}
