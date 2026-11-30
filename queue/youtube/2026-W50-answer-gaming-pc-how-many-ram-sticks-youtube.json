@@ -1,0 +1,21 @@
+{
+  "id": "2026-W50-answer-gaming-pc-how-many-ram-sticks-youtube",
+  "network": "youtube",
+  "format": "answer",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-answer-gaming-pc-how-many-ram-sticks.mp4",
+    "sha256": "512a48d534e85adda9b4bac42c0d265df8d25718b94b0542201cb41f8dcfe875",
+    "kind": "video"
+  },
+  "caption": "Two memory sticks, not a single one. Single-channel memory noticeably hurts integrated graphics and gaming performance. Claude picks the Lenovo Legion Tower 5; GPT picks the Dell XPS Desktop 8960.\nType 1billionmodels.com/tower-computers for every pick and check. https://1billionmodels.com/electronics/computers-and-accessories/computers-and-tablets/desktop-computers/tower-computers?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+  "title": "How many RAM sticks should a gaming tower have? What Claude and GPT would buy",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-06T00:04:00Z"
+}
