@@ -1,0 +1,21 @@
+{
+  "id": "2026-W50-answer-e-reader-light-for-a-paperwhite-youtube",
+  "network": "youtube",
+  "format": "answer",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-answer-e-reader-light-for-a-paperwhite.mp4",
+    "sha256": "1659d0e84292e7c30181ef1093f0f3d9911b43ba731771351ae01e5a073ebfce",
+    "kind": "video"
+  },
+  "caption": "Only for E Ink readers without a front light, or for paper books. Front-lit readers make an external light unnecessary. Claude picks Glocusent; GPT picks the Mighty Bright XtraFlex2. https://1billionmodels.com/electronics/ebook-readers-and-accessories/ebook-reading-lights?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+  "title": "Does a Kindle Paperwhite need a reading light? What Claude and GPT say",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-06T00:02:00Z"
+}
