@@ -1,0 +1,21 @@
+{
+  "id": "2026-W50-answer-draft-stopper-door-gap-youtube",
+  "network": "youtube",
+  "format": "answer",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-answer-draft-stopper-door-gap.mp4",
+    "sha256": "f36c4ec3074fd159d101f2436a6f4c5c0024a3ca99c60a8cf64dbdf497d107f7",
+    "kind": "video"
+  },
+  "caption": "Measure the gap under the closed door first; slip-on twin guards suit moderate gaps, very small gaps need a thin adhesive strip, and large gaps need a brush or rubber sweep. Claude picks the Twin Draft Guard; GPT picks the Frost King Double Draft Stop. https://1billionmodels.com/home-and-kitchen/home-decor-products/under-door-draft-stoppers?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+  "title": "Door draft stopper: how big is the gap under your door? Claude and GPT pick",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-06T00:19:00Z"
+}
