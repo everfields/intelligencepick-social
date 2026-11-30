@@ -1,0 +1,21 @@
+{
+  "id": "2026-W50-answer-beauty-gift-set-full-size-or-samples-youtube",
+  "network": "youtube",
+  "format": "answer",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-answer-beauty-gift-set-full-size-or-samples.mp4",
+    "sha256": "78d66761ca380cdcb8e1ccdef79ef9f50136d2fd77b80c066ea5d7eabc9e9cd5",
+    "kind": "video"
+  },
+  "caption": "Check the stated volume of each item; 'deluxe' and 'travel' sizes are often a fraction of full size. Claude picks L'Occitane Shea Butter Hand Cream; GPT picks the Sol de Janeiro Bum Bum Jet Set. https://1billionmodels.com/beauty-and-personal-care/beauty-gift-sets?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+  "title": "Beauty gift set: full size or samples? What Claude and GPT would give",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-06T00:11:00Z"
+}
