@@ -1,0 +1,21 @@
+{
+  "id": "2026-W50-answer-first-bass-scale-length-tiktok",
+  "network": "tiktok",
+  "format": "answer",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-answer-first-bass-scale-length.mp4",
+    "sha256": "dcfe757ae2e04382058a2ee60db486f5692b785b27da5a4e3e84e9d307260674",
+    "kind": "video"
+  },
+  "caption": "Passive needs no battery. Active needs a 9V and gives EQ boost and a hotter output. A dead battery silences an active bass. Claude picks the Squier Classic Vibe '60s Precision Bass; GPT picks the Fender Player II Precision Bass. 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. AI-made video.",
+  "title": "What scale length should your first bass be? What Claude and GPT would buy",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-06T00:09:00Z"
+}
