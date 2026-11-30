@@ -1,0 +1,2627 @@
+{
+  "week": "2026-W50",
+  "note": "Fourth YouTube/TikTok batch for 1 Billion Models (D-030), written 2026-11-30. 21 answer Shorts from 21 released, indexable (index, follow; in the sitemap) pages not used in W48 or W49, gift-season and winter categories first. Each pick is marked current in data/fresh/us (Standalone VR Headsets: Claude's check current, GPT's not yet checked; the page names the same product, Meta Quest 3). Every on-screen line is the live page's own words of 2026-11-30, no prices; pick lines use R4's neutral form (\"Claude picks X; GPT picks Y\"), \"same product\" or \"same brand, not the same product\" only where the page says so. Picks by need that the page does not attribute to a model are labelled \"AI pick\". End cards: short path where https://1billionmodels.com/<slug> answers 308 (womens-engagement-rings, standalone-virtual-reality-headsets, tower-computers, mattresses-and-box-springs), else the bare domain. Links carry src=youtube before the UTM tags. No Associates or commission line (D-074: affiliate_tags off). Scene sequences differ from each other and from W49's. earliest from 2026-12-06T00:00Z, one minute apart.",
+  "posts": [
+    {
+      "id": "2026-W50-answer-engagement-ring-how-many-prongs",
+      "format": "answer",
+      "networks": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "How many prongs should an engagement ring have? What Claude and GPT would buy",
+      "caption": "Use four or six prongs for round stones; V-tip prongs to protect princess or marquise points. Exposed corners and pointed ends chip easily. Claude picks Charles & Colvard Forever One; GPT picks the Tiffany & Co. Tiffany® Setting.\nType 1billionmodels.com/womens-engagement-rings for every pick and check. https://1billionmodels.com/clothing-shoes-and-jewelry/womens-fashion/womens-jewelry/womens-wedding-and-engagement-rings/womens-engagement-rings?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+      "earliest": "2026-12-06T00:00:00Z",
+      "page": "https://1billionmodels.com/clothing-shoes-and-jewelry/womens-fashion/womens-jewelry/womens-wedding-and-engagement-rings/womens-engagement-rings",
+      "link": "https://1billionmodels.com/clothing-shoes-and-jewelry/womens-fashion/womens-jewelry/womens-wedding-and-engagement-rings/womens-engagement-rings?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer",
+      "script": "How many prongs should an engagement ring have? / Claude picks Charles and Colvard Forever One; GPT picks the Tiffany Setting. / Every check: one billion models dot com slash womens engagement rings.",
+      "prompts": {
+        "voice": "am_michael",
+        "speed": 1.15,
+        "spec": {
+          "tag": "Women's engagement rings",
+          "fine": "Two AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+          "fineAlways": true,
+          "brand": {
+            "name": "1 Billion Models",
+            "accent_part": "",
+            "site": "1billionmodels.com",
+            "cta": "The full pick: 1billionmodels.com"
+          },
+          "scenes": [
+            {
+              "type": "hook",
+              "kicker": "Buying an engagement ring",
+              "title": "How many prongs should an engagement ring have?",
+              "sub": "Two AI models chose on their own, with no web access.",
+              "say": "How many prongs should an engagement ring have?"
+            },
+            {
+              "type": "compare",
+              "title": "Each model's pick",
+              "wide": true,
+              "items": [
+                {
+                  "price": "Claude",
+                  "name": "Charles & Colvard Forever One",
+                  "line": "Diamond-like brilliance and durability for everyday wear.",
+                  "sound": "Not for: Anyone who wants a natural or lab-grown diamond.",
+                  "tone": "purple",
+                  "say": "Claude picks Charles and Colvard Forever One moissanite."
+                },
+                {
+                  "price": "GPT",
+                  "name": "Tiffany & Co. Tiffany® Setting",
+                  "line": "Its classic six-prong design showcases the diamond beautifully.",
+                  "sound": "Not for: Tight budgets.",
+                  "tone": "purple",
+                  "say": "GPT picks the Tiffany Setting, with six prongs."
+                }
+              ]
+            },
+            {
+              "type": "facts",
+              "title": "Check before you buy",
+              "items": [
+                {
+                  "k": "Prongs for round stones",
+                  "v": "Four or six",
+                  "tone": "green",
+                  "say": "Four or six prongs for round stones."
+                },
+                {
+                  "k": "V-tip prongs",
+                  "v": "To protect princess or marquise points",
+                  "tone": "green",
+                  "say": "V-tip prongs for princess or marquise points."
+                },
+                {
+                  "k": "Setting metal",
+                  "v": "14K or 18K gold, or platinum",
+                  "tone": "green",
+                  "say": "Fourteen or eighteen karat gold, or platinum."
+                },
+                {
+                  "k": "Grading report",
+                  "v": "A GIA or IGI report",
+                  "tone": "green",
+                  "say": "Diamonds: a G I A or I G I report."
+                }
+              ]
+            },
+            {
+              "type": "end",
+              "cta": "Both picks",
+              "title": "Why, and who each ring is not for.",
+              "site": "1billionmodels.com/womens-engagement-rings",
+              "say": "Every check: one billion models dot com slash womens engagement rings."
+            }
+          ]
+        }
+      },
+      "ai": {
+        "generated": false,
+        "realistic": false
+      },
+      "captions": {
+        "tiktok": "Sterling silver prongs bend and wear too quickly to hold a center stone safely. Setting metal: 14K or 18K gold, or platinum; white gold needs periodic rhodium replating. Claude picks Charles & Colvard; GPT picks Tiffany & Co. Every check: 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. AI-made video."
+      }
+    },
+    {
+      "id": "2026-W50-answer-vr-headset-storage-128gb",
+      "format": "answer",
+      "networks": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "How much storage does a VR headset need? The headset Claude and GPT pick",
+      "caption": "Treat 128GB as the minimum for a games library, because storage cannot be expanded on Quest headsets. Modern standalone games are large and there is no card slot. Claude and GPT choose the same product: Meta Quest 3.\nType 1billionmodels.com/standalone-virtual-reality-headsets for every pick and check. https://1billionmodels.com/video-games/virtual-reality-hardware-and-accessories/standalone-virtual-reality-hardware-and-accessories/standalone-virtual-reality-headsets?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+      "earliest": "2026-12-06T00:01:00Z",
+      "page": "https://1billionmodels.com/video-games/virtual-reality-hardware-and-accessories/standalone-virtual-reality-hardware-and-accessories/standalone-virtual-reality-headsets",
+      "link": "https://1billionmodels.com/video-games/virtual-reality-hardware-and-accessories/standalone-virtual-reality-hardware-and-accessories/standalone-virtual-reality-headsets?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer",
+      "script": "How much storage does a VR headset need? / Claude and GPT choose the same product: Meta Quest 3. / The picks by need: one billion models dot com slash standalone virtual reality headsets.",
+      "prompts": {
+        "voice": "am_michael",
+        "speed": 1.15,
+        "spec": {
+          "tag": "Standalone VR headsets",
+          "fine": "Two AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+          "fineAlways": true,
+          "brand": {
+            "name": "1 Billion Models",
+            "accent_part": "",
+            "site": "1billionmodels.com",
+            "cta": "The full pick: 1billionmodels.com"
+          },
+          "scenes": [
+            {
+              "type": "hook",
+              "title": "How much storage does a VR headset need?",
+              "sub": "Two AI models chose on their own, with no web access.",
+              "say": "How much storage does a VR headset need?"
+            },
+            {
+              "type": "verdict",
+              "title": "The same product",
+              "label": "Claude Opus 5.5 and GPT 6.1 Sol",
+              "name": "Meta Quest 3",
+              "why": "Pancake lenses, sharp displays and good color passthrough on the biggest standalone game library, plus PC VR streaming.",
+              "not": "Buyers on a tight budget who would be just as happy with the Quest 3S.",
+              "say": "Claude and GPT choose the same product: Meta Quest 3."
+            },
+            {
+              "type": "facts",
+              "title": "Check before you buy",
+              "items": [
+                {
+                  "k": "Storage",
+                  "v": "128GB as the minimum for a games library",
+                  "tone": "green",
+                  "say": "Treat a hundred and twenty-eight gigabytes as the minimum."
+                },
+                {
+                  "k": "Quest headsets",
+                  "v": "There is no card slot",
+                  "tone": "green",
+                  "say": "There is no card slot."
+                },
+                {
+                  "k": "Lens type",
+                  "v": "Pancake lenses beat Fresnel lenses",
+                  "tone": "green",
+                  "say": "Pancake lenses beat Fresnel."
+                },
+                {
+                  "k": "Per eye",
+                  "v": "Quest 3: 2064x2208. Quest 3S: 1832x1920",
+                  "tone": "green",
+                  "say": "Quest 3 runs higher resolution per eye than the 3S."
+                }
+              ]
+            },
+            {
+              "type": "end",
+              "cta": "Every pick",
+              "title": "Quest 3S, Vision Pro or Galaxy XR: who each one suits.",
+              "sub": "Who each pick is not for, and what to avoid.",
+              "site": "1billionmodels.com/standalone-virtual-reality-headsets",
+              "say": "The picks by need: one billion models dot com slash standalone virtual reality headsets."
+            }
+          ]
+        }
+      },
+      "ai": {
+        "generated": false,
+        "realistic": false
+      },
+      "captions": {
+        "tiktok": "Quest 3 runs 2064x2208 per eye versus 1832x1920 on the Quest 3S; higher matters most for text, video and productivity. Claude and GPT choose the same product: Meta Quest 3. Lowest-cost entry: Meta Quest 3S. 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. AI-made video."
+      }
+    },
+    {
+      "id": "2026-W50-answer-e-reader-light-for-a-paperwhite",
+      "format": "answer",
+      "networks": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Does a Kindle Paperwhite need a reading light? What Claude and GPT say",
+      "caption": "Only for E Ink readers without a front light, or for paper books. Front-lit readers make an external light unnecessary. Claude picks Glocusent; GPT picks the Mighty Bright XtraFlex2. https://1billionmodels.com/electronics/ebook-readers-and-accessories/ebook-reading-lights?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+      "earliest": "2026-12-06T00:02:00Z",
+      "page": "https://1billionmodels.com/electronics/ebook-readers-and-accessories/ebook-reading-lights",
+      "link": "https://1billionmodels.com/electronics/ebook-readers-and-accessories/ebook-reading-lights?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer",
+      "script": "Does a Kindle Paperwhite need a reading light? / Claude picks Glocusent; GPT picks the Mighty Bright XtraFlex2. / Who each is not for: one billion models dot com.",
+      "prompts": {
+        "voice": "am_michael",
+        "speed": 1.15,
+        "spec": {
+          "tag": "eBook reading lights",
+          "fine": "Two AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+          "fineAlways": true,
+          "brand": {
+            "name": "1 Billion Models",
+            "accent_part": "",
+            "site": "1billionmodels.com",
+            "cta": "The full pick: 1billionmodels.com"
+          },
+          "scenes": [
+            {
+              "type": "hook",
+              "kicker": "Buying a reading light",
+              "title": "Does a Kindle Paperwhite need a reading light?",
+              "say": "Does a Kindle Paperwhite need a reading light?"
+            },
+            {
+              "type": "facts",
+              "title": "Check before you buy",
+              "items": [
+                {
+                  "k": "Paperwhite, Kobo Clara or current base Kindle",
+                  "v": "Already light their own screen",
+                  "tone": "green",
+                  "say": "A Paperwhite already lights its own screen."
+                },
+                {
+                  "k": "Front-lit readers",
+                  "v": "Make an external light unnecessary",
+                  "tone": "green",
+                  "say": "Front-lit readers make a light unnecessary."
+                },
+                {
+                  "k": "Colour temperature",
+                  "v": "Amber or warm setting",
+                  "tone": "green",
+                  "say": "For an unlit reader: an amber or warm setting."
+                },
+                {
+                  "k": "Glare angle",
+                  "v": "From the side or above",
+                  "tone": "green",
+                  "say": "Light from the side or above."
+                }
+              ]
+            },
+            {
+              "type": "facts",
+              "title": "Each pick, for unlit readers and paper books",
+              "items": [
+                {
+                  "k": "Claude Opus 5.5",
+                  "v": "Glocusent",
+                  "tone": "purple",
+                  "say": "Claude picks Glocusent."
+                },
+                {
+                  "k": "GPT 6.1 Sol",
+                  "v": "Mighty Bright XtraFlex2",
+                  "tone": "purple",
+                  "say": "GPT picks the Mighty Bright XtraFlex2."
+                },
+                {
+                  "k": "Clip-on book light",
+                  "v": "Vekkia",
+                  "tone": "purple",
+                  "say": "Clip-on: Vekkia."
+                },
+                {
+                  "k": "What to avoid",
+                  "v": "Cool white-only lights for bedtime reading",
+                  "tone": "red",
+                  "say": "Skip cool white-only lights at bedtime."
+                }
+              ]
+            },
+            {
+              "type": "end",
+              "cta": "Both picks",
+              "title": "Who each light is not for.",
+              "site": "1billionmodels.com",
+              "say": "Who each is not for: one billion models dot com."
+            }
+          ]
+        }
+      },
+      "ai": {
+        "generated": false,
+        "realistic": false
+      },
+      "captions": {
+        "tiktok": "Warm light is easier to read by at night and less disruptive to a partner. Direct light on a glossy surface causes hotspots. Claude picks Glocusent; GPT picks the Mighty Bright XtraFlex2; clip-on book light: Vekkia. 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. AI-made video."
+      }
+    },
+    {
+      "id": "2026-W50-answer-nutcracker-can-it-crack-nuts",
+      "format": "answer",
+      "networks": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Can a Christmas nutcracker actually crack nuts? What Claude and GPT would buy",
+      "caption": "Treat painted collector nutcrackers as decorative only. Forcing hard nuts can crack the jaw lever and chip the paint. Claude picks Steinbach; GPT picks Kurt Adler Hollywood Nutcrackers. https://1billionmodels.com/home-and-kitchen/seasonal-decor/christmas-nutcrackers?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+      "earliest": "2026-12-06T00:03:00Z",
+      "page": "https://1billionmodels.com/home-and-kitchen/seasonal-decor/christmas-nutcrackers",
+      "link": "https://1billionmodels.com/home-and-kitchen/seasonal-decor/christmas-nutcrackers?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer",
+      "script": "Can a Christmas nutcracker actually crack nuts? / Claude picks Steinbach; GPT picks Kurt Adler Hollywood Nutcrackers. / Both picks: one billion models dot com.",
+      "prompts": {
+        "voice": "am_michael",
+        "speed": 1.15,
+        "spec": {
+          "tag": "Christmas nutcrackers",
+          "fine": "Two AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+          "fineAlways": true,
+          "brand": {
+            "name": "1 Billion Models",
+            "accent_part": "",
+            "site": "1billionmodels.com",
+            "cta": "The full pick: 1billionmodels.com"
+          },
+          "scenes": [
+            {
+              "type": "hook",
+              "title": "Can a Christmas nutcracker actually crack nuts?",
+              "say": "Can a Christmas nutcracker actually crack nuts?"
+            },
+            {
+              "type": "compare",
+              "title": "Each model's pick",
+              "wide": true,
+              "items": [
+                {
+                  "price": "Claude",
+                  "name": "Steinbach",
+                  "line": "Hand-turned, hand-painted nutcrackers from Germany's Erzgebirge woodcraft tradition.",
+                  "sound": "Not for: Buyers who … actually want to crack nuts.",
+                  "tone": "purple",
+                  "say": "Claude picks Steinbach."
+                },
+                {
+                  "price": "GPT",
+                  "name": "Kurt Adler Hollywood Nutcrackers",
+                  "line": "Whimsical designs and elaborate detailing.",
+                  "sound": "Not for: Anyone seeking a functional nutcracker.",
+                  "tone": "purple",
+                  "say": "GPT picks Kurt Adler Hollywood Nutcrackers."
+                }
+              ]
+            },
+            {
+              "type": "verdict",
+              "title": "Alternative German heirloom maker",
+              "label": "AI pick · alternative German heirloom maker",
+              "name": "Christian Ulbricht",
+              "why": "Another family Erzgebirge workshop, with a wide range of character and traditional designs.",
+              "not": "Shoppers who want a matching set of identical soldiers.",
+              "say": "Another German heirloom maker: Christian Ulbricht."
+            },
+            {
+              "type": "facts",
+              "title": "Check before you buy",
+              "items": [
+                {
+                  "k": "Painted collector nutcrackers",
+                  "v": "Decorative only",
+                  "tone": "green",
+                  "say": "Painted collector pieces are decorative only."
+                },
+                {
+                  "k": "Forcing hard nuts",
+                  "v": "Can crack the jaw lever and chip the paint",
+                  "tone": "red",
+                  "say": "Hard nuts can crack the jaw."
+                },
+                {
+                  "k": "Heirloom pieces",
+                  "v": "Hand-turned wood made in Germany",
+                  "tone": "green",
+                  "say": "Heirlooms: hand-turned in Germany."
+                },
+                {
+                  "k": "Height for placement",
+                  "v": "Check the stated height against the mantel",
+                  "tone": "green",
+                  "say": "Check the height against your mantel."
+                }
+              ]
+            },
+            {
+              "type": "end",
+              "cta": "Both picks",
+              "title": "Heirloom or mantel décor?",
+              "sub": "Who each pick is not for, and what to avoid.",
+              "site": "1billionmodels.com",
+              "say": "Both picks: one billion models dot com."
+            }
+          ]
+        }
+      },
+      "ai": {
+        "generated": false,
+        "realistic": false
+      },
+      "captions": {
+        "tiktok": "Look for hand-turned wood made in Germany (Erzgebirge) for heirloom pieces; mass-market pieces are usually moulded or machine-made. Avoid listings that claim German origin without naming a maker. Claude picks Steinbach; GPT picks Kurt Adler. 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. AI-made video."
+      }
+    },
+    {
+      "id": "2026-W50-answer-gaming-pc-how-many-ram-sticks",
+      "format": "answer",
+      "networks": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "How many RAM sticks should a gaming tower have? What Claude and GPT would buy",
+      "caption": "Two memory sticks, not a single one. Single-channel memory noticeably hurts integrated graphics and gaming performance. Claude picks the Lenovo Legion Tower 5; GPT picks the Dell XPS Desktop 8960.\nType 1billionmodels.com/tower-computers for every pick and check. https://1billionmodels.com/electronics/computers-and-accessories/computers-and-tablets/desktop-computers/tower-computers?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+      "earliest": "2026-12-06T00:04:00Z",
+      "page": "https://1billionmodels.com/electronics/computers-and-accessories/computers-and-tablets/desktop-computers/tower-computers",
+      "link": "https://1billionmodels.com/electronics/computers-and-accessories/computers-and-tablets/desktop-computers/tower-computers?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer",
+      "script": "How many RAM sticks should a gaming tower have? / Claude picks the Lenovo Legion Tower 5; GPT picks the Dell XPS Desktop 8960. / Every check: one billion models dot com slash tower computers.",
+      "prompts": {
+        "voice": "am_michael",
+        "speed": 1.15,
+        "spec": {
+          "tag": "Tower computers",
+          "fine": "Two AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+          "fineAlways": true,
+          "brand": {
+            "name": "1 Billion Models",
+            "accent_part": "",
+            "site": "1billionmodels.com",
+            "cta": "The full pick: 1billionmodels.com"
+          },
+          "scenes": [
+            {
+              "type": "hook",
+              "kicker": "Buying a desktop PC",
+              "title": "How many RAM sticks should a gaming tower have?",
+              "sub": "Two AI models chose on their own, with no web access.",
+              "say": "How many RAM sticks should a gaming tower have?"
+            },
+            {
+              "type": "facts",
+              "title": "Check before you buy",
+              "items": [
+                {
+                  "k": "Dual-channel RAM: two memory sticks",
+                  "v": "Not a single one",
+                  "tone": "green",
+                  "say": "Two memory sticks, not one."
+                },
+                {
+                  "k": "Standard components",
+                  "v": "ATX or micro-ATX",
+                  "tone": "green",
+                  "say": "A standard A T X board."
+                },
+                {
+                  "k": "PSU headroom: the wattage should",
+                  "v": "Cover a future GPU upgrade",
+                  "tone": "green",
+                  "say": "A power supply with room for a future GPU."
+                },
+                {
+                  "k": "Airflow",
+                  "v": "Mesh or vented front panel",
+                  "tone": "green",
+                  "say": "A mesh or vented front."
+                }
+              ]
+            },
+            {
+              "type": "verdict",
+              "title": "Claude's pick",
+              "label": "Claude Opus 5.5 · AI pick",
+              "name": "Lenovo Legion Tower 5",
+              "why": "A prebuilt gaming tower that pairs a dedicated GPU with good airflow and largely standard internals, so you can upgrade it later.",
+              "not": "Office-only users who will never use a dedicated graphics card.",
+              "say": "Claude picks the Lenovo Legion Tower 5."
+            },
+            {
+              "type": "verdict",
+              "title": "GPT's pick",
+              "label": "GPT 6.1 Sol · AI pick",
+              "name": "Dell XPS Desktop 8960",
+              "why": "A versatile tower offering strong performance, ample connectivity, and storage expansion for everyday productivity and creative work.",
+              "not": "Those wanting a compact desktop or extensive aftermarket component upgrades.",
+              "say": "GPT picks the Dell XPS Desktop 8960."
+            },
+            {
+              "type": "end",
+              "cta": "Every check",
+              "title": "Pick the GPU for your monitor's resolution, then the CPU.",
+              "site": "1billionmodels.com/tower-computers",
+              "say": "Every check: one billion models dot com slash tower computers."
+            }
+          ]
+        }
+      },
+      "ai": {
+        "generated": false,
+        "realistic": false
+      },
+      "captions": {
+        "tiktok": "A weak power supply is the most common upgrade blocker in prebuilts. Closed front panels make modern GPUs throttle. Claude picks the Lenovo Legion Tower 5; GPT picks the Dell XPS Desktop 8960. 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. AI-made video."
+      }
+    },
+    {
+      "id": "2026-W50-answer-mattress-trial-100-nights",
+      "format": "answer",
+      "networks": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "How long should a mattress trial be? What Claude and GPT would buy",
+      "caption": "Prefer a home trial of at least 100 nights and a written warranty that defines the sag depth it covers. Claude picks the Signature Design by Ashley Chime Hybrid; GPT picks the Saatva Classic.\nType 1billionmodels.com/mattresses-and-box-springs for every pick and check. https://1billionmodels.com/home-and-kitchen/furniture/bedroom-furniture/mattresses-and-box-springs?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+      "earliest": "2026-12-06T00:05:00Z",
+      "page": "https://1billionmodels.com/home-and-kitchen/furniture/bedroom-furniture/mattresses-and-box-springs",
+      "link": "https://1billionmodels.com/home-and-kitchen/furniture/bedroom-furniture/mattresses-and-box-springs?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer",
+      "script": "How many nights should a mattress trial be? / Claude picks the Signature Design by Ashley Chime Hybrid; GPT picks the Saatva Classic. / The answer: one billion models dot com slash mattresses and box springs.",
+      "prompts": {
+        "voice": "am_michael",
+        "speed": 1.15,
+        "spec": {
+          "tag": "Mattresses",
+          "fine": "Two AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+          "fineAlways": true,
+          "brand": {
+            "name": "1 Billion Models",
+            "accent_part": "",
+            "site": "1billionmodels.com",
+            "cta": "The full pick: 1billionmodels.com"
+          },
+          "scenes": [
+            {
+              "type": "hook",
+              "title": "How many nights should a mattress trial be?",
+              "sub": "Two AI models chose on their own, with no web access.",
+              "say": "How many nights should a mattress trial be?"
+            },
+            {
+              "type": "facts",
+              "title": "Check before you buy",
+              "items": [
+                {
+                  "k": "Home trial",
+                  "v": "At least 100 nights",
+                  "tone": "green",
+                  "say": "At least a hundred nights."
+                },
+                {
+                  "k": "Written warranty",
+                  "v": "Defines the sag depth it covers",
+                  "tone": "green",
+                  "say": "A warranty that defines the sag depth."
+                },
+                {
+                  "k": "Foam",
+                  "v": "CertiPUR-US",
+                  "tone": "green",
+                  "say": "CertiPUR-US foam."
+                },
+                {
+                  "k": "Avoid mattresses with",
+                  "v": "No stated trial or with vague warranty terms",
+                  "tone": "red",
+                  "say": "Skip any mattress with no stated trial."
+                }
+              ]
+            },
+            {
+              "type": "facts",
+              "title": "Firmness versus sleep position",
+              "items": [
+                {
+                  "k": "Side sleepers",
+                  "v": "Medium to medium-soft",
+                  "tone": "yellow",
+                  "say": "Side: medium to medium-soft."
+                },
+                {
+                  "k": "Back sleepers",
+                  "v": "Medium to medium-firm",
+                  "tone": "yellow",
+                  "say": "Back: medium to medium-firm."
+                },
+                {
+                  "k": "Stomach sleepers and heavier sleepers",
+                  "v": "Firm",
+                  "tone": "yellow",
+                  "say": "Stomach and heavier: firm."
+                },
+                {
+                  "k": "Foam and hybrid mattresses",
+                  "v": "Slats spaced no more than about 3 inches apart",
+                  "tone": "yellow",
+                  "say": "Slats no more than about three inches apart."
+                }
+              ]
+            },
+            {
+              "type": "verdict",
+              "title": "Claude's pick",
+              "label": "Claude Opus 5.5 · AI pick",
+              "name": "Signature Design by Ashley Chime Hybrid",
+              "why": "Pairs pocketed coils with foam comfort layers in a medium-firm feel.",
+              "not": "Side sleepers who want deep pressure relief, and anyone who needs a long home trial.",
+              "say": "Claude picks the Ashley Chime Hybrid."
+            },
+            {
+              "type": "verdict",
+              "title": "GPT's pick",
+              "label": "GPT 6.1 Sol · AI pick",
+              "name": "Saatva Classic",
+              "why": "Its coil-on-coil construction, breathable cover, and choice of firmness levels make it a versatile mattress.",
+              "not": "Shoppers needing maximum motion isolation or a lightweight, easy-to-move mattress.",
+              "say": "GPT picks the Saatva Classic."
+            },
+            {
+              "type": "end",
+              "cta": "Both picks",
+              "title": "Do I need a box spring?",
+              "sub": "Who each pick is not for, and what to avoid.",
+              "site": "1billionmodels.com/mattresses-and-box-springs",
+              "say": "The answer: one billion models dot com slash mattresses and box springs."
+            }
+          ]
+        }
+      },
+      "ai": {
+        "generated": false,
+        "realistic": false
+      },
+      "captions": {
+        "tiktok": "Side sleepers: medium to medium-soft. Back sleepers: medium to medium-firm. Stomach sleepers and heavier sleepers: firm. Claude picks the Ashley Chime Hybrid; GPT picks the Saatva Classic. 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. AI-made video."
+      }
+    },
+    {
+      "id": "2026-W50-answer-game-console-disc-or-digital",
+      "format": "answer",
+      "networks": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Disc or digital: which game console should you buy? What Claude and GPT pick",
+      "caption": "Get a disc-drive model if you buy used, rent or resell games, or already own physical games. Digital-only consoles lock you into digital purchases. Claude picks the Sony PlayStation 5; GPT picks the Nintendo Switch OLED Model. https://1billionmodels.com/electronics/video-game-consoles-and-accessories?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+      "earliest": "2026-12-06T00:06:00Z",
+      "page": "https://1billionmodels.com/electronics/video-game-consoles-and-accessories",
+      "link": "https://1billionmodels.com/electronics/video-game-consoles-and-accessories?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer",
+      "script": "Disc or digital: which game console should you buy? / Claude picks the Sony PlayStation 5; GPT picks the Nintendo Switch OLED Model. / Who each is not for: one billion models dot com.",
+      "prompts": {
+        "voice": "am_michael",
+        "speed": 1.15,
+        "spec": {
+          "tag": "Video game consoles",
+          "fine": "Two AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+          "fineAlways": true,
+          "brand": {
+            "name": "1 Billion Models",
+            "accent_part": "",
+            "site": "1billionmodels.com",
+            "cta": "The full pick: 1billionmodels.com"
+          },
+          "scenes": [
+            {
+              "type": "hook",
+              "kicker": "Buying a game console",
+              "title": "Disc or digital: which game console should you buy?",
+              "say": "Disc or digital: which game console should you buy?"
+            },
+            {
+              "type": "verdict",
+              "title": "Claude's pick",
+              "label": "Claude Opus 5.5 · AI pick",
+              "name": "Sony PlayStation 5",
+              "why": "The broadest mix of big-budget exclusives, multiplatform performance and a large, active library.",
+              "not": "Families who mainly want portable or local co-op play.",
+              "say": "Claude picks the Sony PlayStation 5."
+            },
+            {
+              "type": "verdict",
+              "title": "GPT's pick",
+              "label": "GPT 6.1 Sol · AI pick",
+              "name": "Nintendo Switch OLED Model",
+              "why": "Its vibrant OLED screen, flexible handheld and TV play, and outstanding Nintendo game library make it my pick.",
+              "not": "Players prioritizing 4K graphics or the latest high-performance games.",
+              "say": "GPT picks the Nintendo Switch OLED Model."
+            },
+            {
+              "type": "facts",
+              "title": "Check before you buy",
+              "items": [
+                {
+                  "k": "Disc drive",
+                  "v": "If you buy used, rent or resell games",
+                  "tone": "green",
+                  "say": "A disc drive if you buy used, rent or resell."
+                },
+                {
+                  "k": "Digital-only consoles",
+                  "v": "Lock you into digital purchases",
+                  "tone": "green",
+                  "say": "Digital-only locks you in."
+                },
+                {
+                  "k": "Expansion method",
+                  "v": "M.2 SSD on PS5",
+                  "tone": "green",
+                  "say": "M.2 SSD on PS5."
+                },
+                {
+                  "k": "Online subscription",
+                  "v": "Factor in the paid membership",
+                  "tone": "green",
+                  "say": "Factor in the paid membership."
+                }
+              ]
+            },
+            {
+              "type": "facts",
+              "title": "Picks by need",
+              "items": [
+                {
+                  "k": "Subscription library value",
+                  "v": "Microsoft Xbox Series X",
+                  "tone": "purple",
+                  "say": "Game library value: Xbox Series X."
+                },
+                {
+                  "k": "Lowest-cost entry, digital only",
+                  "v": "Microsoft Xbox Series S",
+                  "tone": "purple",
+                  "say": "Lowest cost, digital only: Series S."
+                },
+                {
+                  "k": "Best graphics on a high-end TV",
+                  "v": "Sony PlayStation 5 Pro",
+                  "tone": "purple",
+                  "say": "High-end TV: PS5 Pro."
+                },
+                {
+                  "k": "PS5 Pro, not for",
+                  "v": "Anyone wanting a disc drive in the box",
+                  "tone": "red",
+                  "say": "Its disc drive is sold separately."
+                }
+              ]
+            },
+            {
+              "type": "end",
+              "cta": "Every pick",
+              "title": "Who each console is not for.",
+              "site": "1billionmodels.com",
+              "say": "Who each is not for: one billion models dot com."
+            }
+          ]
+        }
+      },
+      "ai": {
+        "generated": false,
+        "realistic": false
+      },
+      "captions": {
+        "tiktok": "On the avoid list: assuming any NVMe SSD works in a PS5. It must meet Sony's speed and heatsink requirements. Claude picks the Sony PlayStation 5; GPT picks the Nintendo Switch OLED Model. 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. AI-made video."
+      }
+    },
+    {
+      "id": "2026-W50-answer-switch-2-microsd-express",
+      "format": "answer",
+      "networks": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Which microSD card does a Switch 2 take? Switch 2 or OLED, by Claude and GPT",
+      "caption": "Switch 2 accepts only microSD Express cards. Switch 1 models use standard microSD. Standard microSD cards bought for a Switch 1 cannot expand Switch 2 storage. Claude and GPT choose the same brand, Nintendo, but not the same product: Claude picks the Nintendo Switch 2; GPT picks the Nintendo Switch OLED Model. https://1billionmodels.com/video-games/nintendo-switch-consoles-games-and-accessories/nintendo-switch-consoles?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+      "earliest": "2026-12-06T00:07:00Z",
+      "page": "https://1billionmodels.com/video-games/nintendo-switch-consoles-games-and-accessories/nintendo-switch-consoles",
+      "link": "https://1billionmodels.com/video-games/nintendo-switch-consoles-games-and-accessories/nintendo-switch-consoles?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer",
+      "script": "Which microSD card does a Switch 2 take? / Claude picks the Nintendo Switch 2; GPT picks the Nintendo Switch OLED Model. / The answer: one billion models dot com.",
+      "prompts": {
+        "voice": "am_michael",
+        "speed": 1.15,
+        "spec": {
+          "tag": "Nintendo Switch consoles",
+          "fine": "Two AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+          "fineAlways": true,
+          "brand": {
+            "name": "1 Billion Models",
+            "accent_part": "",
+            "site": "1billionmodels.com",
+            "cta": "The full pick: 1billionmodels.com"
+          },
+          "scenes": [
+            {
+              "type": "hook",
+              "title": "Which microSD card does a Switch 2 take?",
+              "say": "Which microSD card does a Switch 2 take?"
+            },
+            {
+              "type": "verdict",
+              "title": "Claude's pick",
+              "label": "Claude Opus 5.5 · AI pick",
+              "name": "Nintendo Switch 2",
+              "why": "Nintendo's current console, runs new Switch 2 exclusives, plays most of the original Switch library.",
+              "not": "Buyers who only want a small handheld for the existing Switch library.",
+              "say": "Claude picks the Nintendo Switch 2."
+            },
+            {
+              "type": "verdict",
+              "title": "GPT's pick",
+              "label": "GPT 6.1 Sol · AI pick",
+              "name": "Nintendo Switch OLED Model",
+              "why": "Its vibrant OLED screen, sturdy adjustable stand, and flexible handheld or TV play.",
+              "not": "Players seeking Switch 2 exclusives or a pocket-sized console.",
+              "say": "GPT picks the Switch OLED Model. Same brand, not the same product."
+            },
+            {
+              "type": "facts",
+              "title": "Check before you buy",
+              "items": [
+                {
+                  "k": "Switch 2 storage",
+                  "v": "Only microSD Express cards",
+                  "tone": "green",
+                  "say": "Switch 2 takes only microSD Express."
+                },
+                {
+                  "k": "Switch 1 models",
+                  "v": "Standard microSD",
+                  "tone": "green",
+                  "say": "Switch 1 uses standard microSD."
+                },
+                {
+                  "k": "Switch 2 exclusives",
+                  "v": "Run only on Switch 2",
+                  "tone": "green",
+                  "say": "Switch 2 exclusives run only on Switch 2."
+                },
+                {
+                  "k": "Switch Lite",
+                  "v": "No TV output",
+                  "tone": "green",
+                  "say": "Switch Lite has no TV output."
+                }
+              ]
+            },
+            {
+              "type": "end",
+              "cta": "Every pick",
+              "title": "Will my Switch 1 games work on Switch 2?",
+              "sub": "Who each pick is not for, and what to avoid.",
+              "site": "1billionmodels.com",
+              "say": "The answer: one billion models dot com."
+            }
+          ]
+        }
+      },
+      "ai": {
+        "generated": false,
+        "realistic": false
+      },
+      "captions": {
+        "tiktok": "Switch Lite has no TV output and no detachable controllers. This is the most common regret among Lite buyers who later want couch multiplayer. Claude picks the Nintendo Switch 2; GPT picks the Nintendo Switch OLED Model. 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. AI-made video."
+      }
+    },
+    {
+      "id": "2026-W50-answer-midi-keyboard-how-many-keys",
+      "format": "answer",
+      "networks": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "How many keys does a MIDI keyboard need? What Claude and GPT would buy",
+      "caption": "25 keys is two octaves for sketching and bass lines; 49 keys covers two-handed playing; 61 or 88 keys are for pianists. Claude and GPT choose the same brand, Arturia, but not the same product: Claude picks the Arturia MiniLab 3; GPT picks the Arturia KeyLab Essential 49 mk3. https://1billionmodels.com/musical-instruments/musical-instrument-keyboards-and-midi/midi?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+      "earliest": "2026-12-06T00:08:00Z",
+      "page": "https://1billionmodels.com/musical-instruments/musical-instrument-keyboards-and-midi/midi",
+      "link": "https://1billionmodels.com/musical-instruments/musical-instrument-keyboards-and-midi/midi?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer",
+      "script": "How many keys does a MIDI keyboard need? / Claude picks the Arturia MiniLab 3; GPT picks the Arturia KeyLab Essential 49 mk3. / The answer: one billion models dot com.",
+      "prompts": {
+        "voice": "am_michael",
+        "speed": 1.15,
+        "spec": {
+          "tag": "MIDI controllers",
+          "fine": "Two AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+          "fineAlways": true,
+          "brand": {
+            "name": "1 Billion Models",
+            "accent_part": "",
+            "site": "1billionmodels.com",
+            "cta": "The full pick: 1billionmodels.com"
+          },
+          "scenes": [
+            {
+              "type": "hook",
+              "kicker": "Buying a MIDI keyboard",
+              "title": "How many keys does a MIDI keyboard need?",
+              "sub": "Two AI models chose on their own, with no web access.",
+              "say": "How many keys does a MIDI keyboard need?"
+            },
+            {
+              "type": "facts",
+              "title": "Key count",
+              "items": [
+                {
+                  "k": "25 keys",
+                  "v": "Two octaves for sketching and bass lines",
+                  "tone": "yellow",
+                  "say": "Twenty-five keys: two octaves, for sketching."
+                },
+                {
+                  "k": "49 keys",
+                  "v": "Covers two-handed playing",
+                  "tone": "yellow",
+                  "say": "Forty-nine covers two-handed playing."
+                },
+                {
+                  "k": "61 or 88 keys",
+                  "v": "For pianists",
+                  "tone": "yellow",
+                  "say": "Sixty-one or eighty-eight: for pianists."
+                },
+                {
+                  "k": "Key count also sets",
+                  "v": "How much desk space the controller takes",
+                  "tone": "yellow",
+                  "say": "And how much desk space it takes."
+                }
+              ]
+            },
+            {
+              "type": "compare",
+              "title": "Each model's pick",
+              "wide": true,
+              "items": [
+                {
+                  "price": "Claude",
+                  "name": "Arturia MiniLab 3",
+                  "line": "A compact 25-key controller with a good feel for its size.",
+                  "sound": "Not for: Pianists who need full-size weighted keys.",
+                  "tone": "purple",
+                  "say": "Claude picks the Arturia MiniLab 3."
+                },
+                {
+                  "price": "GPT",
+                  "name": "Arturia KeyLab Essential 49 mk3",
+                  "line": "A versatile MIDI controller with 49 keys, pads, hands-on controls.",
+                  "sound": "Not for: Players needing weighted piano action.",
+                  "tone": "purple",
+                  "say": "GPT picks the KeyLab Essential 49. Same brand, not the same product."
+                }
+              ]
+            },
+            {
+              "type": "facts",
+              "title": "Picks by need",
+              "items": [
+                {
+                  "k": "49 keys with deep DAW control",
+                  "v": "Novation Launchkey 49 MK4",
+                  "tone": "purple",
+                  "say": "Deep DAW control: Launchkey 49."
+                },
+                {
+                  "k": "Portable beatmaking with pads",
+                  "v": "Akai Professional MPK Mini MK3",
+                  "tone": "purple",
+                  "say": "Beatmaking: MPK Mini."
+                },
+                {
+                  "k": "Simple, cheap full-size keys",
+                  "v": "M-Audio Keystation 49 MK3",
+                  "tone": "purple",
+                  "say": "Cheap full-size keys: Keystation 49."
+                },
+                {
+                  "k": "Old 5-pin MIDI gear to a computer",
+                  "v": "Roland UM-ONE mk2",
+                  "tone": "purple",
+                  "say": "Old MIDI gear: Roland UM-ONE."
+                }
+              ]
+            },
+            {
+              "type": "facts",
+              "title": "Also check",
+              "items": [
+                {
+                  "k": "Class compliance",
+                  "v": "Works without drivers",
+                  "tone": "green",
+                  "say": "Class compliant, no drivers."
+                },
+                {
+                  "k": "Hardware MIDI out",
+                  "v": "5-pin DIN or TRS",
+                  "tone": "green",
+                  "say": "A five-pin or TRS MIDI out."
+                },
+                {
+                  "k": "Expression",
+                  "v": "A sustain pedal jack",
+                  "tone": "green",
+                  "say": "A sustain pedal jack."
+                },
+                {
+                  "k": "Aftertouch",
+                  "v": "Rare on budget boards",
+                  "tone": "green",
+                  "say": "Aftertouch is rare on budget boards."
+                }
+              ]
+            },
+            {
+              "type": "end",
+              "cta": "Every pick",
+              "title": "Does a MIDI controller make sound by itself?",
+              "site": "1billionmodels.com",
+              "say": "The answer: one billion models dot com."
+            }
+          ]
+        }
+      },
+      "ai": {
+        "generated": false,
+        "realistic": false
+      },
+      "captions": {
+        "tiktok": "Does a MIDI controller make sound by itself? No. It sends note data to a computer, tablet or hardware synth, and that device makes the sound. Claude picks the Arturia MiniLab 3; GPT picks the Arturia KeyLab Essential 49 mk3. 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. AI-made video."
+      }
+    },
+    {
+      "id": "2026-W50-answer-first-bass-scale-length",
+      "format": "answer",
+      "networks": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "What scale length should your first bass be? What Claude and GPT would buy",
+      "caption": "34 inches is standard long scale. 30 inches is short scale. 35 inches is common on 5-strings for a tighter low B. Start on 4 strings unless your music regularly needs notes below low E. Claude picks the Squier Classic Vibe '60s Precision Bass; GPT picks the Fender Player II Precision Bass. https://1billionmodels.com/musical-instruments/bass-guitars?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+      "earliest": "2026-12-06T00:09:00Z",
+      "page": "https://1billionmodels.com/musical-instruments/bass-guitars",
+      "link": "https://1billionmodels.com/musical-instruments/bass-guitars?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer",
+      "script": "What scale length should your first bass be? / Claude picks the Squier Classic Vibe '60s Precision Bass; GPT picks the Fender Player II Precision Bass. / Both picks: one billion models dot com.",
+      "prompts": {
+        "voice": "am_michael",
+        "speed": 1.15,
+        "spec": {
+          "tag": "Bass guitars",
+          "fine": "Two AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+          "fineAlways": true,
+          "brand": {
+            "name": "1 Billion Models",
+            "accent_part": "",
+            "site": "1billionmodels.com",
+            "cta": "The full pick: 1billionmodels.com"
+          },
+          "scenes": [
+            {
+              "type": "hook",
+              "title": "What scale length should your first bass be?",
+              "sub": "Two AI models chose on their own, with no web access.",
+              "say": "What scale length should your first bass be?"
+            },
+            {
+              "type": "facts",
+              "title": "Scale length",
+              "items": [
+                {
+                  "k": "34 inches",
+                  "v": "Standard long scale",
+                  "tone": "yellow",
+                  "say": "Thirty-four inches is standard long scale."
+                },
+                {
+                  "k": "30 inches",
+                  "v": "Short scale",
+                  "tone": "yellow",
+                  "say": "Thirty inches is short scale."
+                },
+                {
+                  "k": "35 inches",
+                  "v": "Common on 5-strings",
+                  "tone": "yellow",
+                  "say": "Thirty-five is common on five-strings."
+                },
+                {
+                  "k": "String count",
+                  "v": "Start on 4 strings",
+                  "tone": "yellow",
+                  "say": "Start on four strings."
+                }
+              ]
+            },
+            {
+              "type": "facts",
+              "title": "Picks by need",
+              "items": [
+                {
+                  "k": "Light, slim-necked first bass",
+                  "v": "Yamaha TRBX174",
+                  "tone": "purple",
+                  "say": "Light and slim: Yamaha TRBX174."
+                },
+                {
+                  "k": "Short scale for small hands or kids",
+                  "v": "Ibanez GSRM20 Mikro",
+                  "tone": "purple",
+                  "say": "Small hands: Ibanez Mikro."
+                },
+                {
+                  "k": "Modern active punch",
+                  "v": "Sterling by Music Man StingRay Ray4",
+                  "tone": "purple",
+                  "say": "Active punch: StingRay Ray4."
+                },
+                {
+                  "k": "Jazz Bass tone and feel",
+                  "v": "Squier Classic Vibe '70s Jazz Bass",
+                  "tone": "purple",
+                  "say": "Jazz Bass: Squier Classic Vibe seventies."
+                }
+              ]
+            },
+            {
+              "type": "facts",
+              "title": "Pickup layout",
+              "items": [
+                {
+                  "k": "P",
+                  "v": "Thump and simplicity",
+                  "tone": "green",
+                  "say": "P: thump and simplicity."
+                },
+                {
+                  "k": "J",
+                  "v": "Growl and articulation",
+                  "tone": "green",
+                  "say": "J: growl and articulation."
+                },
+                {
+                  "k": "PJ",
+                  "v": "Both",
+                  "tone": "green",
+                  "say": "P J: both."
+                },
+                {
+                  "k": "Humbucker/active",
+                  "v": "Modern punch",
+                  "tone": "green",
+                  "say": "Active: modern punch."
+                }
+              ]
+            },
+            {
+              "type": "compare",
+              "title": "Each model's pick",
+              "wide": true,
+              "items": [
+                {
+                  "price": "Claude",
+                  "name": "Squier Classic Vibe '60s Precision Bass",
+                  "line": "A simple, punchy passive P-bass with a vintage-style neck.",
+                  "sound": "Not for: Players who want a slim, fast neck.",
+                  "tone": "purple",
+                  "say": "Claude picks the Squier Classic Vibe sixties Precision Bass."
+                },
+                {
+                  "price": "GPT",
+                  "name": "Fender Player II Precision Bass",
+                  "line": "Its punchy split-coil tone, straightforward controls, and comfortable neck.",
+                  "sound": "Not for: Players needing five-string range.",
+                  "tone": "purple",
+                  "say": "GPT picks the Fender Player Two Precision Bass."
+                }
+              ]
+            },
+            {
+              "type": "end",
+              "cta": "Both picks",
+              "title": "Who each bass is not for.",
+              "sub": "Who each pick is not for, and what to avoid.",
+              "site": "1billionmodels.com",
+              "say": "Both picks: one billion models dot com."
+            }
+          ]
+        }
+      },
+      "ai": {
+        "generated": false,
+        "realistic": false
+      },
+      "captions": {
+        "tiktok": "Passive needs no battery. Active needs a 9V and gives EQ boost and a hotter output. A dead battery silences an active bass. Claude picks the Squier Classic Vibe '60s Precision Bass; GPT picks the Fender Player II Precision Bass. 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. AI-made video."
+      }
+    },
+    {
+      "id": "2026-W50-answer-skincare-set-carry-on-3-4-oz",
+      "format": "answer",
+      "networks": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Can a skincare set go in your carry-on? What Claude and GPT would buy",
+      "caption": "For air travel, each liquid item must be 3.4 oz (100 ml) or less. Kits sold as travel sets do not always meet airport liquid rules. Claude picks CeraVe; GPT picks The Ordinary The Daily Set. https://1billionmodels.com/beauty-and-personal-care/skin-care-products/skin-care-sets-and-kits?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+      "earliest": "2026-12-06T00:10:00Z",
+      "page": "https://1billionmodels.com/beauty-and-personal-care/skin-care-products/skin-care-sets-and-kits",
+      "link": "https://1billionmodels.com/beauty-and-personal-care/skin-care-products/skin-care-sets-and-kits?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer",
+      "script": "Can a skincare set go in your carry-on? / Claude picks CeraVe; GPT picks The Ordinary The Daily Set. / Every check: one billion models dot com.",
+      "prompts": {
+        "voice": "am_michael",
+        "speed": 1.15,
+        "spec": {
+          "tag": "Skin care sets",
+          "fine": "Two AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+          "fineAlways": true,
+          "brand": {
+            "name": "1 Billion Models",
+            "accent_part": "",
+            "site": "1billionmodels.com",
+            "cta": "The full pick: 1billionmodels.com"
+          },
+          "scenes": [
+            {
+              "type": "hook",
+              "kicker": "Buying a skincare set",
+              "title": "Can a skincare set go in your carry-on?",
+              "say": "Can a skincare set go in your carry-on?"
+            },
+            {
+              "type": "facts",
+              "title": "Check before you buy",
+              "items": [
+                {
+                  "k": "Each liquid item, for air travel",
+                  "v": "3.4 oz (100 ml) or less",
+                  "tone": "green",
+                  "say": "Each liquid three point four ounces or less."
+                },
+                {
+                  "k": "Kits sold as travel sets",
+                  "v": "Do not always meet airport liquid rules",
+                  "tone": "green",
+                  "say": "Travel sets do not always meet airport rules."
+                },
+                {
+                  "k": "Full size versus minis",
+                  "v": "Compare the volume of each item",
+                  "tone": "green",
+                  "say": "Compare each item with full size."
+                },
+                {
+                  "k": "Active stacking: avoid kits with",
+                  "v": "A retinoid and a strong acid exfoliant",
+                  "tone": "red",
+                  "say": "Not a retinoid and a strong acid together."
+                }
+              ]
+            },
+            {
+              "type": "verdict",
+              "title": "Very sensitive skin",
+              "label": "AI pick · very sensitive skin",
+              "name": "Cetaphil",
+              "why": "Mild, low-irritation cleansers and moisturisers that are low risk as a gift for someone whose skin you do not know.",
+              "not": "Anyone wanting targeted treatments for acne, pigmentation or ageing.",
+              "say": "For very sensitive skin: Cetaphil."
+            },
+            {
+              "type": "compare",
+              "title": "Each model's pick",
+              "wide": true,
+              "items": [
+                {
+                  "price": "Claude",
+                  "name": "CeraVe",
+                  "line": "Gentle cleansers and ceramide moisturisers that suit most skin types.",
+                  "sound": "Not for: People who want potent actives.",
+                  "tone": "purple",
+                  "say": "Claude picks CeraVe."
+                },
+                {
+                  "price": "GPT",
+                  "name": "The Ordinary The Daily Set",
+                  "line": "A straightforward cleansing and hydration routine.",
+                  "sound": "Not for: Anyone seeking sunscreen … in the same kit.",
+                  "tone": "purple",
+                  "say": "GPT picks The Ordinary Daily Set."
+                }
+              ]
+            },
+            {
+              "type": "end",
+              "cta": "Both picks",
+              "title": "Full size or minis: every check.",
+              "site": "1billionmodels.com",
+              "say": "Every check: one billion models dot com."
+            }
+          ]
+        }
+      },
+      "ai": {
+        "generated": false,
+        "realistic": false
+      },
+      "captions": {
+        "tiktok": "Many sets look large but contain deluxe samples that run out within weeks: compare the volume of each item with the full-size version. Claude picks CeraVe; GPT picks The Ordinary The Daily Set; very sensitive skin: Cetaphil. 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. AI-made video."
+      }
+    },
+    {
+      "id": "2026-W50-answer-beauty-gift-set-full-size-or-samples",
+      "format": "answer",
+      "networks": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Beauty gift set: full size or samples? What Claude and GPT would give",
+      "caption": "Check the stated volume of each item; 'deluxe' and 'travel' sizes are often a fraction of full size. Claude picks L'Occitane Shea Butter Hand Cream; GPT picks the Sol de Janeiro Bum Bum Jet Set. https://1billionmodels.com/beauty-and-personal-care/beauty-gift-sets?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+      "earliest": "2026-12-06T00:11:00Z",
+      "page": "https://1billionmodels.com/beauty-and-personal-care/beauty-gift-sets",
+      "link": "https://1billionmodels.com/beauty-and-personal-care/beauty-gift-sets?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer",
+      "script": "Is that beauty gift set full size, or samples? / Claude picks L'Occitane Shea Butter Hand Cream; GPT picks the Sol de Janeiro Bum Bum Jet Set. / Who each is not for: one billion models dot com.",
+      "prompts": {
+        "voice": "am_michael",
+        "speed": 1.15,
+        "spec": {
+          "tag": "Beauty gift sets",
+          "fine": "Two AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+          "fineAlways": true,
+          "brand": {
+            "name": "1 Billion Models",
+            "accent_part": "",
+            "site": "1billionmodels.com",
+            "cta": "The full pick: 1billionmodels.com"
+          },
+          "scenes": [
+            {
+              "type": "hook",
+              "title": "Is that beauty gift set full size, or samples?",
+              "say": "Is that beauty gift set full size, or samples?"
+            },
+            {
+              "type": "facts",
+              "title": "Check before you buy",
+              "items": [
+                {
+                  "k": "'Deluxe' and 'travel' sizes",
+                  "v": "Often a fraction of full size",
+                  "tone": "green",
+                  "say": "Deluxe and travel sizes are often a fraction of full size."
+                },
+                {
+                  "k": "Hero product",
+                  "v": "A product the recipient would buy on its own",
+                  "tone": "green",
+                  "say": "One item they would buy on its own."
+                },
+                {
+                  "k": "Prefer sets with",
+                  "v": "No shade or skin-type matching",
+                  "tone": "green",
+                  "say": "No shade or skin-type matching."
+                },
+                {
+                  "k": "Unknown sensitivities",
+                  "v": "Fragrance-free sets",
+                  "tone": "green",
+                  "say": "Unsure? Fragrance-free."
+                }
+              ]
+            },
+            {
+              "type": "verdict",
+              "title": "Lip care stocking stuffer",
+              "label": "AI pick · lip care stocking stuffer",
+              "name": "Laneige Lip Sleeping Mask",
+              "why": "Laneige's lip mask sets are small, universally usable and come in several flavours.",
+              "not": "People who want a matte or long-wear lip product rather than an overnight treatment.",
+              "say": "Stocking stuffer: Laneige Lip Sleeping Mask."
+            },
+            {
+              "type": "compare",
+              "title": "Each model's pick",
+              "wide": true,
+              "items": [
+                {
+                  "price": "Claude",
+                  "name": "L'Occitane Shea Butter Hand Cream",
+                  "line": "A widely liked, non-shade-dependent gift that almost anyone will use.",
+                  "sound": "Not for: Recipients with nut or shea sensitivities.",
+                  "tone": "purple",
+                  "say": "Claude picks L'Occitane shea hand cream."
+                },
+                {
+                  "price": "GPT",
+                  "name": "Sol de Janeiro Bum Bum Jet Set",
+                  "line": "A cohesive, travel-friendly trio of body cream, shower gel, and fragrance mist.",
+                  "sound": "Not for: Anyone sensitive to fragrance.",
+                  "tone": "purple",
+                  "say": "GPT picks the Sol de Janeiro Bum Bum Jet Set."
+                }
+              ]
+            },
+            {
+              "type": "facts",
+              "title": "More picks by need",
+              "items": [
+                {
+                  "k": "Skincare starter",
+                  "v": "Clinique 3-Step Skin Care",
+                  "tone": "purple",
+                  "say": "A first routine: Clinique three-step."
+                },
+                {
+                  "k": "Indulgent body care",
+                  "v": "Sol de Janeiro Brazilian Bum Bum Cream",
+                  "tone": "purple",
+                  "say": "Body care: Sol de Janeiro."
+                },
+                {
+                  "k": "Men's grooming",
+                  "v": "Jack Black",
+                  "tone": "purple",
+                  "say": "Men's grooming: Jack Black."
+                },
+                {
+                  "k": "Makeup sets built around",
+                  "v": "Foundation or concealer shades",
+                  "tone": "red",
+                  "say": "Avoid foundation sets if you don't know the shade."
+                }
+              ]
+            },
+            {
+              "type": "end",
+              "cta": "Every pick",
+              "title": "Who each set is not for.",
+              "sub": "Who each pick is not for, and what to avoid.",
+              "site": "1billionmodels.com",
+              "say": "Who each is not for: one billion models dot com."
+            }
+          ]
+        }
+      },
+      "ai": {
+        "generated": false,
+        "realistic": false
+      },
+      "captions": {
+        "tiktok": "Mismatched shade or skin-type products are the most common reason beauty gifts go unused. Choose fragrance-free sets when you do not know the recipient's sensitivities. Claude picks L'Occitane; GPT picks Sol de Janeiro. 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. AI-made video."
+      }
+    },
+    {
+      "id": "2026-W50-answer-dog-gift-box-power-chewer",
+      "format": "answer",
+      "networks": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Will a dog gift box survive a power chewer? What Claude and GPT would give",
+      "caption": "Choose sets sold by chew strength. Plush and squeaker toys only suit gentle chewers. Power chewers destroy plush quickly and can swallow stuffing or squeakers. Claude picks BARK; GPT picks Bonne et Filou Dog Macarons. https://1billionmodels.com/pet-supplies/dog-supplies/dog-gift-sets?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+      "earliest": "2026-12-06T00:12:00Z",
+      "page": "https://1billionmodels.com/pet-supplies/dog-supplies/dog-gift-sets",
+      "link": "https://1billionmodels.com/pet-supplies/dog-supplies/dog-gift-sets?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer",
+      "script": "Will a dog gift box survive a power chewer? / Claude picks BARK; GPT picks Bonne et Filou Dog Macarons. / Which sets to avoid: one billion models dot com.",
+      "prompts": {
+        "voice": "am_michael",
+        "speed": 1.15,
+        "spec": {
+          "tag": "Dog gift sets",
+          "fine": "Two AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+          "fineAlways": true,
+          "brand": {
+            "name": "1 Billion Models",
+            "accent_part": "",
+            "site": "1billionmodels.com",
+            "cta": "The full pick: 1billionmodels.com"
+          },
+          "scenes": [
+            {
+              "type": "hook",
+              "title": "Will a dog gift box survive a power chewer?",
+              "sub": "Two AI models chose on their own, with no web access.",
+              "say": "Will a dog gift box survive a power chewer?"
+            },
+            {
+              "type": "verdict",
+              "title": "Claude's pick",
+              "label": "Claude Opus 5.5 · AI pick",
+              "name": "BARK",
+              "why": "Themed toy-and-treat boxes are the most recognizable ready-made dog gift and are curated by dog size and chewing style rather than thrown together.",
+              "not": "Owners of dogs with food allergies or strict diets.",
+              "say": "Claude picks BARK boxes, curated by chewing style."
+            },
+            {
+              "type": "facts",
+              "title": "Check before you buy",
+              "items": [
+                {
+                  "k": "Power chewers",
+                  "v": "Destroy plush quickly",
+                  "tone": "green",
+                  "say": "Power chewers destroy plush quickly."
+                },
+                {
+                  "k": "Plush and squeaker toys",
+                  "v": "Only suit gentle chewers",
+                  "tone": "green",
+                  "say": "Plush suits gentle chewers only."
+                },
+                {
+                  "k": "Size tier",
+                  "v": "Labelled for the dog's weight class",
+                  "tone": "green",
+                  "say": "Match the weight class."
+                },
+                {
+                  "k": "Rawhide",
+                  "v": "Can cause blockages",
+                  "tone": "red",
+                  "say": "Rawhide can cause blockages."
+                }
+              ]
+            },
+            {
+              "type": "verdict",
+              "title": "GPT's pick",
+              "label": "GPT 6.1 Sol · AI pick",
+              "name": "Bonne et Filou Dog Macarons",
+              "why": "Gift-ready presentation and playful macaron-shaped dog treats.",
+              "not": "Dogs with ingredient sensitivities or strict veterinary diets.",
+              "say": "GPT picks Bonne et Filou dog macarons."
+            },
+            {
+              "type": "end",
+              "cta": "Both picks",
+              "title": "Which sets to avoid.",
+              "sub": "Who each pick is not for, and what to avoid.",
+              "site": "1billionmodels.com",
+              "say": "Which sets to avoid: one billion models dot com."
+            }
+          ]
+        }
+      },
+      "ai": {
+        "generated": false,
+        "realistic": false
+      },
+      "captions": {
+        "tiktok": "Pick the set labelled for the dog's weight class. Toys and chews that are too small for a large dog are a choking hazard. Claude picks BARK; GPT picks Bonne et Filou Dog Macarons. 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. AI-made video."
+      }
+    },
+    {
+      "id": "2026-W50-answer-doll-playset-what-scale-fits",
+      "format": "answer",
+      "networks": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "What scale doll playset fits the dolls you have? What Claude and GPT would buy",
+      "caption": "The playset must be sized for the dolls the child already owns, for example roughly 1:6 for standard fashion dolls, small-figure scale for critter families, and 18-inch scale for play dolls. Claude picks Calico Critters; GPT picks the Barbie Dreamhouse. https://1billionmodels.com/toys-and-games/dolls-and-accessories/doll-playsets?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+      "earliest": "2026-12-06T00:13:00Z",
+      "page": "https://1billionmodels.com/toys-and-games/dolls-and-accessories/doll-playsets",
+      "link": "https://1billionmodels.com/toys-and-games/dolls-and-accessories/doll-playsets?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer",
+      "script": "What scale playset fits the dolls your child already has? / Claude picks Calico Critters; GPT picks the Barbie Dreamhouse. / The preschool pick: one billion models dot com.",
+      "prompts": {
+        "voice": "am_michael",
+        "speed": 1.15,
+        "spec": {
+          "tag": "Doll playsets",
+          "fine": "Two AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+          "fineAlways": true,
+          "brand": {
+            "name": "1 Billion Models",
+            "accent_part": "",
+            "site": "1billionmodels.com",
+            "cta": "The full pick: 1billionmodels.com"
+          },
+          "scenes": [
+            {
+              "type": "hook",
+              "title": "What scale playset fits the dolls your child already has?",
+              "sub": "Two AI models chose on their own, with no web access.",
+              "say": "What scale playset fits the dolls your child already has?"
+            },
+            {
+              "type": "compare",
+              "title": "Each model's pick",
+              "wide": true,
+              "items": [
+                {
+                  "price": "Claude",
+                  "name": "Calico Critters",
+                  "line": "Figures, buildings and accessory sets share one scale.",
+                  "sound": "Not for: Households with children under three.",
+                  "tone": "purple",
+                  "say": "Claude picks Calico Critters."
+                },
+                {
+                  "price": "GPT",
+                  "name": "Barbie Dreamhouse",
+                  "line": "Multiple play areas and a working elevator.",
+                  "sound": "Not for: Small spaces, children under three.",
+                  "tone": "purple",
+                  "say": "GPT picks the Barbie Dreamhouse."
+                }
+              ]
+            },
+            {
+              "type": "facts",
+              "title": "Doll scale match",
+              "items": [
+                {
+                  "k": "Standard fashion dolls",
+                  "v": "Roughly 1:6",
+                  "tone": "yellow",
+                  "say": "Fashion dolls: roughly one to six."
+                },
+                {
+                  "k": "Critter families",
+                  "v": "Small-figure scale",
+                  "tone": "yellow",
+                  "say": "Critters: small-figure scale."
+                },
+                {
+                  "k": "Play dolls",
+                  "v": "18-inch scale",
+                  "tone": "yellow",
+                  "say": "Play dolls: eighteen-inch scale."
+                },
+                {
+                  "k": "Judge a set by",
+                  "v": "Sturdy, functional pieces",
+                  "tone": "green",
+                  "say": "Judge a set by its sturdy pieces."
+                }
+              ]
+            },
+            {
+              "type": "verdict",
+              "title": "Fashion-doll owners",
+              "label": "AI pick · fashion-doll owners",
+              "name": "Barbie Dream Camper",
+              "why": "A self-contained vehicle-plus-house playset sized for standard Barbie dolls.",
+              "not": "Families short on floor space or kids who want small-figure play.",
+              "say": "For fashion-doll owners: the Barbie Dream Camper."
+            },
+            {
+              "type": "end",
+              "cta": "Every pick",
+              "title": "The preschool pick, and what to avoid.",
+              "sub": "Who each pick is not for, and what to avoid.",
+              "site": "1billionmodels.com",
+              "say": "The preschool pick: one billion models dot com."
+            }
+          ]
+        }
+      },
+      "ai": {
+        "generated": false,
+        "realistic": false
+      },
+      "captions": {
+        "tiktok": "Judge a set by its sturdy, functional pieces such as opening doors, furniture and figures, not by the total piece count on the box. Claude picks Calico Critters; GPT picks the Barbie Dreamhouse; preschoolers: Fisher-Price Little People. 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. AI-made video."
+      }
+    },
+    {
+      "id": "2026-W50-answer-dinosaur-toys-under-3",
+      "format": "answer",
+      "networks": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Which dinosaur toys suit a child under 3? What Claude and GPT would buy",
+      "caption": "For toddlers: Learning Resources Jumbo Dinosaurs. Big, rounded dinosaurs are sized and shaped for small hands. Claude picks Papo, not for toddlers; GPT picks the Schleich DINOSAURS Tyrannosaurus rex (14587), not for children under 4. https://1billionmodels.com/toys-and-games/toy-figures-and-playsets/kids-play-dinosaur-and-prehistoric-creature-figures?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+      "earliest": "2026-12-06T00:14:00Z",
+      "page": "https://1billionmodels.com/toys-and-games/toy-figures-and-playsets/kids-play-dinosaur-and-prehistoric-creature-figures",
+      "link": "https://1billionmodels.com/toys-and-games/toy-figures-and-playsets/kids-play-dinosaur-and-prehistoric-creature-figures?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer",
+      "script": "Which dinosaur toys suit a child under 3? / Claude picks Papo; GPT picks the Schleich DINOSAURS Tyrannosaurus rex (14587). / The Jurassic World pick: one billion models dot com.",
+      "prompts": {
+        "voice": "am_michael",
+        "speed": 1.15,
+        "spec": {
+          "tag": "Dinosaur figures",
+          "fine": "Two AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+          "fineAlways": true,
+          "brand": {
+            "name": "1 Billion Models",
+            "accent_part": "",
+            "site": "1billionmodels.com",
+            "cta": "The full pick: 1billionmodels.com"
+          },
+          "scenes": [
+            {
+              "type": "hook",
+              "kicker": "Buying dinosaur toys",
+              "title": "Which dinosaur toys suit a child under 3?",
+              "say": "Which dinosaur toys suit a child under 3?"
+            },
+            {
+              "type": "verdict",
+              "title": "Toddlers",
+              "label": "AI pick · toddlers",
+              "name": "Learning Resources Jumbo Dinosaurs",
+              "why": "Big, rounded dinosaurs are sized and shaped for small hands.",
+              "not": "Older kids who want accurate detail.",
+              "say": "For toddlers: Learning Resources Jumbo Dinosaurs."
+            },
+            {
+              "type": "compare",
+              "title": "Each model's main pick",
+              "wide": true,
+              "items": [
+                {
+                  "price": "Claude",
+                  "name": "Papo",
+                  "line": "Richly painted, solid, and many have opening jaws.",
+                  "sound": "Not for: Toddlers, because of the pointed horns, claws and tails.",
+                  "tone": "purple",
+                  "say": "Claude picks Papo, not for toddlers."
+                },
+                {
+                  "price": "GPT",
+                  "name": "Schleich DINOSAURS Tyrannosaurus rex (14587)",
+                  "line": "Detailed sculpting, sturdy construction, and a movable jaw.",
+                  "sound": "Not for: Children under 4 or kids seeking electronic sounds.",
+                  "tone": "purple",
+                  "say": "GPT picks the Schleich T rex, not for under fours."
+                }
+              ]
+            },
+            {
+              "type": "facts",
+              "title": "Check before you buy",
+              "items": [
+                {
+                  "k": "Horns, spikes and claws",
+                  "v": "Firm, blunted tips",
+                  "tone": "green",
+                  "say": "Firm, blunted tips."
+                },
+                {
+                  "k": "What to avoid",
+                  "v": "Small rigid dinosaurs for children under three",
+                  "tone": "red",
+                  "say": "No small rigid dinosaurs under three."
+                },
+                {
+                  "k": "Accuracy",
+                  "v": "Feathered raptors and correct posture",
+                  "tone": "green",
+                  "say": "Feathered raptors."
+                },
+                {
+                  "k": "Moving parts",
+                  "v": "The first parts to fail",
+                  "tone": "green",
+                  "say": "Hinged parts break first."
+                }
+              ]
+            },
+            {
+              "type": "end",
+              "cta": "Every pick",
+              "title": "The Jurassic World pick.",
+              "site": "1billionmodels.com",
+              "say": "The Jurassic World pick: one billion models dot com."
+            }
+          ]
+        }
+      },
+      "ai": {
+        "generated": false,
+        "realistic": false
+      },
+      "captions": {
+        "tiktok": "For young children, check horns, spikes and claws for firm, blunted tips. Cheap rigid figures can have sharp moulded points. Claude picks Papo; GPT picks the Schleich Tyrannosaurus rex (14587). 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. AI-made video."
+      }
+    },
+    {
+      "id": "2026-W50-answer-kids-karaoke-how-many-mics",
+      "format": "answer",
+      "networks": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "How many mics does a kids' karaoke machine need? What Claude and GPT pick",
+      "caption": "Two mics if siblings or friends will sing together. Single-mic units cause fights at parties. Claude picks The Singing Machine; GPT picks the VTech Kidi Star Karaoke Machine. https://1billionmodels.com/toys-and-games/kids-electronics/kids-karaoke-machines?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+      "earliest": "2026-12-06T00:15:00Z",
+      "page": "https://1billionmodels.com/toys-and-games/kids-electronics/kids-karaoke-machines",
+      "link": "https://1billionmodels.com/toys-and-games/kids-electronics/kids-karaoke-machines?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer",
+      "script": "How many mics does a kids' karaoke machine need? / Claude picks The Singing Machine; GPT picks the VTech Kidi Star Karaoke Machine. / Both picks: one billion models dot com.",
+      "prompts": {
+        "voice": "am_michael",
+        "speed": 1.15,
+        "spec": {
+          "tag": "Kids' karaoke machines",
+          "fine": "Two AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+          "fineAlways": true,
+          "brand": {
+            "name": "1 Billion Models",
+            "accent_part": "",
+            "site": "1billionmodels.com",
+            "cta": "The full pick: 1billionmodels.com"
+          },
+          "scenes": [
+            {
+              "type": "hook",
+              "title": "How many mics does a kids' karaoke machine need?",
+              "say": "How many mics does a kids' karaoke machine need?"
+            },
+            {
+              "type": "facts",
+              "title": "Check before you buy",
+              "items": [
+                {
+                  "k": "Number of mics",
+                  "v": "Two mics if siblings or friends will sing together",
+                  "tone": "green",
+                  "say": "Two mics if siblings or friends sing together."
+                },
+                {
+                  "k": "Single-mic units",
+                  "v": "Cause fights at parties",
+                  "tone": "red",
+                  "say": "Single-mic units cause fights at parties."
+                },
+                {
+                  "k": "Volume limiting",
+                  "v": "Separate mic and music volume controls",
+                  "tone": "green",
+                  "say": "Separate mic and music volume."
+                },
+                {
+                  "k": "Long sessions",
+                  "v": "Mains power",
+                  "tone": "green",
+                  "say": "Mains power for long sessions."
+                }
+              ]
+            },
+            {
+              "type": "facts",
+              "title": "Song source and power",
+              "items": [
+                {
+                  "k": "Song source",
+                  "v": "Bluetooth streaming vs built-in songs vs CD+G",
+                  "tone": "yellow",
+                  "say": "Bluetooth, built-in songs, or C D plus G."
+                },
+                {
+                  "k": "Most kids' machines",
+                  "v": "Need a phone or tablet",
+                  "tone": "yellow",
+                  "say": "Most need a phone or tablet."
+                },
+                {
+                  "k": "Battery machines",
+                  "v": "Die mid-party",
+                  "tone": "yellow",
+                  "say": "Battery machines die mid-party."
+                },
+                {
+                  "k": "Avoid",
+                  "v": "Machines without separate mic and music volume",
+                  "tone": "red",
+                  "say": "Avoid machines without separate volume."
+                }
+              ]
+            },
+            {
+              "type": "compare",
+              "title": "Each model's pick",
+              "wide": true,
+              "items": [
+                {
+                  "price": "Claude",
+                  "name": "The Singing Machine",
+                  "line": "Kid-friendly Bluetooth machines that play songs from a phone and include mics and lights.",
+                  "sound": "Not for: Families wanting built-in songs with no phone or tablet.",
+                  "tone": "purple",
+                  "say": "Claude picks The Singing Machine."
+                },
+                {
+                  "price": "GPT",
+                  "name": "VTech Kidi Star Karaoke Machine",
+                  "line": "Built-in songs, playful voice effects, vocal reduction, and an adjustable stand.",
+                  "sound": "Not for: Older kids wanting powerful sound.",
+                  "tone": "purple",
+                  "say": "GPT picks the VTech Kidi Star."
+                }
+              ]
+            },
+            {
+              "type": "verdict",
+              "title": "Portable handheld mic only",
+              "label": "AI pick · portable handheld mic only",
+              "name": "BONAOK",
+              "why": "An all-in-one Bluetooth microphone with a built-in speaker.",
+              "not": "Kids who sing with friends, since it is a single-mic device with a small speaker.",
+              "say": "Mic only: BONAOK, a single mic."
+            },
+            {
+              "type": "end",
+              "cta": "Both picks",
+              "title": "Phone songs or built-in songs?",
+              "sub": "Who each pick is not for, and what to avoid.",
+              "site": "1billionmodels.com",
+              "say": "Both picks: one billion models dot com."
+            }
+          ]
+        }
+      },
+      "ai": {
+        "generated": false,
+        "realistic": false
+      },
+      "captions": {
+        "tiktok": "Most kids' machines need a phone or tablet for lyrics and music, so check you can supply one. Battery machines die mid-party, and plug-in machines tie you to an outlet. Claude picks The Singing Machine; GPT picks VTech. 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. AI-made video."
+      }
+    },
+    {
+      "id": "2026-W50-answer-desk-toy-quiet-for-the-office",
+      "format": "answer",
+      "networks": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Which desk toy won't annoy your coworkers? What Claude and GPT would give",
+      "caption": "In shared offices, prefer silent toys such as putty, magnets or sand over clicking Newton's cradles. A desk toy that annoys coworkers ends up in a drawer. Claude picks Speks; GPT picks the Antsy Labs Fidget Cube. https://1billionmodels.com/toys-and-games/toys-and-games-activities-and-amusements/executive-desk-toys?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+      "earliest": "2026-12-06T00:16:00Z",
+      "page": "https://1billionmodels.com/toys-and-games/toys-and-games-activities-and-amusements/executive-desk-toys",
+      "link": "https://1billionmodels.com/toys-and-games/toys-and-games-activities-and-amusements/executive-desk-toys?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer",
+      "script": "Which desk toy won't annoy your coworkers? / Claude picks Speks; GPT picks the Antsy Labs Fidget Cube. / Who each is not for: one billion models dot com.",
+      "prompts": {
+        "voice": "am_michael",
+        "speed": 1.15,
+        "spec": {
+          "tag": "Executive desk toys",
+          "fine": "Two AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+          "fineAlways": true,
+          "brand": {
+            "name": "1 Billion Models",
+            "accent_part": "",
+            "site": "1billionmodels.com",
+            "cta": "The full pick: 1billionmodels.com"
+          },
+          "scenes": [
+            {
+              "type": "hook",
+              "kicker": "Buying a desk toy",
+              "title": "Which desk toy won't annoy your coworkers?",
+              "sub": "Two AI models chose on their own, with no web access.",
+              "say": "Which desk toy won't annoy your coworkers?"
+            },
+            {
+              "type": "verdict",
+              "title": "Claude's pick",
+              "label": "Claude Opus 5.5 · AI pick",
+              "name": "Speks",
+              "why": "Small neodymium magnet balls and shapes that are well finished and endlessly re-shapeable.",
+              "not": "Anyone with young children or pets in the home or office.",
+              "say": "Claude picks Speks magnets."
+            },
+            {
+              "type": "facts",
+              "title": "Check before you buy",
+              "items": [
+                {
+                  "k": "Noise in shared offices",
+                  "v": "Putty, magnets or sand",
+                  "tone": "green",
+                  "say": "Silent toys: putty, magnets or sand."
+                },
+                {
+                  "k": "Newton's cradles",
+                  "v": "Need equal-length strings",
+                  "tone": "green",
+                  "say": "Cradles need equal-length strings."
+                },
+                {
+                  "k": "Loose small high-powered magnets",
+                  "v": "Labelled for adults and teens only",
+                  "tone": "red",
+                  "say": "Small magnets: adults and teens only."
+                },
+                {
+                  "k": "Footprint",
+                  "v": "Fits beside the keyboard",
+                  "tone": "green",
+                  "say": "It should fit beside the keyboard."
+                }
+              ]
+            },
+            {
+              "type": "facts",
+              "title": "What to avoid",
+              "items": [
+                {
+                  "k": "Magnets",
+                  "v": "Unbranded magnet ball sets with no age warning",
+                  "tone": "red",
+                  "say": "Unbranded magnets with no age warning."
+                },
+                {
+                  "k": "Newton's cradles",
+                  "v": "Tangled or uneven strings",
+                  "tone": "red",
+                  "say": "Cradles with uneven strings."
+                },
+                {
+                  "k": "Sand or water desk toys",
+                  "v": "Weak seals that can leak",
+                  "tone": "red",
+                  "say": "Sand toys with weak seals."
+                },
+                {
+                  "k": "Noise",
+                  "v": "Ends up in a drawer",
+                  "tone": "yellow",
+                  "say": "An annoying toy ends up in a drawer."
+                }
+              ]
+            },
+            {
+              "type": "verdict",
+              "title": "GPT's pick",
+              "label": "GPT 6.1 Sol · AI pick",
+              "name": "Antsy Labs Fidget Cube",
+              "why": "Compact and easy to keep on a desk, with varied tactile controls for satisfying, screen-free fidgeting.",
+              "not": "Shared workspaces where clicking could distract others.",
+              "say": "GPT picks the Antsy Labs Fidget Cube."
+            },
+            {
+              "type": "end",
+              "cta": "Both picks",
+              "title": "Who each one is not for.",
+              "site": "1billionmodels.com",
+              "say": "Who each is not for: one billion models dot com."
+            }
+          ]
+        }
+      },
+      "ai": {
+        "generated": false,
+        "realistic": false
+      },
+      "captions": {
+        "tiktok": "Loose small high-powered magnets are labelled for adults and teens only. Two or more swallowed magnets can attract through the intestine walls and cause life-threatening injury. Claude picks Speks; GPT picks the Fidget Cube. 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. AI-made video."
+      }
+    },
+    {
+      "id": "2026-W50-answer-down-comforter-fill-power",
+      "format": "answer",
+      "networks": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "What fill power should a down comforter have? What Claude and GPT would buy",
+      "caption": "600 is the floor for a decent down comforter. 700 or more gives premium loft and warmth for its weight. Look for a stated down cluster percentage, ideally 75% or more. Claude picks Pacific Coast Feather Company; GPT picks the Brooklinen Down Comforter All-Season. https://1billionmodels.com/home-and-kitchen/bedding/bedding-duvets-and-down-comforters?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+      "earliest": "2026-12-06T00:17:00Z",
+      "page": "https://1billionmodels.com/home-and-kitchen/bedding/bedding-duvets-and-down-comforters",
+      "link": "https://1billionmodels.com/home-and-kitchen/bedding/bedding-duvets-and-down-comforters?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer",
+      "script": "What fill power should a down comforter have? / Claude picks Pacific Coast Feather Company; GPT picks the Brooklinen Down Comforter All-Season. / Why: one billion models dot com.",
+      "prompts": {
+        "voice": "am_michael",
+        "speed": 1.15,
+        "spec": {
+          "tag": "Down comforters",
+          "fine": "Two AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+          "fineAlways": true,
+          "brand": {
+            "name": "1 Billion Models",
+            "accent_part": "",
+            "site": "1billionmodels.com",
+            "cta": "The full pick: 1billionmodels.com"
+          },
+          "scenes": [
+            {
+              "type": "hook",
+              "title": "What fill power should a down comforter have?",
+              "sub": "Two AI models chose on their own, with no web access.",
+              "say": "What fill power should a down comforter have?"
+            },
+            {
+              "type": "facts",
+              "title": "Check before you buy",
+              "items": [
+                {
+                  "k": "Fill power",
+                  "v": "600 is the floor",
+                  "tone": "yellow",
+                  "say": "Six hundred is the floor."
+                },
+                {
+                  "k": "Premium loft",
+                  "v": "700 or more",
+                  "tone": "yellow",
+                  "say": "Seven hundred or more for premium loft."
+                },
+                {
+                  "k": "Down cluster percentage",
+                  "v": "Ideally 75% or more",
+                  "tone": "yellow",
+                  "say": "Ideally seventy-five percent down clusters."
+                },
+                {
+                  "k": "Warmth",
+                  "v": "Fill weight sets warmth",
+                  "tone": "yellow",
+                  "say": "Fill weight sets warmth."
+                },
+                {
+                  "k": "Construction",
+                  "v": "Baffle-box for warmth",
+                  "tone": "yellow",
+                  "say": "Baffle-box for warmth."
+                }
+              ]
+            },
+            {
+              "type": "verdict",
+              "title": "Claude's pick",
+              "label": "Claude Opus 5.5 · AI pick",
+              "name": "Pacific Coast Feather Company",
+              "why": "A long-established US down specialist with downproof shells, real fill-power labelling and warmth levels to choose from.",
+              "not": "People with feather allergies, strict vegans, or anyone who wants a cheap comforter they can machine-wash often.",
+              "say": "Claude picks Pacific Coast Feather Company."
+            },
+            {
+              "type": "verdict",
+              "title": "GPT's pick",
+              "label": "GPT 6.1 Sol · AI pick",
+              "name": "Brooklinen Down Comforter All-Season",
+              "why": "A cotton sateen shell, baffle-box construction, and balanced warmth.",
+              "not": "Very hot sleepers, down-sensitive users, or those avoiding animal-derived materials.",
+              "say": "GPT picks the Brooklinen All-Season."
+            },
+            {
+              "type": "facts",
+              "title": "Picks by need",
+              "items": [
+                {
+                  "k": "Allergies or tight budget",
+                  "v": "Linenspa All-Season Down Alternative Comforter",
+                  "tone": "purple",
+                  "say": "Allergies: Linenspa down alternative."
+                },
+                {
+                  "k": "Hot sleepers",
+                  "v": "Buffy Breeze",
+                  "tone": "purple",
+                  "say": "Hot sleepers: Buffy Breeze."
+                },
+                {
+                  "k": "Duvet insert for a cover, cheapest option",
+                  "v": "Utopia Bedding Down Alternative Comforter",
+                  "tone": "purple",
+                  "say": "Cheapest insert: Utopia Bedding."
+                },
+                {
+                  "k": "Avoid down comforters with",
+                  "v": "No fill-power rating",
+                  "tone": "red",
+                  "say": "Avoid down with no fill-power rating."
+                }
+              ]
+            },
+            {
+              "type": "end",
+              "cta": "Every pick",
+              "title": "Two 700-fill comforters can differ greatly in warmth.",
+              "sub": "Who each pick is not for, and what to avoid.",
+              "site": "1billionmodels.com",
+              "say": "Why: one billion models dot com."
+            }
+          ]
+        }
+      },
+      "ai": {
+        "generated": false,
+        "realistic": false
+      },
+      "captions": {
+        "tiktok": "Fill power measures quality and fill weight sets warmth, so two 700-fill comforters can differ greatly in warmth. Sewn-through stitching creates cold spots at the seams. Claude picks Pacific Coast Feather Company; GPT picks Brooklinen. 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. AI-made video."
+      }
+    },
+    {
+      "id": "2026-W50-answer-snow-shovel-blade-width",
+      "format": "answer",
+      "networks": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "How wide should a snow shovel be? What Claude and GPT would buy",
+      "caption": "Choose roughly 18 to 24 inches for lifting heavy snow, and wider only for pushing. A wide blade full of wet snow is too heavy to lift safely. Claude picks True Temper; GPT picks the Snow Joe Shovelution SJ-SHLV01. https://1billionmodels.com/patio-lawn-and-garden/snow-removal-tools/snow-shovels?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+      "earliest": "2026-12-06T00:18:00Z",
+      "page": "https://1billionmodels.com/patio-lawn-and-garden/snow-removal-tools/snow-shovels",
+      "link": "https://1billionmodels.com/patio-lawn-and-garden/snow-removal-tools/snow-shovels?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer",
+      "script": "How wide should a snow shovel be? / Claude picks True Temper; GPT picks the Snow Joe Shovelution SJ-SHLV01. / Shovel or pusher: one billion models dot com.",
+      "prompts": {
+        "voice": "am_michael",
+        "speed": 1.15,
+        "spec": {
+          "tag": "Snow shovels",
+          "fine": "Two AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+          "fineAlways": true,
+          "brand": {
+            "name": "1 Billion Models",
+            "accent_part": "",
+            "site": "1billionmodels.com",
+            "cta": "The full pick: 1billionmodels.com"
+          },
+          "scenes": [
+            {
+              "type": "hook",
+              "kicker": "Buying a snow shovel",
+              "title": "How wide should a snow shovel be?",
+              "say": "How wide should a snow shovel be?"
+            },
+            {
+              "type": "facts",
+              "title": "Check before you buy",
+              "items": [
+                {
+                  "k": "Lifting heavy snow",
+                  "v": "Roughly 18 to 24 inches",
+                  "tone": "yellow",
+                  "say": "Roughly eighteen to twenty-four inches to lift."
+                },
+                {
+                  "k": "Wider",
+                  "v": "Only for pushing",
+                  "tone": "yellow",
+                  "say": "Wider only for pushing."
+                },
+                {
+                  "k": "Blade edge",
+                  "v": "A metal wear strip on poly blades",
+                  "tone": "green",
+                  "say": "A metal wear strip on poly blades."
+                },
+                {
+                  "k": "Shaft",
+                  "v": "A bent or ergonomic shaft",
+                  "tone": "green",
+                  "say": "A bent or ergonomic shaft."
+                }
+              ]
+            },
+            {
+              "type": "facts",
+              "title": "What to avoid",
+              "items": [
+                {
+                  "k": "Wet snow",
+                  "v": "Wide pushers for lifting wet snow",
+                  "tone": "red",
+                  "say": "No wide pushers for lifting wet snow."
+                },
+                {
+                  "k": "Concrete",
+                  "v": "Poly blades without a wear strip",
+                  "tone": "red",
+                  "say": "No bare poly blades on concrete."
+                },
+                {
+                  "k": "Wood decks or pavers",
+                  "v": "Metal blades",
+                  "tone": "red",
+                  "say": "No metal blades on decks or pavers."
+                },
+                {
+                  "k": "A wide blade full of wet snow",
+                  "v": "Too heavy to lift safely",
+                  "tone": "red",
+                  "say": "A wide blade of wet snow is too heavy."
+                }
+              ]
+            },
+            {
+              "type": "compare",
+              "title": "Each model's pick",
+              "wide": true,
+              "items": [
+                {
+                  "price": "Claude",
+                  "name": "True Temper",
+                  "line": "A long-established maker of ergonomic bent-shaft snow shovels and pushers.",
+                  "sound": "Not for: People who want a compact car-trunk shovel.",
+                  "tone": "purple",
+                  "say": "Claude picks True Temper."
+                },
+                {
+                  "price": "GPT",
+                  "name": "Snow Joe Shovelution SJ-SHLV01",
+                  "line": "The spring-assisted second handle reduces bending.",
+                  "sound": "Not for: Breaking thick ice or clearing very large driveways.",
+                  "tone": "purple",
+                  "say": "GPT picks the Snow Joe Shovelution, eighteen inches."
+                }
+              ]
+            },
+            {
+              "type": "facts",
+              "title": "Picks by need",
+              "items": [
+                {
+                  "k": "Reducing back strain",
+                  "v": "Snow Joe Shovelution",
+                  "tone": "purple",
+                  "say": "Back strain: Snow Joe Shovelution."
+                },
+                {
+                  "k": "Pushing light snow on wide drives",
+                  "v": "Suncast",
+                  "tone": "purple",
+                  "say": "Wide drives: Suncast."
+                },
+                {
+                  "k": "Heavy-duty, icy conditions",
+                  "v": "Garant",
+                  "tone": "purple",
+                  "say": "Icy: Garant."
+                },
+                {
+                  "k": "Shovelution, not for",
+                  "v": "Users who mostly push snow rather than lift it",
+                  "tone": "red",
+                  "say": "The Shovelution is not for pushing."
+                }
+              ]
+            },
+            {
+              "type": "end",
+              "cta": "Both picks",
+              "title": "Shovel or pusher?",
+              "site": "1billionmodels.com",
+              "say": "Shovel or pusher: one billion models dot com."
+            }
+          ]
+        }
+      },
+      "ai": {
+        "generated": false,
+        "realistic": false
+      },
+      "captions": {
+        "tiktok": "Prefer a metal wear strip on poly blades. A bare poly edge chips and wears fast on concrete and ice. Claude picks True Temper; GPT picks the Snow Joe Shovelution SJ-SHLV01. 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. AI-made video."
+      }
+    },
+    {
+      "id": "2026-W50-answer-draft-stopper-door-gap",
+      "format": "answer",
+      "networks": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Door draft stopper: how big is the gap under your door? Claude and GPT pick",
+      "caption": "Measure the gap under the closed door first; slip-on twin guards suit moderate gaps, very small gaps need a thin adhesive strip, and large gaps need a brush or rubber sweep. Claude picks the Twin Draft Guard; GPT picks the Frost King Double Draft Stop. https://1billionmodels.com/home-and-kitchen/home-decor-products/under-door-draft-stoppers?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+      "earliest": "2026-12-06T00:19:00Z",
+      "page": "https://1billionmodels.com/home-and-kitchen/home-decor-products/under-door-draft-stoppers",
+      "link": "https://1billionmodels.com/home-and-kitchen/home-decor-products/under-door-draft-stoppers?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer",
+      "script": "How big is the gap under your door? / Claude picks the Twin Draft Guard; GPT picks the Frost King Double Draft Stop. / Both picks: one billion models dot com.",
+      "prompts": {
+        "voice": "am_michael",
+        "speed": 1.15,
+        "spec": {
+          "tag": "Door draft stoppers",
+          "fine": "Two AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+          "fineAlways": true,
+          "brand": {
+            "name": "1 Billion Models",
+            "accent_part": "",
+            "site": "1billionmodels.com",
+            "cta": "The full pick: 1billionmodels.com"
+          },
+          "scenes": [
+            {
+              "type": "hook",
+              "title": "How big is the gap under your door?",
+              "say": "How big is the gap under your door?"
+            },
+            {
+              "type": "facts",
+              "title": "Check before you buy",
+              "items": [
+                {
+                  "k": "Gap height",
+                  "v": "Measure the gap under the closed door first",
+                  "tone": "green",
+                  "say": "Measure the gap under the closed door."
+                },
+                {
+                  "k": "Moderate gaps",
+                  "v": "Slip-on twin guards",
+                  "tone": "green",
+                  "say": "Moderate gaps: slip-on twin guards."
+                },
+                {
+                  "k": "Very small gaps",
+                  "v": "A thin adhesive strip",
+                  "tone": "green",
+                  "say": "Very small: a thin adhesive strip."
+                },
+                {
+                  "k": "Large gaps",
+                  "v": "A brush or rubber sweep",
+                  "tone": "green",
+                  "say": "Large: a brush or rubber sweep."
+                }
+              ]
+            },
+            {
+              "type": "compare",
+              "title": "Each model's pick",
+              "wide": true,
+              "items": [
+                {
+                  "price": "Claude",
+                  "name": "Twin Draft Guard",
+                  "line": "A twin-sided foam guard slides under the door.",
+                  "sound": "Not for: Doors with less than about a quarter-inch of gap.",
+                  "tone": "purple",
+                  "say": "Claude picks the Twin Draft Guard, not for gaps under a quarter inch."
+                },
+                {
+                  "price": "GPT",
+                  "name": "Frost King Double Draft Stop",
+                  "line": "Blocks drafts without adhesive and moves with the door.",
+                  "sound": "Not for: Doors with high thresholds or uneven floors.",
+                  "tone": "purple",
+                  "say": "GPT picks the Frost King Double Draft Stop."
+                }
+              ]
+            },
+            {
+              "type": "facts",
+              "title": "What to avoid",
+              "items": [
+                {
+                  "k": "Adhesive sweeps",
+                  "v": "On cold exterior doors or painted surfaces",
+                  "tone": "red",
+                  "say": "No adhesive sweeps on cold exterior doors."
+                },
+                {
+                  "k": "Thick guards",
+                  "v": "On doors with very small gaps",
+                  "tone": "red",
+                  "say": "No thick guards on very small gaps."
+                },
+                {
+                  "k": "Loose single draft snakes",
+                  "v": "On doors you use often",
+                  "tone": "red",
+                  "say": "No loose draft snakes on busy doors."
+                },
+                {
+                  "k": "Carpet",
+                  "v": "Brush or soft foam",
+                  "tone": "yellow",
+                  "say": "On carpet: brush or soft foam."
+                }
+              ]
+            },
+            {
+              "type": "verdict",
+              "title": "Permanent sweep on an exterior door",
+              "label": "AI pick · permanent sweep on an exterior door",
+              "name": "Frost King",
+              "why": "Screw-on and adhesive door sweeps from a long-established weatherstripping maker give a durable seal on exterior doors.",
+              "not": "Renters who cannot drill into or stick to the door, or doors over thick carpet.",
+              "say": "Permanent sweep on an exterior door: Frost King."
+            },
+            {
+              "type": "end",
+              "cta": "Both picks",
+              "title": "Renter or owner: which one fits.",
+              "sub": "Who each pick is not for, and what to avoid.",
+              "site": "1billionmodels.com",
+              "say": "Both picks: one billion models dot com."
+            }
+          ]
+        }
+      },
+      "ai": {
+        "generated": false,
+        "realistic": false
+      },
+      "captions": {
+        "tiktok": "A guard that is too thick stops the door from closing, and one that is too thin leaves a draft. Adhesive often fails in the cold and on painted or textured doors. Claude picks the Twin Draft Guard; GPT picks Frost King. 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. AI-made video."
+      }
+    },
+    {
+      "id": "2026-W50-answer-countertop-dishwasher-18-inch-clearance",
+      "format": "answer",
+      "networks": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Will a countertop dishwasher fit under your cabinets? What Claude and GPT pick",
+      "caption": "Measure the height from counter to upper cabinet. Most units are a little under 18 in tall and need room above the door to load. Claude picks Comfee; GPT picks the Farberware Professional FCD06ABBWHA. https://1billionmodels.com/appliances/dishwashers/countertop-dishwashers?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+      "earliest": "2026-12-06T00:20:00Z",
+      "page": "https://1billionmodels.com/appliances/dishwashers/countertop-dishwashers",
+      "link": "https://1billionmodels.com/appliances/dishwashers/countertop-dishwashers?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer",
+      "script": "Will a countertop dishwasher fit under your cabinets? / Claude picks Comfee; GPT picks the Farberware Professional FCD06ABBWHA. / Both picks: one billion models dot com.",
+      "prompts": {
+        "voice": "am_michael",
+        "speed": 1.15,
+        "spec": {
+          "tag": "Countertop dishwashers",
+          "fine": "Two AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+          "fineAlways": true,
+          "brand": {
+            "name": "1 Billion Models",
+            "accent_part": "",
+            "site": "1billionmodels.com",
+            "cta": "The full pick: 1billionmodels.com"
+          },
+          "scenes": [
+            {
+              "type": "hook",
+              "kicker": "Buying a countertop dishwasher",
+              "title": "Will a countertop dishwasher fit under your cabinets?",
+              "sub": "Two AI models chose on their own, with no web access.",
+              "say": "Will a countertop dishwasher fit under your cabinets?"
+            },
+            {
+              "type": "facts",
+              "title": "Check before you buy",
+              "items": [
+                {
+                  "k": "Height",
+                  "v": "A little under 18 in",
+                  "tone": "yellow",
+                  "say": "Most are a little under eighteen inches tall."
+                },
+                {
+                  "k": "Clearance",
+                  "v": "Room above the door to load",
+                  "tone": "yellow",
+                  "say": "You need room above the door to load."
+                },
+                {
+                  "k": "Faucet",
+                  "v": "Standard threaded aerator",
+                  "tone": "green",
+                  "say": "A standard threaded aerator faucet."
+                },
+                {
+                  "k": "Pull-down and pull-out sprayer faucets",
+                  "v": "Usually do not work",
+                  "tone": "red",
+                  "say": "Pull-down sprayers usually do not work."
+                }
+              ]
+            },
+            {
+              "type": "compare",
+              "title": "Each model's pick",
+              "wide": true,
+              "items": [
+                {
+                  "price": "Claude",
+                  "name": "Comfee",
+                  "line": "A widely used, simple faucet-connect option.",
+                  "sound": "Not for: Households of more than two.",
+                  "tone": "purple",
+                  "say": "Claude picks Comfee."
+                },
+                {
+                  "price": "GPT",
+                  "name": "Farberware Professional FCD06ABBWHA",
+                  "line": "Six-place-setting capacity, seven wash programs.",
+                  "sound": "Not for: Large households.",
+                  "tone": "purple",
+                  "say": "GPT picks the Farberware Professional."
+                }
+              ]
+            },
+            {
+              "type": "verdict",
+              "title": "Established appliance brand",
+              "label": "AI pick · established appliance brand",
+              "name": "Danby",
+              "why": "Danby has long specialised in compact appliances, including faucet-connect countertop dishwashers.",
+              "not": "Anyone needing a no-plumbing unit with its own water tank.",
+              "say": "Also: Danby."
+            },
+            {
+              "type": "end",
+              "cta": "Both picks",
+              "title": "Faucet or tank: which one you need.",
+              "site": "1billionmodels.com",
+              "say": "Both picks: one billion models dot com."
+            }
+          ]
+        }
+      },
+      "ai": {
+        "generated": false,
+        "realistic": false
+      },
+      "captions": {
+        "tiktok": "You need a standard threaded aerator faucet for the quick-connect adapter. Pull-down and pull-out sprayer faucets usually do not work. Claude picks Comfee; GPT picks the Farberware Professional FCD06ABBWHA. 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. AI-made video."
+      }
+    }
+  ]
+}
