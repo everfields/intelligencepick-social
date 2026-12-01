@@ -17,11 +17,7 @@
       "enabled": true,
       "route": "buffer",
       "slots": [
-        "12:07",
-        "15:07",
-        "18:07",
-        "20:07",
-        "22:07"
+        "18:07"
       ],
       "handle": "1billionmodels"
     },
