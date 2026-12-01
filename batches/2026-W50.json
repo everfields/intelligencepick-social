@@ -1467,18 +1467,18 @@
       }
     },
     {
-      "id": "2026-W50-answer-dog-gift-box-power-chewer",
+      "id": "2026-W50-answer-dog-gift-box-power-chewer-v2",
       "format": "answer",
       "networks": [
         "youtube",
         "tiktok"
       ],
-      "title": "Will a dog gift box survive a power chewer? What Claude and GPT would give",
-      "caption": "Choose sets sold by chew strength. Plush and squeaker toys only suit gentle chewers. Power chewers destroy plush quickly and can swallow stuffing or squeakers. Claude picks BARK; GPT picks Bonne et Filou Dog Macarons. https://1billionmodels.com/pet-supplies/dog-supplies/dog-gift-sets?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
+      "title": "Dog gift box for a power chewer: what GPT and Claude would pick",
+      "caption": "Rawhide in a gift box can cause blockages, so read what is inside before you buy. GPT picks Bonne et Filou Dog Macarons; Claude picks BARK. https://1billionmodels.com/pet-supplies/dog-supplies/dog-gift-sets?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice.",
       "earliest": "2026-12-06T00:12:00Z",
       "page": "https://1billionmodels.com/pet-supplies/dog-supplies/dog-gift-sets",
       "link": "https://1billionmodels.com/pet-supplies/dog-supplies/dog-gift-sets?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer",
-      "script": "Will a dog gift box survive a power chewer? / Claude picks BARK; GPT picks Bonne et Filou Dog Macarons. / Which sets to avoid: one billion models dot com.",
+      "script": "Will a dog gift box survive a power chewer? / GPT picks Bonne et Filou Dog Macarons; Claude picks BARK. / Which sets to avoid: one billion models dot com.",
       "prompts": {
         "voice": "am_michael",
         "speed": 1.15,
@@ -1498,6 +1498,15 @@
               "title": "Will a dog gift box survive a power chewer?",
               "sub": "Two AI models chose on their own, with no web access.",
               "say": "Will a dog gift box survive a power chewer?"
+            },
+            {
+              "type": "verdict",
+              "title": "GPT's pick",
+              "label": "GPT 6.1 Sol · AI pick",
+              "name": "Bonne et Filou Dog Macarons",
+              "why": "Gift-ready presentation and playful macaron-shaped dog treats.",
+              "not": "Dogs with ingredient sensitivities or strict veterinary diets.",
+              "say": "GPT picks Bonne et Filou dog macarons."
             },
             {
               "type": "verdict",
@@ -1539,15 +1548,6 @@
               ]
             },
             {
-              "type": "verdict",
-              "title": "GPT's pick",
-              "label": "GPT 6.1 Sol · AI pick",
-              "name": "Bonne et Filou Dog Macarons",
-              "why": "Gift-ready presentation and playful macaron-shaped dog treats.",
-              "not": "Dogs with ingredient sensitivities or strict veterinary diets.",
-              "say": "GPT picks Bonne et Filou dog macarons."
-            },
-            {
               "type": "end",
               "cta": "Both picks",
               "title": "Which sets to avoid.",
@@ -1563,7 +1563,7 @@
         "realistic": false
       },
       "captions": {
-        "tiktok": "Pick the set labelled for the dog's weight class. Toys and chews that are too small for a large dog are a choking hazard. Claude picks BARK; GPT picks Bonne et Filou Dog Macarons. 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. AI-made video."
+        "tiktok": "A power chewer destroys plush quickly: boxes of plush and squeaker toys suit gentle chewers only. GPT picks Bonne et Filou Dog Macarons; Claude picks BARK. 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. AI-made video."
       }
     },
     {
