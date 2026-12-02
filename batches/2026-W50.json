@@ -3,6 +3,390 @@
   "note": "Fourth YouTube/TikTok batch for 1 Billion Models (D-030), written 2026-11-30. 21 answer Shorts from 21 released, indexable (index, follow; in the sitemap) pages not used in W48 or W49, gift-season and winter categories first. Each pick is marked current in data/fresh/us (Standalone VR Headsets: Claude's check current, GPT's not yet checked; the page names the same product, Meta Quest 3). Every on-screen line is the live page's own words of 2026-11-30, no prices; pick lines use R4's neutral form (\"Claude picks X; GPT picks Y\"), \"same product\" or \"same brand, not the same product\" only where the page says so. Picks by need that the page does not attribute to a model are labelled \"AI pick\". End cards: short path where https://1billionmodels.com/<slug> answers 308 (womens-engagement-rings, standalone-virtual-reality-headsets, tower-computers, mattresses-and-box-springs), else the bare domain. Links carry src=youtube before the UTM tags. No Associates or commission line (D-074: affiliate_tags off). Scene sequences differ from each other and from W49's. earliest from 2026-12-06T00:00Z, one minute apart.",
   "posts": [
     {
+      "id": "2026-W50-answer-portable-power-station-long-cut",
+      "format": "answer",
+      "networks": [
+        "youtube"
+      ],
+      "title": "Portable power station: how long it really runs, and 6 checks before you buy",
+      "caption": "Claude and GPT choose the same portable power station, the EcoFlow DELTA 2 (1,024Wh LiFePO4, 1,800W AC output), and this video goes through the whole page: the hours it runs one device at 0.85 of capacity (a refrigerator about 12 h, a CPAP without humidifier 22 h, a Wi-Fi router 87 h, a microwave under 1 h), why you get fewer, what a 1 kWh unit will not carry, the six checks before you buy, safety at home, and the picks for camping, whole-home backup, solar and a budget.\n\nSeen on EcoFlow's site on November 19, 2026: its US shop link for the DELTA 2 opens a page titled DELTA 3. Check that the DELTA 2 is still sold new before you buy.\n\nTick your own devices and see the hours for every pick: https://1billionmodels.com/patio-lawn-and-garden/outdoor-generators-and-portable-power/portable-power-stations?src=youtube&utm_source=youtube&utm_medium=video&utm_campaign=long_cut&utm_content=portable-power-stations\n\nPicks by AI models (Claude Opus 5.5, GPT 6.1 Sol; Gemini 4 Carbon and Reflection Beam 1.0 also asked) from their trained knowledge, with no web access. Nobody tested these products. Synthetic voice.",
+      "earliest": "2026-11-16T00:00:00Z",
+      "page": "https://1billionmodels.com/patio-lawn-and-garden/outdoor-generators-and-portable-power/portable-power-stations",
+      "link": "https://1billionmodels.com/patio-lawn-and-garden/outdoor-generators-and-portable-power/portable-power-stations?src=youtube&utm_source=youtube&utm_medium=video&utm_campaign=long_cut&utm_content=portable-power-stations",
+      "options": {
+        "long_form": true
+      },
+      "script": "Which portable power station should you buy, and how long will it really run your things? / Claude and GPT choose the same product: the EcoFlow Delta 2. / Claude's reason: about one kilowatt hour of lithium iron phosphate, an inverter for most kitchen and power-tool loads, fast recharging, solar input and an expansion port. / Not for backpackers who only charge phones and laptops: it is heavy for that. / Claude adds: not for running well pumps or central appliances through a transfer switch. / GPT: one thousand twenty-four watt hours, eighteen hundred watts out. Not for whole-home backup. / A note from the page: on November nineteenth, EcoFlow's US shop link for the Delta 2 opened a Delta 3 page. / Check it is still sold new before you buy. / Each model answered three times. / Gemini 4 Carbon named EcoFlow in three of three. / Reflection Beam, an open-weights model, three of three. / GPT, two of three. Each answer stands on its own: it is not a vote. / The page's table, at eighty-five percent of rated capacity. / A refrigerator: about twelve hours. / A CPAP without humidifier: twenty-two. Ask its maker first. / A laptop: fifteen hours. / A Wi-Fi router: eighty-seven hours. / A fifty-five inch TV: eight point seven. / A microwave or a coffee maker: under one hour. / The station draws power itself while its outlets are on, so a router, a lamp or a CPAP runs far fewer hours. / A cold battery delivers less than its rating. / An ageing battery holds less than new. / Space heaters and most air conditioners drain it in under an hour. / Two-forty volt loads, like many well pumps, a dryer or central air, need two-forty volt output. / A half horsepower sump pump needs twenty-five hundred watts to start, and runs under an hour. / Six checks before you buy. One: prefer lithium iron phosphate, L F P, about three thousand cycles or more. / Over N M C, about five hundred to eight hundred. L F P is also safer to keep full for emergencies. / Two: rated watt hours times zero point eight five, divided by your device's watts. / One kilowatt hour runs a fridge half a day to a day, not several days. / Three: continuous watts above your largest single load. / Fridges and pumps need surge, often two to three times running watts. Peak watts on a listing are not what it sustains. / Four: pure sine wave. CPAPs and motors can run hot or fail on modified sine. / Five: for a PC or a CPAP on backup, a stated switchover in the low tens of milliseconds. No stated spec, no UPS. / Six: solar watts and voltage range against your panels, and add-on batteries. They decide a multi-day outage or a few hours. / One two-hundred watt panel brings back about six fifty to eight hundred watt hours on a sunny day. / Your house wiring? Only through a transfer switch or interlock fitted by a licensed electrician. / Never a cable with a plug on both ends: it backfeeds the house and can kill a line worker. / Below freezing, most stations refuse to charge, or slow right down. / For light camping, the EcoFlow River 2 line. Not for a fridge or a microwave. / For whole-home backup, the Anker Solix F3800, with two-forty volt output. Heavy and wheeled. / For strong solar, the Jackery Explorer Plus line. / On a budget, the Bluetti AC180. No expansion. / Tick your devices and see the hours for every pick: the link is in the description.",
+      "prompts": {
+        "voice": "am_michael",
+        "speed": 1.1,
+        "spec": {
+          "tag": "Portable power stations",
+          "fine": "Picks by AI models from their trained knowledge, with no web access. Nobody tested these products. Synthetic voice.",
+          "fineAlways": true,
+          "brand": {
+            "name": "1 Billion Models",
+            "accent_part": "",
+            "site": "1billionmodels.com",
+            "cta": "Size yours: 1billionmodels.com/portable-power-stations"
+          },
+          "scenes": [
+            {
+              "type": "hook",
+              "kicker": "Power out?",
+              "title": "Which power station, and how long will it run?",
+              "sub": "Two AI models chose on their own, with no web access.",
+              "say": "Which portable power station should you buy, and how long will it really run your things?"
+            },
+            {
+              "type": "verdict",
+              "label": "Both chose this product",
+              "name": "EcoFlow DELTA 2",
+              "why": "About 1 kWh of LiFePO4, an inverter for most kitchen and power-tool loads, fast recharging and solar input.",
+              "not": "Backpackers who only charge phones and laptops.",
+              "say": "Claude and GPT choose the same product: the EcoFlow Delta 2.",
+              "sayWhy": "Claude's reason: about one kilowatt hour of lithium iron phosphate, an inverter for most kitchen and power-tool loads, fast recharging, solar input and an expansion port.",
+              "sayNot": "Not for backpackers who only charge phones and laptops: it is heavy for that."
+            },
+            {
+              "type": "compare",
+              "title": "Each model's reasons",
+              "wide": true,
+              "items": [
+                {
+                  "price": "Claude",
+                  "name": "EcoFlow DELTA 2",
+                  "line": "LiFePO4 near 1 kWh, fast AC recharge, solar input, an expansion battery port.",
+                  "sound": "Not for: well pumps on a transfer switch.",
+                  "tone": "purple",
+                  "say": "Claude adds: not for running well pumps or central appliances through a transfer switch."
+                },
+                {
+                  "price": "GPT",
+                  "name": "EcoFlow DELTA 2",
+                  "line": "1,024Wh LiFePO4, 1,800W AC output, fast charging, expandable capacity.",
+                  "sound": "Not for: whole-home backup.",
+                  "tone": "purple",
+                  "say": "GPT: one thousand twenty-four watt hours, eighteen hundred watts out. Not for whole-home backup."
+                }
+              ]
+            },
+            {
+              "type": "facts",
+              "title": "Seen on the maker’s site, Nov 19, 2026",
+              "items": [
+                {
+                  "k": "EcoFlow US shop",
+                  "v": "Its DELTA 2 link opens a page titled DELTA 3",
+                  "tone": "yellow",
+                  "say": "A note from the page: on November nineteenth, EcoFlow's US shop link for the Delta 2 opened a Delta 3 page."
+                },
+                {
+                  "k": "So",
+                  "v": "Check the DELTA 2 is still sold new before you buy",
+                  "tone": "yellow",
+                  "say": "Check it is still sold new before you buy."
+                }
+              ]
+            },
+            {
+              "type": "facts",
+              "title": "Two more models, three answers each",
+              "items": [
+                {
+                  "k": "Gemini 4 Carbon",
+                  "v": "EcoFlow in 3 of 3",
+                  "tone": "purple",
+                  "say": "Gemini 4 Carbon named EcoFlow in three of three."
+                },
+                {
+                  "k": "Reflection Beam 1.0",
+                  "v": "EcoFlow in 3 of 3",
+                  "tone": "purple",
+                  "say": "Reflection Beam, an open-weights model, three of three."
+                },
+                {
+                  "k": "GPT 6.1 Sol",
+                  "v": "EcoFlow in 2 of 3",
+                  "tone": "purple",
+                  "say": "GPT, two of three. Each answer stands on its own: it is not a vote."
+                }
+              ],
+              "say": "Each model answered three times."
+            },
+            {
+              "type": "facts",
+              "title": "DELTA 2, one device, at 0.85 of capacity",
+              "items": [
+                {
+                  "k": "Refrigerator",
+                  "v": "about 12 h",
+                  "tone": "yellow",
+                  "say": "A refrigerator: about twelve hours."
+                },
+                {
+                  "k": "CPAP, no humidifier",
+                  "v": "22 h (ask its maker first)",
+                  "tone": "yellow",
+                  "say": "A CPAP without humidifier: twenty-two. Ask its maker first."
+                },
+                {
+                  "k": "Laptop",
+                  "v": "15 h",
+                  "tone": "yellow",
+                  "say": "A laptop: fifteen hours."
+                }
+              ],
+              "say": "The page's table, at eighty-five percent of rated capacity."
+            },
+            {
+              "type": "facts",
+              "title": "Same table, more devices",
+              "items": [
+                {
+                  "k": "Wi-Fi router",
+                  "v": "87 h",
+                  "tone": "yellow",
+                  "say": "A Wi-Fi router: eighty-seven hours."
+                },
+                {
+                  "k": "TV (LED, 55-inch)",
+                  "v": "8.7 h",
+                  "tone": "yellow",
+                  "say": "A fifty-five inch TV: eight point seven."
+                },
+                {
+                  "k": "Microwave, drip coffee",
+                  "v": "under 1 h",
+                  "tone": "red",
+                  "say": "A microwave or a coffee maker: under one hour."
+                }
+              ]
+            },
+            {
+              "type": "facts",
+              "title": "Why you get fewer hours",
+              "items": [
+                {
+                  "k": "Small loads",
+                  "v": "The station’s own draw cuts their hours",
+                  "tone": "red",
+                  "say": "The station draws power itself while its outlets are on, so a router, a lamp or a CPAP runs far fewer hours."
+                },
+                {
+                  "k": "Cold",
+                  "v": "A cold battery delivers less than its rating",
+                  "tone": "red",
+                  "say": "A cold battery delivers less than its rating."
+                },
+                {
+                  "k": "Age",
+                  "v": "An ageing battery holds less than new",
+                  "tone": "red",
+                  "say": "An ageing battery holds less than new."
+                }
+              ]
+            },
+            {
+              "type": "facts",
+              "title": "What a 1 kWh unit will not carry",
+              "items": [
+                {
+                  "k": "Heaters, most AC",
+                  "v": "Drain it in under an hour",
+                  "tone": "red",
+                  "say": "Space heaters and most air conditioners drain it in under an hour."
+                },
+                {
+                  "k": "240 V loads",
+                  "v": "Well pumps, a dryer, central air",
+                  "tone": "red",
+                  "say": "Two-forty volt loads, like many well pumps, a dryer or central air, need two-forty volt output."
+                },
+                {
+                  "k": "Sump pump, 1/2 HP",
+                  "v": "2,500 W to start; under 1 h",
+                  "tone": "red",
+                  "say": "A half horsepower sump pump needs twenty-five hundred watts to start, and runs under an hour."
+                }
+              ]
+            },
+            {
+              "type": "facts",
+              "title": "Check 1: battery chemistry",
+              "items": [
+                {
+                  "k": "Prefer LiFePO4 (LFP)",
+                  "v": "Typically 3,000+ cycles to 80% capacity",
+                  "tone": "green",
+                  "say": "Six checks before you buy. One: prefer lithium iron phosphate, L F P, about three thousand cycles or more."
+                },
+                {
+                  "k": "Over NMC",
+                  "v": "Typically 500 to 800 cycles",
+                  "tone": "red",
+                  "say": "Over N M C, about five hundred to eight hundred. L F P is also safer to keep full for emergencies."
+                }
+              ]
+            },
+            {
+              "type": "facts",
+              "title": "Check 2: capacity versus your load",
+              "items": [
+                {
+                  "k": "Runtime",
+                  "v": "Rated Wh × 0.85 ÷ your device’s actual watts",
+                  "tone": "green",
+                  "say": "Two: rated watt hours times zero point eight five, divided by your device's watts."
+                },
+                {
+                  "k": "A typical fridge on 1 kWh",
+                  "v": "Roughly half a day to a day, not several days",
+                  "tone": "yellow",
+                  "say": "One kilowatt hour runs a fridge half a day to a day, not several days."
+                }
+              ]
+            },
+            {
+              "type": "facts",
+              "title": "Check 3: continuous vs surge output",
+              "items": [
+                {
+                  "k": "Continuous watts",
+                  "v": "Must exceed your largest single load",
+                  "tone": "green",
+                  "say": "Three: continuous watts above your largest single load."
+                },
+                {
+                  "k": "Fridges, pumps",
+                  "v": "Surge headroom, often 2 to 3× running watts",
+                  "tone": "yellow",
+                  "say": "Fridges and pumps need surge, often two to three times running watts. Peak watts on a listing are not what it sustains."
+                }
+              ]
+            },
+            {
+              "type": "facts",
+              "title": "Checks 4 and 5: the inverter",
+              "items": [
+                {
+                  "k": "Pure sine wave",
+                  "v": "Reject modified sine wave",
+                  "tone": "green",
+                  "say": "Four: pure sine wave. CPAPs and motors can run hot or fail on modified sine."
+                },
+                {
+                  "k": "UPS switchover",
+                  "v": "Stated, in the low tens of milliseconds or less",
+                  "tone": "green",
+                  "say": "Five: for a PC or a CPAP on backup, a stated switchover in the low tens of milliseconds. No stated spec, no UPS."
+                }
+              ]
+            },
+            {
+              "type": "facts",
+              "title": "Check 6: solar input and expansion",
+              "items": [
+                {
+                  "k": "Solar input",
+                  "v": "Max watts and voltage range against your panels",
+                  "tone": "green",
+                  "say": "Six: solar watts and voltage range against your panels, and add-on batteries. They decide a multi-day outage or a few hours."
+                },
+                {
+                  "k": "One 200 W panel",
+                  "v": "About 650 to 800 Wh back on a sunny day",
+                  "tone": "yellow",
+                  "say": "One two-hundred watt panel brings back about six fifty to eight hundred watt hours on a sunny day."
+                }
+              ]
+            },
+            {
+              "type": "facts",
+              "title": "Before you plug it in",
+              "items": [
+                {
+                  "k": "Your house",
+                  "v": "Only via a transfer switch or interlock",
+                  "tone": "green",
+                  "say": "Your house wiring? Only through a transfer switch or interlock fitted by a licensed electrician."
+                },
+                {
+                  "k": "Wall outlet",
+                  "v": "Never a cord with two plugs: it backfeeds",
+                  "tone": "red",
+                  "say": "Never a cable with a plug on both ends: it backfeeds the house and can kill a line worker."
+                },
+                {
+                  "k": "Below 32 °F",
+                  "v": "Most refuse to charge or slow right down",
+                  "tone": "yellow",
+                  "say": "Below freezing, most stations refuse to charge, or slow right down."
+                }
+              ]
+            },
+            {
+              "type": "compare",
+              "title": "If the DELTA 2 is not you",
+              "wide": true,
+              "items": [
+                {
+                  "price": "Camping",
+                  "name": "EcoFlow RIVER 2",
+                  "line": "Small, light LiFePO4 units for laptops, CPAP, lights and phones over a weekend.",
+                  "sound": "Not for: a fridge, microwave or power tools.",
+                  "tone": "green",
+                  "say": "For light camping, the EcoFlow River 2 line. Not for a fridge or a microwave."
+                },
+                {
+                  "price": "Home",
+                  "name": "Anker SOLIX F3800",
+                  "line": "Multi-kWh, 120/240V split-phase output to feed a panel through a transfer switch.",
+                  "sound": "Not for: renters, campers, carrying it.",
+                  "tone": "green",
+                  "say": "For whole-home backup, the Anker Solix F3800, with two-forty volt output. Heavy and wheeled."
+                }
+              ]
+            },
+            {
+              "type": "compare",
+              "title": "Two more, by need",
+              "wide": true,
+              "items": [
+                {
+                  "price": "Solar",
+                  "name": "Jackery Explorer Plus",
+                  "line": "LiFePO4, simple controls, matching solar panels and expansion batteries.",
+                  "sound": "Not for: app-heavy setups.",
+                  "tone": "green",
+                  "say": "For strong solar, the Jackery Explorer Plus line."
+                },
+                {
+                  "price": "Budget",
+                  "name": "Bluetti AC180",
+                  "line": "LiFePO4 and a capable inverter at a lower tier, with fast wall charging.",
+                  "sound": "Not for: expansion or 240V output.",
+                  "tone": "green",
+                  "say": "On a budget, the Bluetti AC180. No expansion."
+                }
+              ]
+            },
+            {
+              "type": "end",
+              "cta": "Size yours",
+              "title": "Tick your devices and see the hours, for every pick on the page.",
+              "site": "1billionmodels.com/portable-power-stations",
+              "say": "Tick your devices and see the hours for every pick: the link is in the description."
+            }
+          ]
+        }
+      },
+      "ai": {
+        "generated": false,
+        "realistic": false
+      }
+    },
+    {
       "id": "2026-W50-answer-engagement-ring-how-many-prongs",
       "format": "answer",
       "networks": [
