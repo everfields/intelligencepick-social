@@ -20,5 +20,28 @@
   "earliest": "2026-11-16T00:00:00Z",
   "options": {
     "long_form": true
+  },
+  "intake": {
+    "ok": true,
+    "at": "2026-12-02T08:07:28Z",
+    "problems": [],
+    "warnings": [],
+    "probe": {
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 257.5,
+      "video_codec": "h264",
+      "pix_fmt": "yuv420p",
+      "fps": 30.0,
+      "audio_codec": "aac",
+      "bytes": 18952313
+    },
+    "phash": [
+      "7e2e575b02840600",
+      "677e188002140600",
+      "53783b367b000600",
+      "6e302e8090290600",
+      "7f47278f42000600"
+    ]
   }
 }
