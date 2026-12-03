@@ -1,0 +1,21 @@
+{
+  "id": "2026-W50-answer-midi-keyboard-how-many-keys-tiktok",
+  "network": "tiktok",
+  "format": "answer",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-answer-midi-keyboard-how-many-keys.mp4",
+    "sha256": "dec1b4da677e4d3ec9deeb0b8535bb15342ca6df6f864748808ccbbec7f3e99f",
+    "kind": "video"
+  },
+  "caption": "Does a MIDI controller make sound by itself? No. It sends note data to a computer, tablet or hardware synth, and that device makes the sound. Claude picks the Arturia MiniLab 3; GPT picks the Arturia KeyLab Essential 49 mk3. 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases. AI-made video.",
+  "title": "How many keys does a MIDI keyboard need? What Claude and GPT would buy",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-06T00:08:00Z"
+}
