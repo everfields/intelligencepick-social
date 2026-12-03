@@ -1,0 +1,21 @@
+{
+  "id": "2026-W50-answer-skincare-set-carry-on-3-4-oz-tiktok",
+  "network": "tiktok",
+  "format": "answer",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-answer-skincare-set-carry-on-3-4-oz.mp4",
+    "sha256": "c9a0bade9e2ff0694d7a19efd8d0ec443067298f6f1232666cda922413722c22",
+    "kind": "video"
+  },
+  "caption": "Many sets look large but contain deluxe samples that run out within weeks: compare the volume of each item with the full-size version. Claude picks CeraVe; GPT picks The Ordinary The Daily Set; very sensitive skin: Cetaphil. 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases. AI-made video.",
+  "title": "Can a skincare set go in your carry-on? What Claude and GPT would buy",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-06T00:10:00Z"
+}
