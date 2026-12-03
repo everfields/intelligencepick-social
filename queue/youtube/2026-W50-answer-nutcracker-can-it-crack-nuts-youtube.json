@@ -1,0 +1,21 @@
+{
+  "id": "2026-W50-answer-nutcracker-can-it-crack-nuts-youtube",
+  "network": "youtube",
+  "format": "answer",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-answer-nutcracker-can-it-crack-nuts.mp4",
+    "sha256": "0b8e8fb8c0ce4dcab104c8eb5ba7aef03bcc0350e005de2d8c7ab02502a57713",
+    "kind": "video"
+  },
+  "caption": "Treat painted collector nutcrackers as decorative only. Forcing hard nuts can crack the jaw lever and chip the paint. Claude picks Steinbach; GPT picks Kurt Adler Hollywood Nutcrackers. https://1billionmodels.com/home-and-kitchen/seasonal-decor/christmas-nutcrackers?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "Can a Christmas nutcracker actually crack nuts? What Claude and GPT would buy",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-06T00:03:00Z"
+}
