@@ -1,0 +1,21 @@
+{
+  "id": "2026-W49-answer-new-film-camera-half-frame-tiktok",
+  "network": "tiktok",
+  "format": "answer",
+  "batch": "2026-W49",
+  "media": {
+    "file": "2026-W49-answer-new-film-camera-half-frame.mp4",
+    "sha256": "7466fe4f8e670a4d14fa0921a94cd7f9b97ecfb9f4e6c809c093ee02b02c7d64",
+    "kind": "video"
+  },
+  "caption": "Both AI models pick the Pentax 17: new, half-frame, twice the shots per roll. Want instant prints or a manual camera to learn on? Each has its own pick. Buying used: check seals, shutter and haze. 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. AI-made video.",
+  "title": "Buying a film camera new? The pick both AI models make",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-11-26T00:00:00Z"
+}
