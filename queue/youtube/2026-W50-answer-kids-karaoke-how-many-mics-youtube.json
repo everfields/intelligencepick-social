@@ -1,0 +1,21 @@
+{
+  "id": "2026-W50-answer-kids-karaoke-how-many-mics-youtube",
+  "network": "youtube",
+  "format": "answer",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-answer-kids-karaoke-how-many-mics.mp4",
+    "sha256": "e603969f6506efdce79bb7696880932c97b2a849d113140fb555183b9d902893",
+    "kind": "video"
+  },
+  "caption": "Two mics if siblings or friends will sing together. Single-mic units cause fights at parties. Claude picks The Singing Machine; GPT picks the VTech Kidi Star Karaoke Machine. https://1billionmodels.com/toys-and-games/kids-electronics/kids-karaoke-machines?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "How many mics does a kids' karaoke machine need? What Claude and GPT pick",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-06T00:15:00Z"
+}
