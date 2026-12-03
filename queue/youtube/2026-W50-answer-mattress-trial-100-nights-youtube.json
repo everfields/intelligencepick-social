@@ -1,0 +1,21 @@
+{
+  "id": "2026-W50-answer-mattress-trial-100-nights-youtube",
+  "network": "youtube",
+  "format": "answer",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-answer-mattress-trial-100-nights.mp4",
+    "sha256": "5d2e38d892a327a6a5124a14b5eae8b2e3d69bf5f4d603fcc63ff78487e2c029",
+    "kind": "video"
+  },
+  "caption": "Prefer a home trial of at least 100 nights and a written warranty that defines the sag depth it covers. Claude picks the Signature Design by Ashley Chime Hybrid; GPT picks the Saatva Classic.\nType 1billionmodels.com/mattresses-and-box-springs for every pick and check. https://1billionmodels.com/home-and-kitchen/furniture/bedroom-furniture/mattresses-and-box-springs?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "How long should a mattress trial be? What Claude and GPT would buy",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-06T00:05:00Z"
+}
