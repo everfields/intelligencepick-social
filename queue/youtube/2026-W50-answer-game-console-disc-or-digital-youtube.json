@@ -1,0 +1,21 @@
+{
+  "id": "2026-W50-answer-game-console-disc-or-digital-youtube",
+  "network": "youtube",
+  "format": "answer",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-answer-game-console-disc-or-digital.mp4",
+    "sha256": "3129fdb925df49bd57713e247bcd2d3b9a8231460d945c7bdaf13375d7e7300d",
+    "kind": "video"
+  },
+  "caption": "Get a disc-drive model if you buy used, rent or resell games, or already own physical games. Digital-only consoles lock you into digital purchases. Claude picks the Sony PlayStation 5; GPT picks the Nintendo Switch OLED Model. https://1billionmodels.com/electronics/video-game-consoles-and-accessories?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "Disc or digital: which game console should you buy? What Claude and GPT pick",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-06T00:06:00Z"
+}

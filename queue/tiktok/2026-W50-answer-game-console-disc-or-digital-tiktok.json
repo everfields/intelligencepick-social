@@ -1,0 +1,21 @@
+{
+  "id": "2026-W50-answer-game-console-disc-or-digital-tiktok",
+  "network": "tiktok",
+  "format": "answer",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-answer-game-console-disc-or-digital.mp4",
+    "sha256": "3129fdb925df49bd57713e247bcd2d3b9a8231460d945c7bdaf13375d7e7300d",
+    "kind": "video"
+  },
+  "caption": "On the avoid list: assuming any NVMe SSD works in a PS5. It must meet Sony's speed and heatsink requirements. Claude picks the Sony PlayStation 5; GPT picks the Nintendo Switch OLED Model. 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases. AI-made video.",
+  "title": "Disc or digital: which game console should you buy? What Claude and GPT pick",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-06T00:06:00Z"
+}
