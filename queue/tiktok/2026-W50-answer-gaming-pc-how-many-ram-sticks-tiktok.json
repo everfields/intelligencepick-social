@@ -1,0 +1,21 @@
+{
+  "id": "2026-W50-answer-gaming-pc-how-many-ram-sticks-tiktok",
+  "network": "tiktok",
+  "format": "answer",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-answer-gaming-pc-how-many-ram-sticks.mp4",
+    "sha256": "1e41cea5be3c9909ed23d8dccf4748812744996438829e93151f62ac190c046c",
+    "kind": "video"
+  },
+  "caption": "A weak power supply is the most common upgrade blocker in prebuilts. Closed front panels make modern GPUs throttle. Claude picks the Lenovo Legion Tower 5; GPT picks the Dell XPS Desktop 8960. 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases. AI-made video.",
+  "title": "How many RAM sticks should a gaming tower have? What Claude and GPT would buy",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-06T00:04:00Z"
+}
