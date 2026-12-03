@@ -17,5 +17,30 @@
     "realistic": false
   },
   "trial": false,
-  "earliest": "2026-11-26T00:00:00Z"
+  "earliest": "2026-11-26T00:00:00Z",
+  "intake": {
+    "ok": false,
+    "at": "2026-12-03T19:20:24Z",
+    "problems": [
+      "near-duplicate of 2026-W49-answer-fire-tv-stick-which-one-tiktok (distance 9.0)"
+    ],
+    "warnings": [],
+    "probe": {
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 32.867,
+      "video_codec": "h264",
+      "pix_fmt": "yuv420p",
+      "fps": 30.0,
+      "audio_codec": "aac",
+      "bytes": 2966749
+    },
+    "phash": [
+      "7b33270000001700",
+      "7b2d361f80801700",
+      "6f0f6f008a101700",
+      "7a3b308002101700",
+      "7a905b483a001700"
+    ]
+  }
 }
