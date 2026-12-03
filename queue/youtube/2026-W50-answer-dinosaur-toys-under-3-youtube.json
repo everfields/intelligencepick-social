@@ -1,0 +1,21 @@
+{
+  "id": "2026-W50-answer-dinosaur-toys-under-3-youtube",
+  "network": "youtube",
+  "format": "answer",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-answer-dinosaur-toys-under-3.mp4",
+    "sha256": "07ecd9a9d1866ff5d20d10c1367d6b028b9bd4b8f4094485f892c0843ec43684",
+    "kind": "video"
+  },
+  "caption": "For toddlers: Learning Resources Jumbo Dinosaurs. Big, rounded dinosaurs are sized and shaped for small hands. Claude picks Papo, not for toddlers; GPT picks the Schleich DINOSAURS Tyrannosaurus rex (14587), not for children under 4. https://1billionmodels.com/toys-and-games/toy-figures-and-playsets/kids-play-dinosaur-and-prehistoric-creature-figures?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "Which dinosaur toys suit a child under 3? What Claude and GPT would buy",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-06T00:14:00Z"
+}
