@@ -1,0 +1,21 @@
+{
+  "id": "2026-W50-answer-dog-gift-box-power-chewer-v2-youtube",
+  "network": "youtube",
+  "format": "answer",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-answer-dog-gift-box-power-chewer-v2.mp4",
+    "sha256": "0c54eb9ec94295bf0a93dfd2a0b6d6d1a34cb46d3521fce510d583ab30432c2f",
+    "kind": "video"
+  },
+  "caption": "Rawhide in a gift box can cause blockages, so read what is inside before you buy. GPT picks Bonne et Filou Dog Macarons; Claude picks BARK. https://1billionmodels.com/pet-supplies/dog-supplies/dog-gift-sets?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "Dog gift box for a power chewer: what GPT and Claude would pick",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-06T00:12:00Z"
+}
