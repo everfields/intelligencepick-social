@@ -1,0 +1,21 @@
+{
+  "id": "2026-W50-answer-doll-playset-what-scale-fits-youtube",
+  "network": "youtube",
+  "format": "answer",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-answer-doll-playset-what-scale-fits.mp4",
+    "sha256": "09b03f93f9f4ac83ab69b9b0314a0c60fda24dfdfd7de5b441a21269b22cb569",
+    "kind": "video"
+  },
+  "caption": "The playset must be sized for the dolls the child already owns, for example roughly 1:6 for standard fashion dolls, small-figure scale for critter families, and 18-inch scale for play dolls. Claude picks Calico Critters; GPT picks the Barbie Dreamhouse. https://1billionmodels.com/toys-and-games/dolls-and-accessories/doll-playsets?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "What scale doll playset fits the dolls you have? What Claude and GPT would buy",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-06T00:13:00Z"
+}
