@@ -1,0 +1,21 @@
+{
+  "id": "2026-W50-answer-countertop-dishwasher-18-inch-clearance-youtube",
+  "network": "youtube",
+  "format": "answer",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-answer-countertop-dishwasher-18-inch-clearance.mp4",
+    "sha256": "615e0689de70c2bd1e08a409ac08f6afa3ee574e1be875a926c98812f1a62e38",
+    "kind": "video"
+  },
+  "caption": "Measure the height from counter to upper cabinet. Most units are a little under 18 in tall and need room above the door to load. Claude picks Comfee; GPT picks the Farberware Professional FCD06ABBWHA. https://1billionmodels.com/appliances/dishwashers/countertop-dishwashers?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=answer\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "Will a countertop dishwasher fit under your cabinets? What Claude and GPT pick",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-06T00:20:00Z"
+}
