@@ -1,0 +1,21 @@
+{
+  "id": "2026-W50-answer-vr-headset-storage-128gb-tiktok",
+  "network": "tiktok",
+  "format": "answer",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-answer-vr-headset-storage-128gb.mp4",
+    "sha256": "84aa7e8c0ecc5683201543ed411e354e7b79ebd4e217b07ca9052317584233e9",
+    "kind": "video"
+  },
+  "caption": "Quest 3 runs 2064x2208 per eye versus 1832x1920 on the Quest 3S; higher matters most for text, video and productivity. Claude and GPT choose the same product: Meta Quest 3. Lowest-cost entry: Meta Quest 3S. 1billionmodels.com\n\nTwo AI models (Claude Opus 5.5, GPT 6.1 Sol) chose with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases. AI-made video.",
+  "title": "How much storage does a VR headset need? The headset Claude and GPT pick",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-06T00:01:00Z"
+}
