@@ -20,12 +20,12 @@
         "answer": {
           "posts": 11,
           "median_views": 42,
-          "best_views": 134,
-          "best_vs_floor": 3.19,
+          "best_views": 139,
+          "best_vs_floor": 3.31,
           "state": "live"
         }
       }
     }
   },
-  "at": "2026-12-04T14:57:45Z"
+  "at": "2026-12-04T22:33:39Z"
 }
