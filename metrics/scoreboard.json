@@ -7,7 +7,7 @@
         "answer": {
           "posts": 13,
           "median_views": 625,
-          "best_views": 669,
+          "best_views": 670,
           "best_vs_floor": 1.07,
           "state": "kill"
         }
@@ -15,17 +15,17 @@
     },
     "youtube": {
       "posts_with_numbers": 12,
-      "floor": 36.5,
+      "floor": 39.5,
       "formats": {
         "answer": {
           "posts": 12,
-          "median_views": 36.5,
-          "best_views": 141,
-          "best_vs_floor": 3.86,
+          "median_views": 39.5,
+          "best_views": 144,
+          "best_vs_floor": 3.65,
           "state": "live"
         }
       }
     }
   },
-  "at": "2026-12-05T07:56:52Z"
+  "at": "2026-12-05T18:06:07Z"
 }
