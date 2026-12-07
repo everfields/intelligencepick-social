@@ -14,18 +14,18 @@
       }
     },
     "youtube": {
-      "posts_with_numbers": 13,
-      "floor": 43,
+      "posts_with_numbers": 14,
+      "floor": 41.5,
       "formats": {
         "answer": {
-          "posts": 13,
-          "median_views": 43,
-          "best_views": 153,
-          "best_vs_floor": 3.56,
+          "posts": 14,
+          "median_views": 41.5,
+          "best_views": 156,
+          "best_vs_floor": 3.76,
           "state": "live"
         }
       }
     }
   },
-  "at": "2026-12-07T00:20:15Z"
+  "at": "2026-12-07T08:33:36Z"
 }
