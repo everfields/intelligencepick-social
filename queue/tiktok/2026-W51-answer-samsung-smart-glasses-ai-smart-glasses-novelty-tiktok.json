@@ -1,0 +1,22 @@
+{
+  "id": "2026-W51-answer-samsung-smart-glasses-ai-smart-glasses-novelty-tiktok",
+  "network": "tiktok",
+  "format": "answer",
+  "batch": "2026-W51",
+  "media": {
+    "file": "2026-W51-answer-samsung-smart-glasses-ai-smart-glasses-novelty.mp4",
+    "sha256": "c5db874a5f0b783d8bee8373cd8f572e79f55222fe0df5180091e64670aa9527",
+    "kind": "video"
+  },
+  "caption": "Waiting for Samsung's Gemini glasses? On December 9 its page gave no sale date. They have a camera but no display, take prescription lenses, and need both a Samsung and a Google account to activate. Samsung's page and our picks: 1billionmodels.com/samsung-smart-glasses-ai-smart-glasses\n\nIndependent: not made or paid for by Samsung, Warby Parker, Gentle Monster or Meta. AI pick made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases. AI-made video.",
+  "title": "Samsung's Gemini smart glasses: is there a release date yet?",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-11-15T05:00:00Z",
+  "latest": "2026-12-24T00:00:00Z"
+}
