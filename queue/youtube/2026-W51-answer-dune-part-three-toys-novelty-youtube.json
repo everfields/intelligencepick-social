@@ -1,0 +1,22 @@
+{
+  "id": "2026-W51-answer-dune-part-three-toys-novelty-youtube",
+  "network": "youtube",
+  "format": "answer",
+  "batch": "2026-W51",
+  "media": {
+    "file": "2026-W51-answer-dune-part-three-toys-novelty.mp4",
+    "sha256": "001e83bbe4818f006e69a246c1951b46298799a3bd53d1dbe97547cce9e56678",
+    "kind": "video"
+  },
+  "caption": "Dune: Part Three opens in US theaters on December 18. When we checked on December 8, Funko's own store had the Pops: Chani (Crouching), Paul Atreides and Alia at $14.99, a Pop! Moment of Paul with a sandworm at $34.99, its Dune page marking them Low Stock. McFarlane's 7-inch Paul and Chani are pre-orders at $31.99 dated January 2027, and LEGO's 1,837-piece sandworm goes on sale January 1. Every store page and the day we read it: https://1billionmodels.com/radar/dune-part-three/toys?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=novelty&utm_content=dune-part-three-toys\n\nIndependent: not made or paid for by Legendary, Warner Bros., Funko, McFarlane Toys or LEGO. The AI pick (Claude Opus 5.5) was made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "Dune: Part Three toys: which you can buy now, which ship in 2027",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-11-15T00:00:00Z",
+  "latest": "2026-12-21T00:00:00Z"
+}
