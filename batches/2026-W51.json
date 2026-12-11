@@ -4,7 +4,10 @@
     {
       "id": "2026-W51-answer-dune-part-three-toys-novelty",
       "format": "answer",
-      "networks": ["youtube", "tiktok"],
+      "networks": [
+        "youtube",
+        "tiktok"
+      ],
       "title": "Dune: Part Three toys: which you can buy now, which ship in 2027",
       "caption": "Dune: Part Three opens in US theaters on December 18. When we checked on December 8, Funko's own store had the Pops: Chani (Crouching), Paul Atreides and Alia at $14.99, a Pop! Moment of Paul with a sandworm at $34.99, its Dune page marking them Low Stock. McFarlane's 7-inch Paul and Chani are pre-orders at $31.99 dated January 2027, and LEGO's 1,837-piece sandworm goes on sale January 1. Every store page and the day we read it: https://1billionmodels.com/radar/dune-part-three/toys?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=novelty&utm_content=dune-part-three-toys\n\nIndependent: not made or paid for by Legendary, Warner Bros., Funko, McFarlane Toys or LEGO. The AI pick (Claude Opus 5.5) was made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases.",
       "captions": {
@@ -40,9 +43,30 @@
               "type": "compare",
               "title": "Orderable on Dec 8: Funko",
               "items": [
-                { "price": "$14.99", "name": "Pop! Chani (Crouching)", "line": "Funko's store, about 3.5 inches, in its Dune Part Three collection", "sound": "In stock", "tone": "green", "say": "At Funko, Pop Chani, fourteen ninety-nine." },
-                { "price": "$14.99", "name": "Pop! Paul Atreides", "line": "Funko's store; its Dune page marked it Low Stock", "sound": "Low stock", "tone": "yellow", "say": "Paul, the same price, marked low stock." },
-                { "price": "$34.99", "name": "Pop! Moment: Paul with Sandworm", "line": "Funko's store; its Dune page marked it Low Stock", "sound": "Low stock", "tone": "yellow", "say": "Paul with a sandworm, thirty-four ninety-nine." }
+                {
+                  "price": "$14.99",
+                  "name": "Pop! Chani (Crouching)",
+                  "line": "Funko's store, about 3.5 inches, in its Dune Part Three collection",
+                  "sound": "In stock",
+                  "tone": "green",
+                  "say": "At Funko, Pop Chani, fourteen ninety-nine."
+                },
+                {
+                  "price": "$14.99",
+                  "name": "Pop! Paul Atreides",
+                  "line": "Funko's store; its Dune page marked it Low Stock",
+                  "sound": "Low stock",
+                  "tone": "yellow",
+                  "say": "Paul, the same price, marked low stock."
+                },
+                {
+                  "price": "$34.99",
+                  "name": "Pop! Moment: Paul with Sandworm",
+                  "line": "Funko's store; its Dune page marked it Low Stock",
+                  "sound": "Low stock",
+                  "tone": "yellow",
+                  "say": "Paul with a sandworm, thirty-four ninety-nine."
+                }
               ],
               "note": "Not confirmed that Paul and the Moment Pop are from Part Three."
             },
@@ -50,9 +74,24 @@
               "type": "facts",
               "title": "Coming in 2027",
               "items": [
-                { "k": "McFarlane 7-inch", "v": "Paul, Chani: pre-order, $31.99, dated January", "tone": "yellow", "say": "McFarlane's seven-inch Paul and Chani are pre-orders, dated January." },
-                { "k": "Deluxe Paul", "v": "Elite Edition: pre-order, $52.99, dated February", "tone": "yellow", "say": "The deluxe Paul, February." },
-                { "k": "LEGO sandworm", "v": "Icons 11392: 1,837 pieces, 18+, from Jan 1", "tone": "purple", "say": "And LEGO's sandworm, for adults, from January first." }
+                {
+                  "k": "McFarlane 7-inch",
+                  "v": "Paul, Chani: pre-order, $31.99, dated January",
+                  "tone": "yellow",
+                  "say": "McFarlane's seven-inch Paul and Chani are pre-orders, dated January."
+                },
+                {
+                  "k": "Deluxe Paul",
+                  "v": "Elite Edition: pre-order, $52.99, dated February",
+                  "tone": "yellow",
+                  "say": "The deluxe Paul, February."
+                },
+                {
+                  "k": "LEGO sandworm",
+                  "v": "Icons 11392: 1,837 pieces, 18+, from Jan 1",
+                  "tone": "purple",
+                  "say": "And LEGO's sandworm, for adults, from January first."
+                }
               ]
             },
             {
@@ -74,7 +113,674 @@
           ]
         }
       },
-      "ai": { "generated": false, "realistic": false }
+      "ai": {
+        "generated": false,
+        "realistic": false
+      }
+    },
+    {
+      "id": "2026-W51-answer-angry-birds-movie-3-toys-novelty",
+      "format": "answer",
+      "networks": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Angry Birds Movie 3 toys: can they be under the tree this Christmas?",
+      "caption": "The Angry Birds Movie 3 opens in US theaters on December 23, moved up from January 29, 2027. On December 10, ToyWiz took pre-orders for The Loyal Subjects' film plush, a 12-inch Red that rolls into a ball at $26.99 and a Red, Olly and Fuzzy set at $44.99, and every listing we read gave January 2027 as the release, after Christmas. Until then Claude's plush pick is Squishmallows, which are not tied to the film. Each pre-order, its price and the day we read it: https://1billionmodels.com/radar/angry-birds-movie-3/toys?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=novelty&utm_content=angry-birds-movie-3-toys\n\nIndependent: not made or paid for by Rovio, Paramount, The Loyal Subjects or ToyWiz. The AI pick (Claude Opus 5.5) was made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases.",
+      "captions": {
+        "tiktok": "An Angry Birds fan on your list? The film opens December 23, but every pre-order we read for its plush, Red, Olly and Fuzzy included, gives January 2027 as the release. The CheeBee mystery capsules too: ten figures, the rare ones from 1 in 20 to 1 in 80. Pre-orders and prices as we checked them: 1billionmodels.com/angry-birds-movie-3-toys\n\nIndependent: not made or paid for by Rovio, Paramount, The Loyal Subjects or ToyWiz. AI pick made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases. AI-made video."
+      },
+      "earliest": "2026-11-15T01:00:00Z",
+      "latest": "2026-12-27T00:00:00Z",
+      "page": "https://1billionmodels.com/radar/angry-birds-movie-3/toys",
+      "link": "https://1billionmodels.com/radar/angry-birds-movie-3/toys?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=novelty&utm_content=angry-birds-movie-3-toys",
+      "script": "The Angry Birds Movie 3 opens Dec 23: can its toys be under the tree? / Dates: moved up from Jan 29, 2027; toy partner The Loyal Subjects; every pre-order says January 2027. / ToyWiz pre-orders Dec 10: Red 2-in-1 $26.99, Red, Olly and Fuzzy set $44.99, CheeBee capsule $8.99. / Until then Claude picks Squishmallows, not an Angry Birds toy. / Where to buy: one billion models dot com slash angry birds movie three toys.",
+      "prompts": {
+        "voice": "am_michael",
+        "speed": 1.15,
+        "spec": {
+          "tag": "The Angry Birds Movie 3 · toys",
+          "fine": "Independent: not made or paid for by Rovio, Paramount, The Loyal Subjects or ToyWiz. Prices and status as checked on Dec 10, 2026. AI pick made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases.",
+          "fineAlways": true,
+          "brand": {
+            "name": "1 Billion Models",
+            "accent_part": "",
+            "site": "1billionmodels.com",
+            "cta": "Where to buy: 1billionmodels.com"
+          },
+          "scenes": [
+            {
+              "type": "hook",
+              "kicker": "The Angry Birds Movie 3 toys",
+              "title": "In theaters Dec 23. Can the toys be under the tree?",
+              "sub": "Each pre-order we read, checked December 10, 2026.",
+              "say": "The Angry Birds Movie 3 opens December twenty-third. Can its toys be under the tree?"
+            },
+            {
+              "type": "facts",
+              "title": "What the dates say",
+              "items": [
+                {
+                  "k": "In theaters",
+                  "v": "Dec 23, moved up from Jan 29, 2027",
+                  "tone": "purple",
+                  "say": "The film was moved up to December twenty-third."
+                },
+                {
+                  "k": "Toy partner",
+                  "v": "The Loyal Subjects, named by Rovio",
+                  "tone": "purple",
+                  "say": "Rovio's toy partner is The Loyal Subjects."
+                },
+                {
+                  "k": "Every pre-order",
+                  "v": "Release given as January 2027",
+                  "tone": "yellow",
+                  "say": "And every pre-order we read gives January 2027. That is after Christmas."
+                }
+              ]
+            },
+            {
+              "type": "compare",
+              "title": "Pre-orders at ToyWiz, Dec 10",
+              "items": [
+                {
+                  "price": "$26.99",
+                  "name": "Red 12-inch 2-in-1 plush",
+                  "line": "Rolls into a ball; 12 in sitting, 14 standing",
+                  "sound": "Pre-order",
+                  "tone": "yellow",
+                  "say": "Red's two-in-one plush, twenty-six ninety-nine."
+                },
+                {
+                  "price": "$44.99",
+                  "name": "Red, Olly and Fuzzy set",
+                  "line": "Red 9 in, Baby Olly 8 in, Fuzzy the Spider 5 in",
+                  "sound": "Pre-order",
+                  "tone": "yellow",
+                  "say": "Red, Olly and Fuzzy, forty-four ninety-nine."
+                },
+                {
+                  "price": "$8.99",
+                  "name": "CheeBee mystery capsule",
+                  "line": "One random 1.5-inch figure of ten",
+                  "sound": "Pre-order",
+                  "tone": "yellow",
+                  "say": "A mystery capsule, eight ninety-nine."
+                }
+              ]
+            },
+            {
+              "type": "verdict",
+              "title": "Before the film plush ship",
+              "label": "Claude Opus 5.5 · AI pick",
+              "name": "Squishmallows",
+              "why": "Our AI pick for plush figure toys, the brand as a whole: soft fill and a huge range of characters. Chosen by 1 of 2 models.",
+              "not": "a child who wants a detailed likeness of Red.",
+              "say": "Until then, Claude picks Squishmallows. They are not Angry Birds toys."
+            },
+            {
+              "type": "end",
+              "cta": "Where to buy",
+              "title": "Every pre-order, its price and the day we checked.",
+              "site": "1billionmodels.com/angry-birds-movie-3-toys",
+              "say": "Where to buy: one billion models dot com slash angry birds movie three toys."
+            }
+          ]
+        }
+      },
+      "ai": {
+        "generated": false,
+        "realistic": false
+      }
+    },
+    {
+      "id": "2026-W51-answer-anbernic-rg-dds-handheld-novelty",
+      "format": "answer",
+      "networks": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "ANBERNIC RG DDS: can you order the dual-screen handheld now?",
+      "caption": "ANBERNIC's RG DDS is a clamshell Android handheld with a 4.7-inch screen on top and a 4-inch one below. On December 10 its own store had it in stock, shipped from China: $299.99 with 8GB and 128GB, $364.99 with 12GB and 256GB. The US-warehouse option could not be ordered on December 8. For Nintendo's own games, Claude's pick is the Nintendo Switch 2, which is not tied to the RG DDS. Both store pages and the day we read them: https://1billionmodels.com/radar/anbernic-rg-dds/handheld?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=novelty&utm_content=anbernic-rg-dds-handheld\n\nIndependent: not made or paid for by ANBERNIC, Retroid or Nintendo. The AI pick (Claude Opus 5.5) was made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases.",
+      "captions": {
+        "tiktok": "Want ANBERNIC's dual-screen RG DDS? On December 10 its own store had both versions in stock, shipped from China, from $299.99. Retroid's Pocket Duo, the other dual-screen Android handheld, says it has shipped since mid-October. Prices and stock as we checked them: 1billionmodels.com/anbernic-rg-dds-handheld\n\nIndependent: not made or paid for by ANBERNIC, Retroid or Nintendo. AI pick made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases. AI-made video."
+      },
+      "earliest": "2026-11-15T02:00:00Z",
+      "latest": "2026-12-21T00:00:00Z",
+      "page": "https://1billionmodels.com/radar/anbernic-rg-dds/handheld",
+      "link": "https://1billionmodels.com/radar/anbernic-rg-dds/handheld?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=novelty&utm_content=anbernic-rg-dds-handheld",
+      "script": "ANBERNIC's dual-screen RG DDS: can you order one now? / In stock at ANBERNIC Dec 10, shipped from China: 8GB $299.99, 12GB $364.99; US warehouse could not be ordered Dec 8. / For Nintendo's own games Claude picks the Switch 2. / What the makers list: two screens, Retroid Pocket Duo shipping since mid-October, 15-day refund. / Where to buy: one billion models dot com slash anbernic r g d d s handheld.",
+      "prompts": {
+        "voice": "am_michael",
+        "speed": 1.15,
+        "spec": {
+          "tag": "ANBERNIC RG DDS · handheld",
+          "fine": "Independent: not made or paid for by ANBERNIC, Retroid or Nintendo. Prices and stock as checked on Dec 10, 2026. AI pick made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases.",
+          "fineAlways": true,
+          "brand": {
+            "name": "1 Billion Models",
+            "accent_part": "",
+            "site": "1billionmodels.com",
+            "cta": "Where to buy: 1billionmodels.com"
+          },
+          "scenes": [
+            {
+              "type": "hook",
+              "kicker": "ANBERNIC RG DDS",
+              "title": "Two screens, one clamshell. Can you order it now?",
+              "sub": "ANBERNIC's own store, checked December 10, 2026.",
+              "say": "ANBERNIC's dual-screen RG DDS. Can you actually order one now?"
+            },
+            {
+              "type": "compare",
+              "title": "At ANBERNIC on Dec 10",
+              "items": [
+                {
+                  "price": "$299.99",
+                  "name": "RG DDS 8GB + 128GB",
+                  "line": "Shipped from China; Glacier White, Basalt Black or Phantom Blue",
+                  "sound": "In stock",
+                  "tone": "green",
+                  "say": "Yes. Eight gigs with one twenty-eight, two hundred ninety-nine ninety-nine."
+                },
+                {
+                  "price": "$364.99",
+                  "name": "RG DDS 12GB + 256GB",
+                  "line": "Shipped from China, in the same three colors",
+                  "sound": "In stock",
+                  "tone": "green",
+                  "say": "Twelve with two fifty-six, three sixty-four ninety-nine."
+                }
+              ],
+              "note": "The US-warehouse option could not be ordered on Dec 8."
+            },
+            {
+              "type": "verdict",
+              "title": "For Nintendo's own games",
+              "label": "Claude Opus 5.5 · AI pick",
+              "name": "Nintendo Switch 2",
+              "why": "Our AI pick for Switch consoles: Switch 2 exclusives, most of the original Switch library, handheld or docked. 1 of 2 models.",
+              "not": "only older Switch games on a small handheld.",
+              "say": "The RG DDS runs Android games you load yourself. For Nintendo's own games, Claude picks the Switch 2."
+            },
+            {
+              "type": "facts",
+              "title": "What the makers list",
+              "items": [
+                {
+                  "k": "Screens",
+                  "v": "4.7-inch top, 4-inch below, both IPS",
+                  "tone": "purple",
+                  "say": "Its screens: four point seven inches on top, four below."
+                },
+                {
+                  "k": "Retroid Pocket Duo",
+                  "v": "Two AMOLED screens, shipping since mid-Oct",
+                  "tone": "green",
+                  "say": "Retroid's Pocket Duo has shipped since mid-October."
+                },
+                {
+                  "k": "Returns",
+                  "v": "Refund within 15 days of US delivery",
+                  "tone": "yellow",
+                  "say": "ANBERNIC refunds within fifteen days of delivery."
+                }
+              ]
+            },
+            {
+              "type": "end",
+              "cta": "Where to buy",
+              "title": "Both store pages, the price and the day we checked.",
+              "site": "1billionmodels.com/anbernic-rg-dds-handheld",
+              "say": "Where to buy: one billion models dot com slash anbernic r g d d s handheld."
+            }
+          ]
+        }
+      },
+      "ai": {
+        "generated": false,
+        "realistic": false
+      }
+    },
+    {
+      "id": "2026-W51-answer-galaxy-buds-on-clip-on-open-ear-earbuds-novelty",
+      "format": "answer",
+      "networks": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Galaxy Buds On: when can you buy Samsung's clip-on earbuds?",
+      "caption": "Samsung's Galaxy Buds On clip onto the ear and leave the ear canal open. On December 9 Samsung's US page said Coming soon and gave no date and no price, though it also showed Buy now buttons. It lists up to 9 hours of continuous use and an IP54 rating. Claude's open-ear pick, the Shokz OpenRun Pro 2, is rated IP55 and is not tied to Samsung. What Samsung's page says, and the day we read it: https://1billionmodels.com/radar/galaxy-buds-on/clip-on-open-ear-earbuds?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=novelty&utm_content=galaxy-buds-on-clip-on-open-ear-earbuds\n\nIndependent: not made or paid for by Samsung or Shokz. The AI pick (Claude Opus 5.5) was made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases.",
+      "captions": {
+        "tiktok": "Waiting for Samsung's clip-on Galaxy Buds On? Its US page said Coming soon on December 9, with no date. If you want open-ear sound now, Claude picks the Shokz OpenRun Pro 2, on a wraparound band. The page and our pick: 1billionmodels.com/galaxy-buds-on-clip-on-open-ear-earbuds\n\nIndependent: not made or paid for by Samsung or Shokz. AI pick made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases. AI-made video."
+      },
+      "earliest": "2026-11-15T03:00:00Z",
+      "latest": "2026-12-24T00:00:00Z",
+      "page": "https://1billionmodels.com/radar/galaxy-buds-on/clip-on-open-ear-earbuds",
+      "link": "https://1billionmodels.com/radar/galaxy-buds-on/clip-on-open-ear-earbuds?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=novelty&utm_content=galaxy-buds-on-clip-on-open-ear-earbuds",
+      "script": "Samsung's clip-on Galaxy Buds On: when can you buy them? / Samsung's page Dec 9: coming soon, no date; clip-on, canal open; up to 9 hours. / Without waiting, Claude picks the Shokz OpenRun Pro 2. / IP54 for Buds On, IP55 for the Shokz; neither covers swimming. / Where to buy: one billion models dot com slash galaxy buds on clip on open ear earbuds.",
+      "prompts": {
+        "voice": "am_michael",
+        "speed": 1.15,
+        "spec": {
+          "tag": "Galaxy Buds On · open-ear",
+          "fine": "Independent: not made or paid for by Samsung or Shokz. Samsung's page as read on Dec 9, 2026. AI pick made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases.",
+          "fineAlways": true,
+          "brand": {
+            "name": "1 Billion Models",
+            "accent_part": "",
+            "site": "1billionmodels.com",
+            "cta": "Where to buy: 1billionmodels.com"
+          },
+          "scenes": [
+            {
+              "type": "hook",
+              "kicker": "Galaxy Buds On",
+              "title": "Samsung's clip-on earbuds. When can you buy them?",
+              "sub": "Samsung's own US page, read December 9, 2026.",
+              "say": "Samsung's clip-on Galaxy Buds On. When can you buy them?"
+            },
+            {
+              "type": "facts",
+              "title": "What Samsung's page says",
+              "items": [
+                {
+                  "k": "Release",
+                  "v": "Coming soon, no date given",
+                  "tone": "yellow",
+                  "say": "Samsung's page says coming soon, with no date."
+                },
+                {
+                  "k": "Fit",
+                  "v": "Clip on the ear, canal left open",
+                  "tone": "purple",
+                  "say": "They clip on the ear and leave the canal open."
+                },
+                {
+                  "k": "Battery",
+                  "v": "Up to 9 hours of continuous use",
+                  "tone": "green",
+                  "say": "Up to nine hours of continuous use."
+                }
+              ]
+            },
+            {
+              "type": "verdict",
+              "title": "Open-ear without waiting",
+              "label": "Claude Opus 5.5 · AI pick",
+              "name": "Shokz OpenRun Pro 2",
+              "why": "Our AI pick for open-ear headphones: bone conduction plus small air drivers for bass, on a secure wraparound band. 1 of 2 models.",
+              "not": "noise isolation, or wearing under a hat.",
+              "say": "Without waiting, Claude picks the Shokz OpenRun Pro 2. It is not a Samsung product."
+            },
+            {
+              "type": "compare",
+              "wide": true,
+              "title": "Water rating, as each lists it",
+              "items": [
+                {
+                  "price": "IP54",
+                  "name": "Galaxy Buds On",
+                  "line": "Clip-on; 11.3 mm speaker in each earbud",
+                  "sound": "Coming soon",
+                  "tone": "yellow",
+                  "say": "Buds On are rated I P fifty-four."
+                },
+                {
+                  "price": "IP55",
+                  "name": "Shokz OpenRun Pro 2",
+                  "line": "Wraparound band; bone plus air conduction",
+                  "sound": "Our pick",
+                  "tone": "green",
+                  "say": "The Shokz, I P fifty-five, one step higher on water."
+                }
+              ],
+              "note": "Neither listing covers swimming."
+            },
+            {
+              "type": "end",
+              "cta": "Where to buy",
+              "title": "Samsung's page, our open-ear pick and the day we read it.",
+              "site": "1billionmodels.com/galaxy-buds-on-clip-on-open-ear-earbuds",
+              "say": "Where to buy: one billion models dot com slash galaxy buds on clip on open ear earbuds."
+            }
+          ]
+        }
+      },
+      "ai": {
+        "generated": false,
+        "realistic": false
+      }
+    },
+    {
+      "id": "2026-W51-answer-patriot-power-convoy-solar-power-station-novelty",
+      "format": "answer",
+      "networks": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Patriot Power Convoy: where to buy it, and what to check first",
+      "caption": "The Patriot Power Convoy launched in November and is reportedly sold only through 4Patriots, which had the solar bundle in stock on December 10. 4Patriots lists 2,400 watts continuous, a 1,843 Wh battery, 55 lbs and a 30-amp RV plug; its surge rating and battery chemistry are not in our reading. Our pick for power stations, chosen by 2 of 2 models, is the EcoFlow DELTA 2, no longer sold new, succeeded by the DELTA 3. The maker's page, our pick and the day we read them: https://1billionmodels.com/radar/patriot-power-convoy/solar-power-station?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=novelty&utm_content=patriot-power-convoy-solar-power-station\n\nIndependent: not made or paid for by 4Patriots or EcoFlow. The AI picks (Claude Opus 5.5, GPT 6.1 Sol) were made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases.",
+      "captions": {
+        "tiktok": "Looking at the Patriot Power Convoy? It is reportedly sold only by 4Patriots, in stock December 10. Before you buy, check what its page does not say: its surge rating and its battery chemistry. What it lists next to our pick: 1billionmodels.com/patriot-power-convoy-solar-power-station\n\nIndependent: not made or paid for by 4Patriots or EcoFlow. AI pick made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases. AI-made video."
+      },
+      "earliest": "2026-11-15T04:00:00Z",
+      "latest": "2026-12-24T00:00:00Z",
+      "page": "https://1billionmodels.com/radar/patriot-power-convoy/solar-power-station",
+      "link": "https://1billionmodels.com/radar/patriot-power-convoy/solar-power-station?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=novelty&utm_content=patriot-power-convoy-solar-power-station",
+      "script": "The Patriot Power Convoy, 2,400 W: where do you buy it? In stock at 4Patriots Dec 10. / Our pick, chosen by 2 of 2 models: EcoFlow DELTA 2, now succeeded by the DELTA 3. / As listed: Convoy 1,843 Wh, 2,400 W; DELTA 2 1 kWh, 1,800 W. / Check first: surge rating, battery type; 1-year warranty in the bundle. / Where to buy: one billion models dot com slash patriot power convoy solar power station.",
+      "prompts": {
+        "voice": "am_michael",
+        "speed": 1.15,
+        "spec": {
+          "tag": "Patriot Power Convoy · solar",
+          "fine": "Independent: not made or paid for by 4Patriots or EcoFlow. Stock as checked on Dec 10, 2026; figures as 4Patriots and EcoFlow list them. AI pick made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases.",
+          "fineAlways": true,
+          "brand": {
+            "name": "1 Billion Models",
+            "accent_part": "",
+            "site": "1billionmodels.com",
+            "cta": "Where to buy: 1billionmodels.com"
+          },
+          "scenes": [
+            {
+              "type": "hook",
+              "kicker": "Patriot Power Convoy",
+              "title": "A 2,400-watt solar generator. Where do you buy it?",
+              "sub": "In stock at 4Patriots, its only reported seller, on Dec 10.",
+              "say": "The Patriot Power Convoy. It is reportedly sold only by 4Patriots, and was in stock on December tenth."
+            },
+            {
+              "type": "verdict",
+              "title": "Our pick for power stations",
+              "label": "AI pick · 2 of 2 models",
+              "name": "EcoFlow DELTA 2",
+              "why": "A LiFePO4 battery of about 1 kWh, solar input and an expansion battery port. No longer sold new: its successor is the DELTA 3.",
+              "not": "backpackers, or whole-home backup.",
+              "say": "Our pick, chosen by two of two models, is the EcoFlow Delta 2, now succeeded by the Delta 3."
+            },
+            {
+              "type": "compare",
+              "wide": true,
+              "title": "As each maker lists it",
+              "items": [
+                {
+                  "price": "1,843 Wh",
+                  "name": "Patriot Power Convoy",
+                  "line": "2,400 W continuous; 55 lbs; 30-amp RV plug; 200 W panel in the bundle",
+                  "sound": "In stock",
+                  "tone": "green",
+                  "say": "The Convoy lists eighteen forty-three watt-hours and twenty-four hundred watts."
+                },
+                {
+                  "price": "1 kWh",
+                  "name": "EcoFlow DELTA 2",
+                  "line": "1,800 W AC, 2,200 W peak with X-Boost; 500 W solar input",
+                  "sound": "Our pick",
+                  "tone": "purple",
+                  "say": "The Delta 2, one kilowatt-hour and eighteen hundred watts."
+                }
+              ],
+              "note": "Nothing here was measured by us."
+            },
+            {
+              "type": "facts",
+              "title": "Check before you buy the Convoy",
+              "items": [
+                {
+                  "k": "Surge rating",
+                  "v": "Not in our reading",
+                  "tone": "yellow",
+                  "say": "Before you buy, its surge rating is not in our reading."
+                },
+                {
+                  "k": "Battery type",
+                  "v": "Not in our reading; rated 3,000 cycles",
+                  "tone": "yellow",
+                  "say": "Nor is its battery type."
+                },
+                {
+                  "k": "Warranty",
+                  "v": "1 year, with the solar bundle",
+                  "tone": "green",
+                  "say": "The solar bundle comes with a one-year warranty."
+                }
+              ]
+            },
+            {
+              "type": "end",
+              "cta": "Where to buy",
+              "title": "The maker's page, our pick and the day we checked.",
+              "site": "1billionmodels.com/patriot-power-convoy-solar-power-station",
+              "say": "Where to buy: one billion models dot com slash patriot power convoy solar power station."
+            }
+          ]
+        }
+      },
+      "ai": {
+        "generated": false,
+        "realistic": false
+      }
+    },
+    {
+      "id": "2026-W51-answer-samsung-smart-glasses-ai-smart-glasses-novelty",
+      "format": "answer",
+      "networks": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Samsung's Gemini smart glasses: is there a release date yet?",
+      "caption": "Samsung's smart glasses with Gemini, made with Google, Warby Parker and Gentle Monster, have a 12 MP eye-level camera, no display and up to nine hours of battery in mixed use. On December 9 Samsung's page gave no sale date. To activate them you need a compatible phone plus a Samsung and a Google account set to a country where they are sold. For camera glasses, GPT 6.1 Sol picked the Ray-Ban Meta Wayfarer, not a Samsung product. What Samsung's page says, and the day we read it: https://1billionmodels.com/radar/samsung-smart-glasses/ai-smart-glasses?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=novelty&utm_content=samsung-smart-glasses-ai-smart-glasses\n\nIndependent: not made or paid for by Samsung, Warby Parker, Gentle Monster or Meta. The AI pick (GPT 6.1 Sol) was made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases.",
+      "captions": {
+        "tiktok": "Waiting for Samsung's Gemini glasses? On December 9 its page gave no sale date. They have a camera but no display, take prescription lenses, and need both a Samsung and a Google account to activate. Samsung's page and our picks: 1billionmodels.com/samsung-smart-glasses-ai-smart-glasses\n\nIndependent: not made or paid for by Samsung, Warby Parker, Gentle Monster or Meta. AI pick made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases. AI-made video."
+      },
+      "earliest": "2026-11-15T05:00:00Z",
+      "latest": "2026-12-24T00:00:00Z",
+      "page": "https://1billionmodels.com/radar/samsung-smart-glasses/ai-smart-glasses",
+      "link": "https://1billionmodels.com/radar/samsung-smart-glasses/ai-smart-glasses?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=novelty&utm_content=samsung-smart-glasses-ai-smart-glasses",
+      "script": "Samsung's Gemini glasses: when can you buy a pair? / Samsung's page Dec 9: no sale date; 12 MP camera, no display; up to 9 hours. / For camera glasses GPT picks the Ray-Ban Meta Wayfarer. / Before you count on them: compatible phone, Samsung and Google accounts, services for 18+. / Where to buy: one billion models dot com slash samsung smart glasses a i smart glasses.",
+      "prompts": {
+        "voice": "am_michael",
+        "speed": 1.15,
+        "spec": {
+          "tag": "Samsung smart glasses · AI glasses",
+          "fine": "Independent: not made or paid for by Samsung, Warby Parker, Gentle Monster or Meta. Samsung's page as read on Dec 9, 2026. AI pick made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases.",
+          "fineAlways": true,
+          "brand": {
+            "name": "1 Billion Models",
+            "accent_part": "",
+            "site": "1billionmodels.com",
+            "cta": "Where to buy: 1billionmodels.com"
+          },
+          "scenes": [
+            {
+              "type": "hook",
+              "kicker": "Samsung smart glasses",
+              "title": "Gemini glasses with Warby Parker. When can you buy them?",
+              "sub": "Samsung's own page, read December 9, 2026.",
+              "say": "Samsung's smart glasses with Gemini. When can you buy a pair?"
+            },
+            {
+              "type": "facts",
+              "title": "What Samsung's page says",
+              "items": [
+                {
+                  "k": "Sale date",
+                  "v": "None given yet",
+                  "tone": "yellow",
+                  "say": "Samsung's page gives no sale date yet."
+                },
+                {
+                  "k": "Camera",
+                  "v": "12 MP at eye level, and no display",
+                  "tone": "purple",
+                  "say": "A twelve megapixel camera at eye level, and no display."
+                },
+                {
+                  "k": "Battery",
+                  "v": "Up to 9 hours, mixed use",
+                  "tone": "green",
+                  "say": "Up to nine hours in mixed use."
+                }
+              ]
+            },
+            {
+              "type": "verdict",
+              "title": "Camera glasses from our picks",
+              "label": "GPT 6.1 Sol · AI pick",
+              "name": "Ray-Ban Meta Wayfarer",
+              "why": "Our other model's pick for wearable tech glasses: hands-free photos, open-ear audio and voice control. 1 of 2 models.",
+              "not": "anyone who wants an augmented-reality display.",
+              "say": "For camera glasses, GPT picks the Ray-Ban Meta Wayfarer. It is not a Samsung product."
+            },
+            {
+              "type": "facts",
+              "title": "Before you count on them",
+              "items": [
+                {
+                  "k": "Phone",
+                  "v": "A compatible smartphone, over Bluetooth",
+                  "tone": "yellow",
+                  "say": "You need a compatible phone,"
+                },
+                {
+                  "k": "Accounts",
+                  "v": "Samsung and Google, set where it is sold",
+                  "tone": "yellow",
+                  "say": "a Samsung and a Google account, set to a country where they are sold,"
+                },
+                {
+                  "k": "Age",
+                  "v": "Services meant for users 18 and over",
+                  "tone": "purple",
+                  "say": "and the services are meant for adults."
+                }
+              ]
+            },
+            {
+              "type": "end",
+              "cta": "Where to buy",
+              "title": "Samsung's page, our picks and the day we read it.",
+              "site": "1billionmodels.com/samsung-smart-glasses-ai-smart-glasses",
+              "say": "Where to buy: one billion models dot com slash samsung smart glasses a i smart glasses."
+            }
+          ]
+        }
+      },
+      "ai": {
+        "generated": false,
+        "realistic": false
+      }
+    },
+    {
+      "id": "2026-W51-answer-zelda-ocarina-of-time-switch-2-game-novelty",
+      "format": "answer",
+      "networks": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Zelda: Ocarina of Time on Switch 2: who had it in stock",
+      "caption": "Nintendo's Switch 2 Ocarina of Time is a ground-up remake of the 1998 game, and you can hum its melodies into the Switch 2 microphone. On December 10 Abt and GameStop had the physical copy in stock at $69.99, each limited to one; Staples was sold out for delivery. Nintendo says the digital price is lower, but no store page we read listed a digital copy. The console it needs is our Switch 2 pick, chosen by 2 of 2 models. Every store page and the day we read it: https://1billionmodels.com/radar/zelda-ocarina-of-time/switch-2-game?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=novelty&utm_content=zelda-ocarina-of-time-switch-2-game\n\nIndependent: not made or paid for by Nintendo, Abt, GameStop or Staples. The AI picks (Claude Opus 5.5, GPT 6.1 Sol) were made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases.",
+      "captions": {
+        "tiktok": "Zelda: Ocarina of Time for Switch 2 on your list? On December 10 Abt and GameStop had it at $69.99, one copy each; Staples was sold out for delivery. The first print has textured foil cover art while supplies last. Stores and prices as we checked them: 1billionmodels.com/zelda-ocarina-of-time-switch-2-game\n\nIndependent: not made or paid for by Nintendo, Abt, GameStop or Staples. AI pick made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases. AI-made video."
+      },
+      "earliest": "2026-11-15T06:00:00Z",
+      "latest": "2026-12-24T00:00:00Z",
+      "page": "https://1billionmodels.com/radar/zelda-ocarina-of-time/switch-2-game",
+      "link": "https://1billionmodels.com/radar/zelda-ocarina-of-time/switch-2-game?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=novelty&utm_content=zelda-ocarina-of-time-switch-2-game",
+      "script": "Zelda: Ocarina of Time for Switch 2: who still has it? / It runs on Switch 2: our pick for that console, chosen by 2 of 2 models. / The remake: ground-up, hum melodies into the mic, E10+. / Dec 10: Abt and GameStop $69.99 in stock, one each; Staples sold out. / Where to buy: one billion models dot com slash zelda ocarina of time switch two game.",
+      "prompts": {
+        "voice": "am_michael",
+        "speed": 1.15,
+        "spec": {
+          "tag": "Zelda: Ocarina of Time · Switch 2",
+          "fine": "Independent: not made or paid for by Nintendo, Abt, GameStop or Staples. Prices and stock as checked on Dec 10, 2026. AI pick made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases.",
+          "fineAlways": true,
+          "brand": {
+            "name": "1 Billion Models",
+            "accent_part": "",
+            "site": "1billionmodels.com",
+            "cta": "Where to buy: 1billionmodels.com"
+          },
+          "scenes": [
+            {
+              "type": "hook",
+              "kicker": "Zelda: Ocarina of Time · Switch 2",
+              "title": "The Switch 2 remake. Who still has it in stock?",
+              "sub": "Each store's own page, checked December 10, 2026.",
+              "say": "Zelda, Ocarina of Time, the Switch 2 remake. Who still has it in stock?"
+            },
+            {
+              "type": "verdict",
+              "title": "The console it needs",
+              "label": "AI pick · 2 of 2 models",
+              "name": "Nintendo Switch 2",
+              "why": "Our pick for Switch 2 consoles: it plays Switch 2 exclusives and most of the Switch library, with 4K docked output.",
+              "not": "someone who only plays older Switch games.",
+              "say": "It is a Switch 2 edition, and our pick for that console, chosen by two of two models, is the Switch 2."
+            },
+            {
+              "type": "facts",
+              "title": "What the store pages say",
+              "items": [
+                {
+                  "k": "Remake",
+                  "v": "Ground-up remake of the 1998 game",
+                  "tone": "purple",
+                  "say": "It is a ground-up remake of the 1998 game."
+                },
+                {
+                  "k": "Ocarina",
+                  "v": "Hum melodies into the Switch 2 mic",
+                  "tone": "green",
+                  "say": "You hum the melodies into the Switch 2 microphone."
+                },
+                {
+                  "k": "Rating",
+                  "v": "ESRB E10+, single player",
+                  "tone": "yellow",
+                  "say": "Rated E ten plus."
+                }
+              ]
+            },
+            {
+              "type": "compare",
+              "title": "Physical copy, checked Dec 10",
+              "items": [
+                {
+                  "price": "$69.99",
+                  "name": "Abt",
+                  "line": "Free shipping; one copy per customer",
+                  "sound": "In stock",
+                  "tone": "green",
+                  "say": "On December tenth, Abt had it, sixty-nine ninety-nine."
+                },
+                {
+                  "price": "$69.99",
+                  "name": "GameStop",
+                  "line": "One new copy per account; a pre-owned copy is listed too",
+                  "sound": "In stock",
+                  "tone": "green",
+                  "say": "GameStop too, the same price."
+                }
+              ],
+              "note": "Staples: sold out for delivery on Dec 10."
+            },
+            {
+              "type": "end",
+              "cta": "Where to buy",
+              "title": "Every store page, its price and the day we checked.",
+              "site": "1billionmodels.com/zelda-ocarina-of-time-switch-2-game",
+              "say": "Where to buy: one billion models dot com slash zelda ocarina of time switch two game."
+            }
+          ]
+        }
+      },
+      "ai": {
+        "generated": false,
+        "realistic": false
+      }
     }
   ]
 }
