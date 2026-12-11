@@ -1,0 +1,22 @@
+{
+  "id": "2026-W51-answer-angry-birds-movie-3-toys-novelty-youtube",
+  "network": "youtube",
+  "format": "answer",
+  "batch": "2026-W51",
+  "media": {
+    "file": "2026-W51-answer-angry-birds-movie-3-toys-novelty.mp4",
+    "sha256": "665ec81da6cc49f1890d74ca6ac4ae9ae59c03b71fc76b74f43bd949f7f7153e",
+    "kind": "video"
+  },
+  "caption": "The Angry Birds Movie 3 opens in US theaters on December 23, moved up from January 29, 2027. On December 10, ToyWiz took pre-orders for The Loyal Subjects' film plush, a 12-inch Red that rolls into a ball at $26.99 and a Red, Olly and Fuzzy set at $44.99, and every listing we read gave January 2027 as the release, after Christmas. Until then Claude's plush pick is Squishmallows, which are not tied to the film. Each pre-order, its price and the day we read it: https://1billionmodels.com/radar/angry-birds-movie-3/toys?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=novelty&utm_content=angry-birds-movie-3-toys\n\nIndependent: not made or paid for by Rovio, Paramount, The Loyal Subjects or ToyWiz. The AI pick (Claude Opus 5.5) was made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "Angry Birds Movie 3 toys: can they be under the tree this Christmas?",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-11-15T01:00:00Z",
+  "latest": "2026-12-27T00:00:00Z"
+}
