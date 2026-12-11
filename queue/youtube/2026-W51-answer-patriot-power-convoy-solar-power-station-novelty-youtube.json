@@ -1,0 +1,22 @@
+{
+  "id": "2026-W51-answer-patriot-power-convoy-solar-power-station-novelty-youtube",
+  "network": "youtube",
+  "format": "answer",
+  "batch": "2026-W51",
+  "media": {
+    "file": "2026-W51-answer-patriot-power-convoy-solar-power-station-novelty.mp4",
+    "sha256": "ed2544635f43bbf0ce8c26e309c241e2ef6689f09f7907e42fcb7b5189c9eee2",
+    "kind": "video"
+  },
+  "caption": "The Patriot Power Convoy launched in November and is reportedly sold only through 4Patriots, which had the solar bundle in stock on December 10. 4Patriots lists 2,400 watts continuous, a 1,843 Wh battery, 55 lbs and a 30-amp RV plug; its surge rating and battery chemistry are not in our reading. Our pick for power stations, chosen by 2 of 2 models, is the EcoFlow DELTA 2, no longer sold new, succeeded by the DELTA 3. The maker's page, our pick and the day we read them: https://1billionmodels.com/radar/patriot-power-convoy/solar-power-station?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=novelty&utm_content=patriot-power-convoy-solar-power-station\n\nIndependent: not made or paid for by 4Patriots or EcoFlow. The AI picks (Claude Opus 5.5, GPT 6.1 Sol) were made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "Patriot Power Convoy: where to buy it, and what to check first",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-11-15T04:00:00Z",
+  "latest": "2026-12-24T00:00:00Z"
+}
