@@ -1,0 +1,80 @@
+{
+  "week": "2026-W51",
+  "posts": [
+    {
+      "id": "2026-W51-answer-dune-part-three-toys-novelty",
+      "format": "answer",
+      "networks": ["youtube", "tiktok"],
+      "title": "Dune: Part Three toys: which you can buy now, which ship in 2027",
+      "caption": "Dune: Part Three opens in US theaters on December 18. When we checked on December 8, Funko's own store had the Pops: Chani (Crouching), Paul Atreides and Alia at $14.99, a Pop! Moment of Paul with a sandworm at $34.99, its Dune page marking them Low Stock. McFarlane's 7-inch Paul and Chani are pre-orders at $31.99 dated January 2027, and LEGO's 1,837-piece sandworm goes on sale January 1. Every store page and the day we read it: https://1billionmodels.com/radar/dune-part-three/toys?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=novelty&utm_content=dune-part-three-toys\n\nIndependent: not made or paid for by Legendary, Warner Bros., Funko, McFarlane Toys or LEGO. The AI pick (Claude Opus 5.5) was made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases.",
+      "captions": {
+        "tiktok": "A Dune fan on your list? In the stores we read, only the Funko Pops could be ordered on December 8; the McFarlane figures are dated January and February 2027, and LEGO's sandworm set is for adults, 18 and up, from January 1. Stores and prices as we checked them: 1billionmodels.com/dune-part-three-toys\n\nIndependent: not made or paid for by Legendary, Warner Bros., Funko, McFarlane Toys or LEGO. AI pick made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases. AI-made video."
+      },
+      "earliest": "2026-11-15T00:00:00Z",
+      "latest": "2026-12-21T00:00:00Z",
+      "page": "https://1billionmodels.com/radar/dune-part-three/toys",
+      "link": "https://1billionmodels.com/radar/dune-part-three/toys?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=novelty&utm_content=dune-part-three-toys",
+      "script": "Dune: Part Three opens Dec 18: which toys can you buy now? / In stock Dec 8 at Funko: Pops at $14.99, the sandworm Moment at $34.99, Low Stock. / Later: McFarlane 7-inch pre-orders for January and February 2027; LEGO sandworm from January 1, 18+. / For a younger fan, Claude picks Playmobil, not a Dune toy. / Where to buy: one billion models dot com slash dune part three toys.",
+      "prompts": {
+        "voice": "am_michael",
+        "speed": 1.15,
+        "spec": {
+          "tag": "Dune: Part Three · toys",
+          "fine": "Independent: not made or paid for by Legendary, Warner Bros., Funko, McFarlane Toys or LEGO. Stock and prices as checked on Dec 8, 2026. AI pick made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases.",
+          "fineAlways": true,
+          "brand": {
+            "name": "1 Billion Models",
+            "accent_part": "",
+            "site": "1billionmodels.com",
+            "cta": "Where to buy: 1billionmodels.com"
+          },
+          "scenes": [
+            {
+              "type": "hook",
+              "kicker": "Dune: Part Three toys",
+              "title": "In theaters Dec 18. Which toys can you buy now?",
+              "sub": "Each store's own page, read on December 8, 2026.",
+              "say": "Dune Part Three opens December eighteenth. Which of its toys can you actually buy now?"
+            },
+            {
+              "type": "compare",
+              "title": "Orderable on Dec 8: Funko",
+              "items": [
+                { "price": "$14.99", "name": "Pop! Chani (Crouching)", "line": "Funko's store, about 3.5 inches, in its Dune Part Three collection", "sound": "In stock", "tone": "green", "say": "At Funko, Pop Chani, fourteen ninety-nine." },
+                { "price": "$14.99", "name": "Pop! Paul Atreides", "line": "Funko's store; its Dune page marked it Low Stock", "sound": "Low stock", "tone": "yellow", "say": "Paul, the same price, marked low stock." },
+                { "price": "$34.99", "name": "Pop! Moment: Paul with Sandworm", "line": "Funko's store; its Dune page marked it Low Stock", "sound": "Low stock", "tone": "yellow", "say": "Paul with a sandworm, thirty-four ninety-nine." }
+              ],
+              "note": "Not confirmed that Paul and the Moment Pop are from Part Three."
+            },
+            {
+              "type": "facts",
+              "title": "Coming in 2027",
+              "items": [
+                { "k": "McFarlane 7-inch", "v": "Paul, Chani: pre-order, $31.99, dated January", "tone": "yellow", "say": "McFarlane's seven-inch Paul and Chani are pre-orders, dated January." },
+                { "k": "Deluxe Paul", "v": "Elite Edition: pre-order, $52.99, dated February", "tone": "yellow", "say": "The deluxe Paul, February." },
+                { "k": "LEGO sandworm", "v": "Icons 11392: 1,837 pieces, 18+, from Jan 1", "tone": "purple", "say": "And LEGO's sandworm, for adults, from January first." }
+              ]
+            },
+            {
+              "type": "verdict",
+              "title": "For a younger fan",
+              "label": "Claude Opus 5.5 · AI pick",
+              "name": "Playmobil",
+              "why": "Our AI pick for figure playsets: the brand as a whole, chosen by 1 of 2 models from what it knew to June 2026.",
+              "not": "Not a Dune: Part Three product.",
+              "say": "For a younger fan, Claude picks Playmobil. It is not a Dune toy."
+            },
+            {
+              "type": "end",
+              "cta": "Where to buy",
+              "title": "Every store page, its price and the day we checked.",
+              "site": "1billionmodels.com/dune-part-three-toys",
+              "say": "Where to buy: one billion models dot com slash dune part three toys."
+            }
+          ]
+        }
+      },
+      "ai": { "generated": false, "realistic": false }
+    }
+  ]
+}
