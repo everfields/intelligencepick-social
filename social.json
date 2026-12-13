@@ -57,8 +57,9 @@
     "reach_ratio": 0.5
   },
   "runway": {
-    "alarm_days": 5,
-    "target_days": 10
+    "alarm_days": 0,
+    "target_days": 10,
+    "note": "alarm_days 0 while D-146's test runs: the channel carries only stamps, about five a week, so an empty queue between them is expected; the silent alarm (7 days without a post) still covers a stop."
   },
   "heartbeat_alarm_hours": 36,
   "silent_alarm_days": 7,
