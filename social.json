@@ -69,5 +69,9 @@
     }
   },
   "note": "1 Billion Models (US) only: YouTube Shorts (direct) and TikTok (Buffer, personal account) are approved by D-030/D-031 and gate #197. Pinterest is not posted from here: it auto-publishes the site's own pin feeds; this repo only watches its public RSS (`outside`). Instagram and X stay off (D-031). Any enabled network that is not live, or silent for 7 days, raises a cos:alarm (pipe 1.5.2).",
-  "slots_note": "D-146 (2026-12-13): TikTok 12:07 and YouTube 13:37 New York (18:07 and 19:37 Madrid), inside the hours the PC that wakes the publisher is awake; were 18:07 and 20:37. Still one slot a day per network (D-097, D-121)."
+  "slots_note": "D-146 (2026-12-13): TikTok 12:07 and YouTube 13:37 New York (18:07 and 19:37 Madrid), inside the hours the PC that wakes the publisher is awake; were 18:07 and 20:37. Still one slot a day per network (D-097, D-121).",
+  "intake": {
+    "phash_distance": 4,
+    "note": "D-146 (2026-12-13): the stamp's fixed look puts different videos 5.0 to 17.4 apart on the five-frame hash (two pairs at 5.0 and 5.2), while a re-upload of the same file measures 0 to 2 (Every Little Room D-169), so the bar is 4, not 10. Stamps sit 23.4 or more from every answer post."
+  }
 }
