@@ -1,15 +1,16 @@
-# Social numbers (2026-12-12T22:21:40Z)
+# Social numbers (2026-12-13T00:54:55Z)
 
 A blank is a number the network did not give, never a zero.
 
 ## tiktok
 
-- posts with numbers: 18; floor (median of the last 20): 625.5
-- followers: 2; follows per 1,000 views (7 days): 0.39
+- posts with numbers: 19; floor (median of the last 20): 624
+- followers: 2; follows per 1,000 views (7 days): 0.47
 
 | Format | Posts | Median views | Best | Best ÷ floor | State |
 |---|---|---|---|---|---|
 | answer | 18 | 625.5 | 670 | 1.07 | kill |
+| stamp | 1 | 0 | 0 |  | trial |
 
 ## youtube
 
