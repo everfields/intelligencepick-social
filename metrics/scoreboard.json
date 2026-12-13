@@ -13,26 +13,33 @@
         },
         "stamp": {
           "posts": 1,
-          "median_views": 0,
-          "best_views": 0,
-          "best_vs_floor": 0.0,
+          "median_views": 609,
+          "best_views": 609,
+          "best_vs_floor": 0.98,
           "state": "trial"
         }
       }
     },
     "youtube": {
-      "posts_with_numbers": 17,
-      "floor": 43,
+      "posts_with_numbers": 18,
+      "floor": 45.5,
       "formats": {
         "answer": {
           "posts": 17,
           "median_views": 43,
-          "best_views": 174,
-          "best_vs_floor": 4.05,
+          "best_views": 184,
+          "best_vs_floor": 4.04,
           "state": "live"
+        },
+        "stamp": {
+          "posts": 1,
+          "median_views": 101,
+          "best_views": 101,
+          "best_vs_floor": 2.22,
+          "state": "trial"
         }
       }
     }
   },
-  "at": "2026-12-13T00:54:55Z"
+  "at": "2026-12-13T13:33:24Z"
 }
