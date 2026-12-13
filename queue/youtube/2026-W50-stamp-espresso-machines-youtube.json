@@ -1,0 +1,21 @@
+{
+  "id": "2026-W50-stamp-espresso-machines-youtube",
+  "network": "youtube",
+  "format": "stamp",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-stamp-espresso-machines.mp4",
+    "sha256": "78b2cec59e627b6a18e705481cbcad13fab322d13adb7b4a8b249d1568b601f7",
+    "kind": "video"
+  },
+  "caption": "An old-school manual espresso machine or one that froths the milk for you? Claude picked the Gaggia Classic Pro, GPT picked the Breville Bambino Plus. A third AI, Gemini, judged them blind five times: Breville, 5 of 5.\n1 Billion Models, product picks by AI: 1billionmodels.com\nAI-made, synthetic voices. Prices are approximate, read Dec 13, 2026: about $549 (stainless) and about $399.95 on sale (regular $499.95). We may earn a commission when you buy through our site.\n\nPhotos: Gaggia S.p.A. (gaggia.com, global site), Breville, from their own product pages. The models judged from their trained knowledge, with no web access; nobody tested these products. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "Manual espresso machine or milk frothed for you? | 1billionmodels.com",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": true,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-16T13:00:04Z"
+}

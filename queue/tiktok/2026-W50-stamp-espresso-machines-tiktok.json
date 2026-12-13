@@ -1,0 +1,21 @@
+{
+  "id": "2026-W50-stamp-espresso-machines-tiktok",
+  "network": "tiktok",
+  "format": "stamp",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-stamp-espresso-machines.mp4",
+    "sha256": "78b2cec59e627b6a18e705481cbcad13fab322d13adb7b4a8b249d1568b601f7",
+    "kind": "video"
+  },
+  "caption": "Manual espresso machine or one that froths the milk for you? Two AIs disagreed, so a third judged them blind. Five times. Same answer.\nAI-made by 1 Billion Models, 1billionmodels.com. We may earn a commission when you buy through our site.\n#espresso #espressomachine #coffee\n\nPhotos: Gaggia S.p.A. (gaggia.com, global site), Breville, from their own product pages. The models judged from their trained knowledge, with no web access; nobody tested these products. AI-made video, synthetic voices. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "Manual espresso machine or milk frothed for you? | 1billionmodels.com",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": true,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-16T13:00:04Z"
+}
