@@ -1,0 +1,22 @@
+{
+  "id": "2026-W50-stamp-gaming-chairs-tiktok",
+  "network": "tiktok",
+  "format": "stamp",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-stamp-gaming-chairs.mp4",
+    "sha256": "89d32228d905932fe2e29a91854adf5762a841cdc891800eb7f524c1007f0d3a",
+    "kind": "video"
+  },
+  "caption": "Office-style chair or racing-style gaming chair? Two AIs disagreed, so a third judged them blind. Five times. Same answer.\nAI-made by 1 Billion Models, 1billionmodels.com. We may earn a commission when you buy through our site.\n#gamingchair #desksetup #gaming\n\nPhotos: Herman Miller (Herman Miller x Logitech G), Secretlab, from their own product pages. The models judged from their trained knowledge, with no web access; nobody tested these products. AI-made video, synthetic voices. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "Office-style chair or racing-style gaming chair? | 1billionmodels.com",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": true,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-14T13:00:02Z",
+  "latest": "2026-12-15T05:00:00Z"
+}

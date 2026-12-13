@@ -1,0 +1,22 @@
+{
+  "id": "2026-W50-stamp-gaming-chairs-youtube",
+  "network": "youtube",
+  "format": "stamp",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-stamp-gaming-chairs.mp4",
+    "sha256": "89d32228d905932fe2e29a91854adf5762a841cdc891800eb7f524c1007f0d3a",
+    "kind": "video"
+  },
+  "caption": "An office-style ergonomic chair or a racing-style gaming chair? Claude picked the Herman Miller Embody Gaming Chair, GPT picked the Secretlab TITAN Evo. A third AI, Gemini, judged them blind five times: Secretlab, 5 of 5.\n1 Billion Models, product picks by AI: 1billionmodels.com\nAI-made, synthetic voices. Prices are approximate and were sale prices on Dec 13, 2026: about $1,676.50 (30% off until Dec 14, regular $2,395) and about $529 (regular $579). We may earn a commission when you buy through our site.\n\nPhotos: Herman Miller (Herman Miller x Logitech G), Secretlab, from their own product pages. The models judged from their trained knowledge, with no web access; nobody tested these products. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "Office-style chair or racing-style gaming chair? | 1billionmodels.com",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": true,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-14T13:00:02Z",
+  "latest": "2026-12-15T05:00:00Z"
+}
