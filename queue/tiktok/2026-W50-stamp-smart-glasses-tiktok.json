@@ -1,0 +1,21 @@
+{
+  "id": "2026-W50-stamp-smart-glasses-tiktok",
+  "network": "tiktok",
+  "format": "stamp",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-stamp-smart-glasses.mp4",
+    "sha256": "7a520000a8f041e392fa88290d99f07bfc7d882db896088c00c8241229370e13",
+    "kind": "video"
+  },
+  "caption": "A screen in your glasses or a camera on them? Two AIs disagreed, so a third judged them blind. Five times. Same answer.\nAI-made by 1 Billion Models, 1billionmodels.com. We may earn a commission when you buy through our site.\n#smartglasses #wearabletech #gadgets\n\nPhotos: XREAL, Meta (Ray-Ban Meta, with EssilorLuxottica), from their own product pages. The models judged from their trained knowledge, with no web access; nobody tested these products. AI-made video, synthetic voices. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "A screen in your glasses or a camera on them? | 1billionmodels.com",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": true,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-15T13:00:03Z"
+}
