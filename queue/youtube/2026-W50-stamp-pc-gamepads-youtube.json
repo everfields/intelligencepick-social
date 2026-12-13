@@ -1,0 +1,21 @@
+{
+  "id": "2026-W50-stamp-pc-gamepads-youtube",
+  "network": "youtube",
+  "format": "stamp",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-stamp-pc-gamepads.mp4",
+    "sha256": "0e76680d20d528358e25f4b2f2774211563848c79f061546625360ecd03f407f",
+    "kind": "video"
+  },
+  "caption": "A PC controller with extra back buttons or the classic Xbox one? Claude picked the 8BitDo Ultimate 2 Wireless, GPT picked the Xbox Wireless Controller. A third AI, Gemini, judged them blind five times: 8BitDo, 5 of 5.\n1 Billion Models, product picks by AI: 1billionmodels.com\nAI-made, synthetic voices. Prices are approximate: about $59.99 (8BitDo eShop, as archived Dec 2, 2026) and about $49.06 on sale (regular $64.99, Microsoft Store, Dec 13, 2026). We may earn a commission when you buy through our site.\n\nPhotos: 8BitDo, Microsoft (Xbox), from their own product pages. The models judged from their trained knowledge, with no web access; nobody tested these products. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "Back buttons or the classic Xbox controller? | 1billionmodels.com",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": true,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-17T13:00:05Z"
+}
