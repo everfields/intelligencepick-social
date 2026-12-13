@@ -1,0 +1,21 @@
+{
+  "id": "2026-W50-stamp-digital-cameras-tiktok",
+  "network": "tiktok",
+  "format": "stamp",
+  "batch": "2026-W50",
+  "media": {
+    "file": "2026-W50-stamp-digital-cameras.mp4",
+    "sha256": "923c3c51a4abf50bbedc0dd25babea13542563c021b7a3a051ef138e13f7558b",
+    "kind": "video"
+  },
+  "caption": "A small beginner camera or a full-frame one? Two AIs disagreed, so a third judged them blind. Five times. Same answer.\nAI-made by 1 Billion Models, 1billionmodels.com. We may earn a commission when you buy through our site.\n#camera #photography #mirrorless\n\nPhotos: Canon U.S.A., Inc., Sony Electronics Inc., from their own product pages. The models judged from their trained knowledge, with no web access; nobody tested these products. AI-made video, synthetic voices. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "A small beginner camera or a full-frame one? | 1billionmodels.com",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": true,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-18T13:00:06Z"
+}
