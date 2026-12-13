@@ -1,0 +1,206 @@
+{
+ "slug": "smart-glasses",
+ "subject_file": "C:/dev/social-samples-2026-12-13/subjects/smart-glasses/subject.json",
+ "question": [
+  "A screen in your glasses,",
+  "or a camera on them?"
+ ],
+ "claude": {
+  "photo": "xreal_one_cutout.png",
+  "credit": "Photo: XREAL",
+  "picked": "picked the screen:",
+  "name": "the XREAL One,",
+  "price": "about $399",
+  "price_note": "on sale (regular $499) &middot; XREAL store, archived Dec 12, 2026",
+  "facts": [
+   [
+    "1080p screen",
+    "Micro-OLED, 50&deg; field of view"
+   ],
+   [
+    "No battery",
+    "powered by what it plugs into"
+   ]
+  ],
+  "quote": "&hellip;the most reliable plug-in virtual-monitor experience&hellip;",
+  "stamp": "XREAL.",
+  "say": "X Real."
+ },
+ "gpt": {
+  "photo": "ray_ban_meta_wayfarer_cutout.png",
+  "credit": "Photo: Meta",
+  "picked": "picked the camera:",
+  "name": "the Ray-Ban Meta<br>Wayfarer,",
+  "price": "about $284.25",
+  "price_note": "Gen 2, 25% off $379 &middot; Meta store, archived Nov 27, 2026",
+  "facts": [
+   [
+    "12 MP camera",
+    "up to 3K video, no display"
+   ],
+   [
+    "Up to 8 hours",
+    "plus 48 from its case"
+   ],
+   [
+    "Meta AI",
+    "voice assistant built in"
+   ]
+  ],
+  "quote": "Hands-free photos, open-ear audio&hellip;",
+  "stamp": "RAY-BAN META.",
+  "say": "Ray-Ban Meta."
+ },
+ "judge": {
+  "a_is": [
+   "claude",
+   "gpt",
+   "claude",
+   "gpt",
+   "claude"
+  ],
+  "blind_note": "Blind: not told which AI picked which",
+  "swap_note": "A and B swapped each time. Same answer.",
+  "votes": [
+   "gpt",
+   "gpt",
+   "gpt",
+   "gpt",
+   "gpt"
+  ]
+ },
+ "reason": {
+  "lead": "Its first reason, every time:",
+  "big": "the lower<br>sale price.",
+  "compare": [
+   "$284.25",
+   "$399"
+  ],
+  "quote": "Lower sale price at $284.25 versus $399 for the XREAL One.",
+  "note": "Gemini, in its own words. It judged the makers' specs and their sale prices as archived on Nov 27 and Dec 12; neither pair was worn."
+ },
+ "pick": {
+  "brand": "Ray-Ban Meta",
+  "rest": "Wayfarer (Gen 2).",
+  "price": "about $284.25",
+  "price_note": "25% off, Meta store, archived Nov 27, 2026"
+ },
+ "disclosure": "AI-made. Synthetic voices.<br>No glasses were worn.",
+ "say": {
+  "n1": "A screen in your glasses, or a camera on them?",
+  "n3": "Claude picked the screen: |the X Real One, |about four hundred dollars.",
+  "n4": "GPT picked the camera: |the Ray-Ban Meta Wayfarer, |about two hundred and eighty-five.",
+  "n6": "Its first reason, every time: |the lower sale price.",
+  "n7": "The pick: |Ray-Ban Meta Wayfarer.",
+  "n2": "We asked two AIs.",
+  "n5": "So a third AI, Gemini, |judged them blind. |Five times.",
+  "n8": "Search: |one billion models, dot com."
+ },
+ "copy": {
+  "youtube_title": "A screen in your glasses or a camera on them? | 1billionmodels.com",
+  "youtube_description": "A screen inside your glasses or a camera on them? Claude picked the XREAL One, GPT picked the Ray-Ban Meta Wayfarer (Gen 2 shown). A third AI, Gemini, judged them blind five times: Ray-Ban Meta, 5 of 5.\n1 Billion Models, product picks by AI: 1billionmodels.com\nAI-made, synthetic voices. Prices are approximate sale prices from archived maker pages: about $399 (regular $499, Dec 12, 2026) and about $284.25 (regular $379, Nov 27, 2026). We may earn a commission when you buy through our site.",
+  "tiktok_caption": "A screen in your glasses or a camera on them? Two AIs disagreed, so a third judged them blind. Five times. Same answer.\nAI-made by 1 Billion Models, 1billionmodels.com. We may earn a commission when you buy through our site.\n#smartglasses #wearabletech #gadgets #ai #productpicks"
+ },
+ "sources": {
+  "data": "subjects/smart-glasses/subject.json: every fact on screen or spoken is a field of that file",
+  "page": "https://1billionmodels.com/electronics/wearable-technology/wearable-tech-glasses",
+  "photos": [
+   {
+    "used_as": "XREAL One (Claude's pick)",
+    "file": "xreal_one_cutout.png, from subjects/smart-glasses/photos/xreal_one_XREAL_One_AR_Glasses_White-Background.jpg",
+    "maker": "XREAL",
+    "url": "https://cdn.shopify.com/s/files/1/0832/4671/1067/files/XREAL_One_AR_Glasses_White-Background.jpg?v=1784702696",
+    "page": "https://us.shop.xreal.com/products/xreal-one",
+    "fetched": "2026-12-13",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Cut out of its plain white ground with format/cutout.py (alpha only, no pixel of the product changed), cropped to its bounds, resized.",
+    "credit_on_screen": "Photo: XREAL"
+   },
+   {
+    "used_as": "Ray-Ban Meta Wayfarer (Gen 2) (GPT's pick)",
+    "file": "ray_ban_meta_wayfarer_cutout.png, from subjects/smart-glasses/photos/rbm_wayfarer_gen2_matteblack_clear_1.png",
+    "maker": "Meta (Ray-Ban Meta, with EssilorLuxottica)",
+    "url": "https://lookaside.fbsbx.com/elementpath/media/?media_id=1465571944568885&version=1777898936&transcode_extension=webp",
+    "page": "https://www.meta.com/ai-glasses/ray-ban-meta-wayfarer-matte-black-clear-gen-2/",
+    "fetched": "2026-12-13",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Transparent cut-out from the maker (PNG conversion of its WebP); the faint baked glow under the frame was dropped with the ground (alpha only), cropped to its bounds, resized. No pixel of the product changed.",
+    "credit_on_screen": "Photo: Meta"
+   }
+  ],
+  "prices": [
+   {
+    "product": "XREAL One",
+    "shown": "about $399",
+    "spoken": "about four hundred dollars",
+    "source": "http://web.archive.org/web/20261212181441/https://us.shop.xreal.com/products/xreal-one.js",
+    "date": "2026-12-12",
+    "note": "Christmas sale price, regular $499; maker's US store page as archived",
+    "as_in_subject_file": "about $399 (XREAL US store, page as archived 2026-12-12; Christmas sale price, regular $499)"
+   },
+   {
+    "product": "Ray-Ban Meta Wayfarer (Gen 2)",
+    "shown": "about $284.25",
+    "spoken": "about two hundred and eighty-five",
+    "source": "http://web.archive.org/web/20261127212245/https://www.meta.com/ai-glasses/ray-ban-meta-wayfarer-matte-black-clear-gen-2/",
+    "date": "2026-11-27",
+    "note": "25% holiday sale, regular $379; Meta US store page as archived; Gen 2, Matte Black / Clear",
+    "as_in_subject_file": "about $284.25 on sale, regular $379 (Meta US store, page as archived 2026-11-27; 25% holiday sale)"
+   }
+  ],
+  "facts": [
+   {
+    "text": "A screen in your glasses, or a camera on them?",
+    "from": "buyer_question, 'inside' shortened to 'in' on screen"
+   },
+   {
+    "text": "Claude picked the screen: the XREAL One",
+    "from": "claude.pick (the exact model); the two sides are the buyer_question's own terms"
+   },
+   {
+    "text": "1080p Micro-OLED, 50 degree field of view; no battery, runs on the device it plugs into",
+    "from": "criteria What it does and Battery, xreal_one"
+   },
+   {
+    "text": "\"...the most reliable plug-in virtual-monitor experience...\"",
+    "from": "claude.why_quote, a fragment of Claude's own sentence"
+   },
+   {
+    "text": "GPT picked the camera: the Ray-Ban Meta Wayfarer (Gen 2 shown)",
+    "from": "gpt.pick named no generation; products.gpt_pick is the Gen 2, current at GPT's cutoff and still sold by Meta; the two sides are the buyer_question's own terms"
+   },
+   {
+    "text": "12 MP camera, up to 3K video, no display; up to 8 hours plus 48 from the case; Meta AI voice assistant, open-ear speakers",
+    "from": "criteria What it does and Battery, ray_ban_meta_wayfarer_gen2"
+   },
+   {
+    "text": "\"Hands-free photos, open-ear audio...\"",
+    "from": "gpt.why_quote, opening words"
+   },
+   {
+    "text": "Gemini judged them blind, five times; A and B swapped at every ask",
+    "from": "judge.asks[*].chose and .A; judge.blind; judge.verdict"
+   },
+   {
+    "text": "Ray-Ban Meta. x5, 5 of 5",
+    "from": "judge.asks[*].chose"
+   },
+   {
+    "text": "Its first reason, every time: the lower sale price",
+    "from": "judge.asks[*].reasons[0]: the sale price comes first in all five; the quote is ask 1's"
+   },
+   {
+    "text": "It judged the makers' specs and archived sale prices; neither pair was worn",
+    "from": "honesty: the judge read a dossier; both prices come from archived maker pages and are promotional"
+   },
+   {
+    "text": "Search: 1 Billion Models, 1billionmodels.com, product picks by AI",
+    "from": "C:/dev/intelligence-ranking/config/markets/en-US.site.json: brand.name, site_url, brand.descriptor"
+   },
+   {
+    "text": "We may earn a commission when you buy through our site.",
+    "from": "The site's affiliate disclosure (D-142, rule 6): the site earns a commission from store links; the video has no link."
+   }
+  ]
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "slug": "pc-gamepads",
+ "subject_file": "C:/dev/social-samples-2026-12-13/subjects/pc-gamepads/subject.json",
+ "question": [
+  "Extra back buttons,",
+  "or the classic Xbox?"
+ ],
+ "claude": {
+  "photo": "8bitdo_ultimate_2_wireless_cutout.png",
+  "credit": "Photo: 8BitDo",
+  "picked": "picked back buttons:",
+  "name": "the 8BitDo<br>Ultimate 2 Wireless,",
+  "price": "about $59.99",
+  "price_note": "8BitDo eShop, as archived Dec 2, 2026",
+  "facts": [
+   [
+    "4 extra buttons",
+    "2 back paddles plus L4 and R4"
+   ],
+   [
+    "2.4G adapter",
+    "and charging dock included"
+   ]
+  ],
+  "quote": "&hellip;extra back buttons and a low-latency 2.4 GHz dongle&hellip;",
+  "stamp": "8BITDO.",
+  "say": "Eight Bit Doe."
+ },
+ "gpt": {
+  "photo": "xbox_wireless_controller_cutout.png",
+  "credit": "Photo: Microsoft",
+  "picked": "picked the classic:",
+  "name": "the Xbox<br>Wireless Controller,",
+  "price": "about $49.06",
+  "price_note": "on sale (regular $64.99) &middot; Microsoft Store, Dec 13, 2026",
+  "facts": [
+   [
+    "AA batteries",
+    "up to 40 hours, maker says"
+   ],
+   [
+    "Bluetooth",
+    "to Windows 10 and 11"
+   ],
+   [
+    "90 days",
+    "warranty"
+   ]
+  ],
+  "quote": "&hellip;my dependable everyday PC gamepad choice.",
+  "stamp": "XBOX.",
+  "say": "Xbox."
+ },
+ "judge": {
+  "a_is": [
+   "claude",
+   "gpt",
+   "claude",
+   "gpt",
+   "claude"
+  ],
+  "blind_note": "Blind: not told which AI picked which",
+  "swap_note": "A and B swapped each time. Same answer.",
+  "votes": [
+   "claude",
+   "claude",
+   "claude",
+   "claude",
+   "claude"
+  ]
+ },
+ "reason": {
+  "lead": "Its first reason, every time:",
+  "big": "what it<br>includes.",
+  "quote": "Includes a 2.4G adapter with 1000 Hz polling and a charging dock, avoiding AA batteries.",
+  "note": "Gemini, in its own words. All five first reasons begin &ldquo;Includes&rdquo;. It judged the makers' specs and prices; no game was played."
+ },
+ "pick": {
+  "brand": "8BitDo",
+  "rest": "Ultimate 2 Wireless.",
+  "price": "about $59.99",
+  "price_note": "8BitDo eShop, as archived Dec 2, 2026"
+ },
+ "disclosure": "AI-made. Synthetic voices.<br>No game was played.",
+ "say": {
+  "n1": "Extra back buttons, or the classic Xbox?",
+  "n3": "Claude picked back buttons: |the Eight Bit Doe Ultimate Two Wireless, |about sixty dollars.",
+  "n4": "GPT picked the classic: |the Xbox Wireless Controller, |about forty-nine dollars.",
+  "n6": "Its first reason, every time: |what it includes.",
+  "n7": "The pick: |Eight Bit Doe Ultimate Two Wireless.",
+  "n2": "We asked two AIs.",
+  "n5": "So a third AI, Gemini, |judged them blind. |Five times.",
+  "n8": "Search: |one billion models, dot com."
+ },
+ "copy": {
+  "youtube_title": "Back buttons or the classic Xbox controller? | 1billionmodels.com",
+  "youtube_description": "A PC controller with extra back buttons or the classic Xbox one? Claude picked the 8BitDo Ultimate 2 Wireless, GPT picked the Xbox Wireless Controller. A third AI, Gemini, judged them blind five times: 8BitDo, 5 of 5.\n1 Billion Models, product picks by AI: 1billionmodels.com\nAI-made, synthetic voices. Prices are approximate: about $59.99 (8BitDo eShop, as archived Dec 2, 2026) and about $49.06 on sale (regular $64.99, Microsoft Store, Dec 13, 2026). We may earn a commission when you buy through our site.",
+  "tiktok_caption": "Extra back buttons or the classic Xbox controller for PC? Two AIs disagreed, so a third judged them blind. Five times. Same answer.\nAI-made by 1 Billion Models, 1billionmodels.com. We may earn a commission when you buy through our site.\n#pcgaming #controller #gaming #ai #productpicks"
+ },
+ "sources": {
+  "data": "subjects/pc-gamepads/subject.json: every fact on screen or spoken is a field of that file",
+  "page": "https://1billionmodels.com/video-games/pc-games-and-accessories/pc-accessories/pc-game-controllers/pc-gamepads-and-standard-controllers",
+  "photos": [
+   {
+    "used_as": "8BitDo Ultimate 2 Wireless Controller (Claude's pick)",
+    "file": "8bitdo_ultimate_2_wireless_cutout.png, from subjects/pc-gamepads/photos/8bitdo_ultimate2_wireless_black_shop.jpg",
+    "maker": "8BitDo",
+    "url": "https://shop.8bitdo.com/cdn/shop/files/41_8c190b40-1346-43a7-9727-279d2b5d3e8e.jpg?v=1748916337",
+    "page": "https://shop.8bitdo.com/products/8bitdo-ultimate-2",
+    "fetched": "2026-12-13",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Cut out of its plain white ground with format/cutout.py (alpha only, no pixel of the product changed), cropped to its bounds, resized. Shown on its charging dock with its 2.4G adapter, as the maker shot it.",
+    "credit_on_screen": "Photo: 8BitDo"
+   },
+   {
+    "used_as": "Xbox Wireless Controller – Carbon Black (GPT's pick)",
+    "file": "xbox_wireless_controller_cutout.png, from subjects/pc-gamepads/photos/xbox_wireless_controller_carbon_black_front.png",
+    "maker": "Microsoft (Xbox)",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/gldn-Xbox-Cntrl-Black-b00",
+    "page": "https://www.microsoft.com/en-us/d/xbox-wireless-controller/8xn59crbsqgz",
+    "fetched": "2026-12-13",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Already a transparent cut-out from the maker; cropped to its bounds, resized. No pixel of the product changed.",
+    "credit_on_screen": "Photo: Microsoft"
+   }
+  ],
+  "prices": [
+   {
+    "product": "8BitDo Ultimate 2 Wireless Controller",
+    "shown": "about $59.99",
+    "spoken": "about sixty dollars",
+    "source": "https://web.archive.org/web/20261202175535/https://shop.8bitdo.com/products/8bitdo-ultimate-2",
+    "date": "2026-12-02",
+    "note": "maker's eShop page as archived, 11 days before it was read; no sale shown",
+    "as_in_subject_file": "about $59.99 (8BitDo eShop shop.8bitdo.com, page as archived 2026-12-02; same price for every colour, no sale shown)"
+   },
+   {
+    "product": "Xbox Wireless Controller – Carbon Black",
+    "shown": "about $49.06",
+    "spoken": "about forty-nine dollars",
+    "source": "https://www.microsoft.com/en-us/d/xbox-wireless-controller/8xn59crbsqgz",
+    "date": "2026-12-13",
+    "note": "promotion, regular $64.99, no end date shown; Carbon Black",
+    "as_in_subject_file": "about $49.06 on sale, regular $64.99 (Microsoft Store US, 2026-12-13; 'Save $15.93' promotion, catalog price effective since 2026-11-19, no end date shown)"
+   }
+  ],
+  "facts": [
+   {
+    "text": "Extra back buttons, or the classic Xbox?",
+    "from": "buyer_question, shortened and with its two halves swapped so each sits on its pick's world; it reads 'The classic Xbox controller, or one with extra back buttons?'"
+   },
+   {
+    "text": "Claude picked back buttons: the 8BitDo Ultimate 2 Wireless",
+    "from": "claude.pick (a line; shown as products.claude_pick); 'extra back buttons' is its own phrase"
+   },
+   {
+    "text": "4 extra buttons, 2 back paddles and L4/R4, remappable; 2.4G adapter and a charging dock, both included",
+    "from": "criteria Extra buttons, Connection to a PC, Power, 8bitdo_ultimate_2_wireless"
+   },
+   {
+    "text": "\"...extra back buttons and a low-latency 2.4 GHz dongle...\"",
+    "from": "claude.why_quote, a fragment of Claude's own sentence; its 'drift-resistant' is not a maker claim and is not shown"
+   },
+   {
+    "text": "GPT picked the classic: the Xbox Wireless Controller",
+    "from": "gpt.pick (a line; shown as the standard controller, Carbon Black); the two sides are the buyer_question's own terms"
+   },
+   {
+    "text": "AA batteries, up to 40 hours, the maker says; Bluetooth to Windows 10 and 11; 90 days warranty",
+    "from": "criteria Power, Connection to a PC, Price and warranty, xbox_wireless_controller"
+   },
+   {
+    "text": "\"...my dependable everyday PC gamepad choice.\"",
+    "from": "gpt.why_quote, a fragment of GPT's own sentence"
+   },
+   {
+    "text": "Gemini judged them blind, five times; A and B swapped at every ask",
+    "from": "judge.asks[*].chose and .A; judge.blind; judge.verdict"
+   },
+   {
+    "text": "8BitDo. x5, 5 of 5",
+    "from": "judge.asks[*].chose"
+   },
+   {
+    "text": "Its first reason, every time: what it includes",
+    "from": "judge.asks[*].reasons[0]: all five begin 'Includes' and list what comes with the 8BitDo (the 2.4G adapter and dock in asks 1, 3, 5; the sticks, triggers and extra buttons in 2 and 4); the quote is ask 1's"
+   },
+   {
+    "text": "It judged the makers' specs and prices; no game was played",
+    "from": "honesty: the judge read a dossier of maker facts and prices"
+   },
+   {
+    "text": "Search: 1 Billion Models, 1billionmodels.com, product picks by AI",
+    "from": "C:/dev/intelligence-ranking/config/markets/en-US.site.json: brand.name, site_url, brand.descriptor"
+   },
+   {
+    "text": "We may earn a commission when you buy through our site.",
+    "from": "The site's affiliate disclosure (D-142, rule 6): the site earns a commission from store links; the video has no link."
+   }
+  ]
+ }
+}

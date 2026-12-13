@@ -1,0 +1,206 @@
+{
+ "slug": "gaming-chairs",
+ "subject_file": "C:/dev/social-samples-2026-12-13/subjects/gaming-chairs/subject.json",
+ "question": [
+  "Office-style chair,",
+  "or racing-style?"
+ ],
+ "claude": {
+  "photo": "herman_miller_embody_gaming_cutout.png",
+  "credit": "Photo: Herman Miller",
+  "picked": "picked office-style:",
+  "name": "the Herman Miller<br>Embody Gaming Chair,",
+  "price": "about $1,676.50",
+  "price_note": "30% off until Dec 14 (regular $2,395) &middot; Herman Miller store, Dec 13, 2026",
+  "facts": [
+   [
+    "12 years",
+    "warranty"
+   ],
+   [
+    "Up to 300 lb",
+    "one size"
+   ]
+  ],
+  "quote": "&hellip;back support that follows your spine&hellip;",
+  "stamp": "HERMAN MILLER.",
+  "say": "Herman Miller."
+ },
+ "gpt": {
+  "photo": "secretlab_titan_evo_cutout.png",
+  "credit": "Photo: Secretlab",
+  "picked": "picked racing-style:",
+  "name": "the Secretlab<br>TITAN Evo,",
+  "price": "about $529",
+  "price_note": "Christmas sale (regular $579) &middot; Secretlab store, Dec 13, 2026",
+  "facts": [
+   [
+    "165&deg; recline",
+    "4-way lumbar, 4D armrests"
+   ],
+   [
+    "Three sizes",
+    "size R shown, for 5'7\" to 6'2\""
+   ],
+   [
+    "3 years",
+    "warranty; 5 if you share a photo"
+   ]
+  ],
+  "quote": "Adjustable lumbar support, a magnetic head pillow&hellip;",
+  "stamp": "SECRETLAB.",
+  "say": "Secret Lab."
+ },
+ "judge": {
+  "a_is": [
+   "claude",
+   "gpt",
+   "claude",
+   "gpt",
+   "claude"
+  ],
+  "blind_note": "Blind: not told which AI picked which",
+  "swap_note": "A and B swapped each time. Same answer.",
+  "votes": [
+   "gpt",
+   "gpt",
+   "gpt",
+   "gpt",
+   "gpt"
+  ]
+ },
+ "reason": {
+  "lead": "Its first reason, every time:",
+  "big": "over $1,100<br>saved.",
+  "compare": [
+   "$529",
+   "$1,676.50"
+  ],
+  "quote": "Costs $529 on sale, saving over $1,100 compared to the $1,676.50 Herman Miller chair.",
+  "note": "Gemini, in its own words. It judged the makers' specs and the Dec 13 sale prices; Herman Miller's sale ends Dec 14. Comfort was not compared."
+ },
+ "pick": {
+  "brand": "Secretlab",
+  "rest": "TITAN Evo.",
+  "price": "about $529",
+  "price_note": "Christmas sale, Secretlab store, Dec 13, 2026"
+ },
+ "disclosure": "AI-made. Synthetic voices.<br>No chair was sat in.",
+ "say": {
+  "n1": "Office-style chair, or racing-style?",
+  "n3": "Claude picked office-style: |the Herman Miller Embody Gaming Chair, |about seventeen hundred dollars.",
+  "n4": "GPT picked racing-style: |the Secret Lab Titan Evo, |about five hundred and thirty.",
+  "n6": "Its first reason, every time: |over eleven hundred dollars saved.",
+  "n7": "The pick: |Secret Lab Titan Evo.",
+  "n2": "We asked two AIs.",
+  "n5": "So a third AI, Gemini, |judged them blind. |Five times.",
+  "n8": "Search: |one billion models, dot com."
+ },
+ "copy": {
+  "youtube_title": "Office-style chair or racing-style gaming chair? | 1billionmodels.com",
+  "youtube_description": "An office-style ergonomic chair or a racing-style gaming chair? Claude picked the Herman Miller Embody Gaming Chair, GPT picked the Secretlab TITAN Evo. A third AI, Gemini, judged them blind five times: Secretlab, 5 of 5.\n1 Billion Models, product picks by AI: 1billionmodels.com\nAI-made, synthetic voices. Prices are approximate and were sale prices on Dec 13, 2026: about $1,676.50 (30% off until Dec 14, regular $2,395) and about $529 (regular $579). We may earn a commission when you buy through our site.",
+  "tiktok_caption": "Office-style chair or racing-style gaming chair? Two AIs disagreed, so a third judged them blind. Five times. Same answer.\nAI-made by 1 Billion Models, 1billionmodels.com. We may earn a commission when you buy through our site.\n#gamingchair #desksetup #gaming #ai #productpicks"
+ },
+ "sources": {
+  "data": "subjects/gaming-chairs/subject.json: every fact on screen or spoken is a field of that file",
+  "page": "https://1billionmodels.com/home-and-kitchen/furniture/game-and-recreation-room-furniture/gaming-chairs/computer-gaming-chairs",
+  "photos": [
+   {
+    "used_as": "Herman Miller x Logitech G Embody Gaming Chair (Claude's pick)",
+    "file": "herman_miller_embody_gaming_cutout.png, from subjects/gaming-chairs/photos/hermanmiller_HMG_EMB_16841_F2_Black_Wheels.png",
+    "maker": "Herman Miller (Herman Miller x Logitech G)",
+    "url": "https://images.hermanmiller.group/asset/912e8ee2-8579-435f-b24e-e0044f69848a/W/HMG_EMB_16841_F2_Black_Wheels.png",
+    "page": "https://store.hermanmiller.com/gaming-chairs/embody-gaming-chair/100820351.html?lang=en_US",
+    "fetched": "2026-12-13",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Already a transparent cut-out from the maker; cropped to its bounds, resized. No pixel of the product changed.",
+    "credit_on_screen": "Photo: Herman Miller"
+   },
+   {
+    "used_as": "Secretlab TITAN Evo (size R, NEO Hybrid Leatherette) (GPT's pick)",
+    "file": "secretlab_titan_evo_cutout.png, from subjects/gaming-chairs/photos/secretlab_titan_evo_R_neo_stealth_main.jpg",
+    "maker": "Secretlab",
+    "url": "https://cdn.shopify.com/s/files/1/1640/2231/files/R22PU-Stealth_02_118a168e-90a8-4560-9109-ecc5f2b15c49.jpg",
+    "page": "https://secretlab.co/products/titan-evo-2022-series?sku=M07-E24PU-STELH1R",
+    "fetched": "2026-12-13",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Cut out of its plain white ground with format/cutout.py (alpha only, no pixel of the product changed), cropped to its bounds, resized. The mirror reflection under the base went with the ground.",
+    "credit_on_screen": "Photo: Secretlab"
+   }
+  ],
+  "prices": [
+   {
+    "product": "Herman Miller x Logitech G Embody Gaming Chair",
+    "shown": "about $1,676.50",
+    "spoken": "about seventeen hundred dollars",
+    "source": "https://store.hermanmiller.com/gaming-chairs/embody-gaming-chair/100820351.html?lang=en_US",
+    "date": "2026-12-13",
+    "note": "30% off sale that the store says ends 2026-12-14; regular $2,395. The judge saw $1,676.50.",
+    "as_in_subject_file": "about $1,676.50 (store.hermanmiller.com, 2026-12-13; 30% off sale, regular $2,395; the site banner says the 30% Embody sale ends tomorrow, i.e. 2026-12-14)"
+   },
+   {
+    "product": "Secretlab TITAN Evo (size R, NEO Hybrid Leatherette)",
+    "shown": "about $529",
+    "spoken": "about five hundred and thirty",
+    "source": "https://secretlab.co/recommendations/products.json?product_id=7513959956568&limit=10",
+    "date": "2026-12-13",
+    "note": "Christmas sale price, regular $579; size R, NEO Hybrid Leatherette",
+    "as_in_subject_file": "about $529 (secretlab.co US store data, 2026-12-13; Christmas Sale price, regular $579)"
+   }
+  ],
+  "facts": [
+   {
+    "text": "Office-style chair, or racing-style?",
+    "from": "buyer_question, shortened"
+   },
+   {
+    "text": "Claude picked office-style: the Herman Miller Embody Gaming Chair",
+    "from": "claude.pick (a line; shown as products.claude_pick); the two sides are the buyer_question's own terms; Claude's own word is 'office-grade'"
+   },
+   {
+    "text": "12 years warranty; up to 300 lb, one size",
+    "from": "criteria Warranty and Weight capacity and sizing, hm_embody_gaming"
+   },
+   {
+    "text": "\"...back support that follows your spine...\"",
+    "from": "claude.why_quote, a fragment of Claude's own sentence"
+   },
+   {
+    "text": "GPT picked racing-style: the Secretlab TITAN Evo",
+    "from": "gpt.pick (a line; shown as products.gpt_pick, size R, NEO Hybrid Leatherette); the two sides are the buyer_question's own terms"
+   },
+   {
+    "text": "165 degrees recline, 4-way lumbar, 4D armrests; three sizes, size R for 5'7\" to 6'2\"; 3 years warranty, 5 if you share a photo",
+    "from": "criteria Adjustability, Weight capacity and sizing, Warranty, secretlab_titan_evo"
+   },
+   {
+    "text": "\"Adjustable lumbar support, a magnetic head pillow...\"",
+    "from": "gpt.why_quote, opening words"
+   },
+   {
+    "text": "Gemini judged them blind, five times; A and B swapped at every ask",
+    "from": "judge.asks[*].chose and .A; judge.blind; judge.verdict"
+   },
+   {
+    "text": "Secretlab. x5, 5 of 5",
+    "from": "judge.asks[*].chose"
+   },
+   {
+    "text": "Its first reason, every time: over $1,100 saved",
+    "from": "judge.asks[*].reasons[0]: the price comes first in all five; 'saving over $1,100' (ask 1), 'over $1,147' (2, 5), 'over $1,140' (3), 'less than a third' (4)"
+   },
+   {
+    "text": "It judged the makers' specs and the Dec 13 sale prices; comfort was not compared",
+    "from": "honesty: the judge read a dossier of maker facts and prices; both prices are promotional"
+   },
+   {
+    "text": "Search: 1 Billion Models, 1billionmodels.com, product picks by AI",
+    "from": "C:/dev/intelligence-ranking/config/markets/en-US.site.json: brand.name, site_url, brand.descriptor"
+   },
+   {
+    "text": "We may earn a commission when you buy through our site.",
+    "from": "The site's affiliate disclosure (D-142, rule 6): the site earns a commission from store links; the video has no link."
+   }
+  ]
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "slug": "digital-cameras",
+ "subject_file": "C:/dev/social-samples-2026-12-13/subjects/digital-cameras/subject.json",
+ "question": [
+  "A small beginner camera,",
+  "or a full-frame one?"
+ ],
+ "claude": {
+  "photo": "canon_eos_r50_cutout.png",
+  "credit": "Photo: Canon",
+  "picked": "picked small:",
+  "name": "the Canon EOS R50,",
+  "price": "about $779.99",
+  "price_note": "regular price, body only &middot; Canon store, archived Sep 13, 2026",
+  "facts": [
+   [
+    "375 g",
+    "with battery and card"
+   ],
+   [
+    "24.2 MP, APS-C",
+    "4K video up to 30 fps"
+   ]
+  ],
+  "quote": "&hellip;the safest first real camera for most people.",
+  "stamp": "CANON.",
+  "say": "Canon."
+ },
+ "gpt": {
+  "photo": "sony_alpha_7_iv_cutout.png",
+  "credit": "Photo: Sony",
+  "picked": "picked full-frame:",
+  "name": "the Sony Alpha 7 IV,",
+  "price": "about $1,999.99",
+  "price_note": "on sale (regular $2,499.99), body only &middot; Sony store, Dec 13, 2026",
+  "facts": [
+   [
+    "33 MP",
+    "full-frame sensor"
+   ],
+   [
+    "658 g",
+    "with battery and card"
+   ],
+   [
+    "4K 10-bit",
+    "60p in cropped mode only"
+   ]
+  ],
+  "quote": "Excellent image quality, reliable autofocus&hellip;",
+  "stamp": "SONY.",
+  "say": "Sony."
+ },
+ "judge": {
+  "a_is": [
+   "claude",
+   "gpt",
+   "claude",
+   "gpt",
+   "claude"
+  ],
+  "blind_note": "Blind: not told which AI picked which",
+  "swap_note": "A and B swapped each time. Same answer.",
+  "votes": [
+   "claude",
+   "claude",
+   "claude",
+   "claude",
+   "claude"
+  ]
+ },
+ "reason": {
+  "lead": "Its first reason, every time:",
+  "big": "a much<br>lower price.",
+  "compare": [
+   "$779.99",
+   "$1,999.99"
+  ],
+  "quote": "Much lower regular price ($779.99 vs. $1,999.99 sale), making it far more accessible for a typical buyer.",
+  "note": "Gemini, in its own words. It judged the makers' specs and these prices: Canon's regular price as of Sep 13, Sony's sale price of Dec 13. No photo was compared."
+ },
+ "pick": {
+  "brand": "Canon",
+  "rest": "EOS R50.",
+  "price": "about $779.99",
+  "price_note": "regular price, Canon store, archived Sep 13, 2026"
+ },
+ "disclosure": "AI-made. Synthetic voices.<br>No photo was taken.",
+ "say": {
+  "n1": "A small beginner camera, or a full-frame one?",
+  "n3": "Claude picked small: |the Canon [EOS](/ˈiɑs/) R fifty, |about seven hundred and eighty dollars.",
+  "n4": "GPT picked full-frame: |the Sony Alpha Seven Four, |about two thousand dollars.",
+  "n6": "Its first reason, every time: |a much lower price.",
+  "n7": "The pick: |Canon [EOS](/ˈiɑs/) R fifty.",
+  "n2": "We asked two AIs.",
+  "n5": "So a third AI, Gemini, |judged them blind. |Five times.",
+  "n8": "Search: |one billion models, dot com."
+ },
+ "copy": {
+  "youtube_title": "A small beginner camera or a full-frame one? | 1billionmodels.com",
+  "youtube_description": "A small beginner camera or a full-frame one? Claude picked the Canon EOS R50, GPT picked the Sony Alpha 7 IV. A third AI, Gemini, judged them blind five times: Canon, 5 of 5.\n1 Billion Models, product picks by AI: 1billionmodels.com\nAI-made, synthetic voices. Prices are approximate, body only: about $779.99 (Canon's regular price as archived Sep 13, 2026; it may differ today) and about $1,999.99 on holiday sale (regular $2,499.99, Dec 13, 2026). We may earn a commission when you buy through our site.",
+  "tiktok_caption": "A small beginner camera or a full-frame one? Two AIs disagreed, so a third judged them blind. Five times. Same answer.\nAI-made by 1 Billion Models, 1billionmodels.com. We may earn a commission when you buy through our site.\n#camera #photography #mirrorless #ai #productpicks"
+ },
+ "sources": {
+  "data": "subjects/digital-cameras/subject.json: every fact on screen or spoken is a field of that file",
+  "page": "https://1billionmodels.com/electronics/camera-and-photo/digital-cameras",
+  "photos": [
+   {
+    "used_as": "Canon EOS R50 (body only) (Claude's pick)",
+    "file": "canon_eos_r50_cutout.png, from subjects/digital-cameras/photos/canon_r50_black_primary.png",
+    "maker": "Canon U.S.A., Inc.",
+    "url": "https://s7d1.scene7.com/is/image/canon/5811C002_eos-r50-body-black_primary?fmt=png-alpha&wid=1750&hei=1400",
+    "page": "https://www.usa.canon.com/shop/p/eos-r50",
+    "fetched": "2026-12-13",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Already a transparent cut-out from the maker; cropped to its bounds, resized. No pixel of the product changed. Body only, as priced.",
+    "credit_on_screen": "Photo: Canon"
+   },
+   {
+    "used_as": "Sony Alpha 7 IV (body only) (GPT's pick)",
+    "file": "sony_alpha_7_iv_cutout.png, from subjects/digital-cameras/photos/sony_a7iv_92650.png",
+    "maker": "Sony Electronics Inc.",
+    "url": "https://d1ncau8tqf99kp.cloudfront.net/converted/92650_original_local_1200x1050_v3_converted.webp",
+    "page": "https://electronics.sony.com/imaging/interchangeable-lens-cameras/full-frame/p/ilce7m4-b",
+    "fetched": "2026-12-13",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Already a transparent cut-out from the maker; cropped to its bounds, resized. No pixel of the product changed. Body only, as priced.",
+    "credit_on_screen": "Photo: Sony"
+   }
+  ],
+  "prices": [
+   {
+    "product": "Canon EOS R50 (body only)",
+    "shown": "about $779.99",
+    "spoken": "about seven hundred and eighty dollars",
+    "source": "http://web.archive.org/web/20260913045630/https://www.usa.canon.com/shop/p/eos-r50",
+    "date": "2026-09-13",
+    "note": "regular price, body only, from the maker's store page as archived three months ago; today's price could not be read, and a $100 promotion ran until 2026-10-04",
+    "as_in_subject_file": "about $779.99 regular, body only (Canon U.S.A. store, page as archived 2026-09-13; a $100 instant saving to $679.99 ran 2026-09-07 to 2026-10-04 and has expired; today's price could not be read)"
+   },
+   {
+    "product": "Sony Alpha 7 IV (body only)",
+    "shown": "about $1,999.99",
+    "spoken": "about two thousand dollars",
+    "source": "https://electronics.sony.com/imaging/interchangeable-lens-cameras/full-frame/p/ilce7m4-b",
+    "date": "2026-12-13",
+    "note": "holiday sale price, $500 off the $2,499.99 regular price, body only",
+    "as_in_subject_file": "about $1,999.99 body only (electronics.sony.com, 2026-12-13; Holiday Sale price, $500 off the $2,499.99 regular price, with a free rechargeable battery pack)"
+   }
+  ],
+  "facts": [
+   {
+    "text": "A small beginner camera, or a full-frame one?",
+    "from": "buyer_question, first sentence"
+   },
+   {
+    "text": "Claude picked small: the Canon EOS R50",
+    "from": "claude.pick (the exact model, body only); 'small' is its own word"
+   },
+   {
+    "text": "375 g with battery and card; 24.2 MP, APS-C; 4K video up to 30 fps",
+    "from": "criteria Size and weight, Sensor, Video, canon_eos_r50"
+   },
+   {
+    "text": "\"...the safest first real camera for most people.\"",
+    "from": "claude.why_quote, a fragment of Claude's own sentence"
+   },
+   {
+    "text": "GPT picked full-frame: the Sony Alpha 7 IV",
+    "from": "gpt.pick (the exact model, body only); criteria Sensor: 'Full frame'"
+   },
+   {
+    "text": "33 MP full-frame sensor; 658 g with battery and card; 4K 10-bit, 60p in cropped mode only",
+    "from": "criteria Sensor, Size and weight, Video, sony_a7_iv"
+   },
+   {
+    "text": "\"Excellent image quality, reliable autofocus...\"",
+    "from": "gpt.why_quote, opening words"
+   },
+   {
+    "text": "Gemini judged them blind, five times; A and B swapped at every ask",
+    "from": "judge.asks[*].chose and .A; judge.blind; judge.verdict"
+   },
+   {
+    "text": "Canon. x5, 5 of 5",
+    "from": "judge.asks[*].chose"
+   },
+   {
+    "text": "Its first reason, every time: a much lower price",
+    "from": "judge.asks[*].reasons[0]: the price comes first in all five ('Much lower regular price' in 1 and 5, 'Much more affordable' in 2 and 3, 'Far more affordable' in 4); the quote is ask 1's"
+   },
+   {
+    "text": "Canon's regular price as of Sep 13, Sony's sale price of Dec 13; no photo was compared",
+    "from": "honesty: Canon's price is archived, Sony's is a live sale price; the judge read a dossier"
+   },
+   {
+    "text": "Search: 1 Billion Models, 1billionmodels.com, product picks by AI",
+    "from": "C:/dev/intelligence-ranking/config/markets/en-US.site.json: brand.name, site_url, brand.descriptor"
+   },
+   {
+    "text": "We may earn a commission when you buy through our site.",
+    "from": "The site's affiliate disclosure (D-142, rule 6): the site earns a commission from store links; the video has no link."
+   }
+  ]
+ }
+}

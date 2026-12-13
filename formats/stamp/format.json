@@ -1,6 +1,6 @@
 {
   "renders_on": "pc",
-  "made_by": "outside this repo: a Fable 5.2 agent writes and renders each video with code on the PC; company/social/stamp/stamp.mjs in everfields/intelligence-ranking queues the finished file (no make.py here)",
+  "made_by": "this folder: make.py renders pieces/<slug>/piece.json with scene.html and render.mjs (headless Chrome) on the PC, about 2.5 minutes a video (README.md: the fixed look and the wording limits); company/social/stamp/stamp.mjs in everfields/intelligence-ranking queues the finished file. The product cutouts are not in git (this repo is public; D-142 allows maker photos in creatives, not re-hosted as files): cutout.py makes them again from the maker's URL in piece.json",
   "cohorts": [
     "affiliate"
   ],

@@ -1,0 +1,206 @@
+{
+ "slug": "espresso-machines",
+ "subject_file": "C:/dev/social-samples-2026-12-13/subjects/espresso-machines/subject.json",
+ "question": [
+  "Old-school manual,",
+  "or milk frothed for you?"
+ ],
+ "claude": {
+  "photo": "gaggia_classic_pro_e24_cutout.png",
+  "credit": "Photo: Gaggia",
+  "picked": "picked manual:",
+  "name": "the Gaggia Classic Pro,",
+  "price": "about $549",
+  "price_note": "stainless &middot; gaggia-na.com, Dec 13, 2026",
+  "facts": [
+   [
+    "58 mm portafilter",
+    "brass boiler, made in Italy"
+   ],
+   [
+    "Manual steam wand",
+    "you texture the milk yourself"
+   ]
+  ],
+  "quote": "&hellip;rewards a good grinder and stays useful as skills grow.",
+  "stamp": "GAGGIA.",
+  "say": "[Gaggia](/ɡˈɑʤə/)."
+ },
+ "gpt": {
+  "photo": "breville_bambino_plus_cutout.png",
+  "credit": "Photo: Breville",
+  "picked": "picked automatic:",
+  "name": "the Breville<br>Bambino Plus,",
+  "price": "about $399.95",
+  "price_note": "on sale (regular $499.95) &middot; breville.com, Dec 13, 2026",
+  "facts": [
+   [
+    "3 seconds",
+    "to heat up, the maker says"
+   ],
+   [
+    "Automatic milk",
+    "3 temperatures, 3 textures"
+   ],
+   [
+    "2 years",
+    "limited warranty"
+   ]
+  ],
+  "quote": "&hellip;automatic milk steaming for convenient daily use.",
+  "stamp": "BREVILLE.",
+  "say": "[Breville](/bɹˈɛvəl/)."
+ },
+ "judge": {
+  "a_is": [
+   "claude",
+   "gpt",
+   "claude",
+   "gpt",
+   "claude"
+  ],
+  "blind_note": "Blind: not told which AI picked which",
+  "swap_note": "A and B swapped each time. Same answer.",
+  "votes": [
+   "gpt",
+   "gpt",
+   "gpt",
+   "gpt",
+   "gpt"
+  ]
+ },
+ "reason": {
+  "lead": "Its first reason, every time:",
+  "big": "the sale price,<br>and a longer<br>warranty.",
+  "compare": [
+   "$399.95",
+   "$549"
+  ],
+  "quote": "Costs $399.95 on sale versus $549, and includes a longer two-year limited warranty.",
+  "note": "Gemini, in its own words. It judged the makers' specs and prices; the coffee was not compared."
+ },
+ "pick": {
+  "brand": "Breville",
+  "rest": "Bambino Plus.",
+  "price": "about $399.95",
+  "price_note": "on sale, breville.com, Dec 13, 2026"
+ },
+ "disclosure": "AI-made. Synthetic voices.<br>No espresso was tasted.",
+ "say": {
+  "n1": "Old-school manual, or milk frothed for you?",
+  "n3": "Claude picked manual: |the [Gaggia](/ɡˈɑʤə/) Classic Pro, |about five hundred and fifty dollars.",
+  "n4": "GPT picked automatic: |the [Breville](/bɹˈɛvəl/) Bambino Plus, |about four hundred.",
+  "n6": "Its first reason, every time: |the sale price, and a longer warranty.",
+  "n7": "The pick: |[Breville](/bɹˈɛvəl/) Bambino Plus.",
+  "n2": "We asked two AIs.",
+  "n5": "So a third AI, Gemini, |judged them blind. |Five times.",
+  "n8": "Search: |one billion models, dot com."
+ },
+ "copy": {
+  "youtube_title": "Manual espresso machine or milk frothed for you? | 1billionmodels.com",
+  "youtube_description": "An old-school manual espresso machine or one that froths the milk for you? Claude picked the Gaggia Classic Pro, GPT picked the Breville Bambino Plus. A third AI, Gemini, judged them blind five times: Breville, 5 of 5.\n1 Billion Models, product picks by AI: 1billionmodels.com\nAI-made, synthetic voices. Prices are approximate, read Dec 13, 2026: about $549 (stainless) and about $399.95 on sale (regular $499.95). We may earn a commission when you buy through our site.",
+  "tiktok_caption": "Manual espresso machine or one that froths the milk for you? Two AIs disagreed, so a third judged them blind. Five times. Same answer.\nAI-made by 1 Billion Models, 1billionmodels.com. We may earn a commission when you buy through our site.\n#espresso #espressomachine #coffee #ai #productpicks"
+ },
+ "sources": {
+  "data": "subjects/espresso-machines/subject.json: every fact on screen or spoken is a field of that file",
+  "page": "https://1billionmodels.com/home-and-kitchen/kitchen-and-dining/coffee-tea-and-espresso/espresso-machines/semi-automatic-espresso-machines",
+  "photos": [
+   {
+    "used_as": "Gaggia Classic Pro E24 (Claude's pick)",
+    "file": "gaggia_classic_pro_e24_cutout.png, from subjects/espresso-machines/photos/gaggia_classic_e24_cutout_gaggia_com.png",
+    "maker": "Gaggia S.p.A. (gaggia.com, global site)",
+    "url": "https://www.gaggia.com/app/uploads/2023/07/New_classic_evo_Immagine_Menu_Gaggia_2023.png",
+    "page": "https://www.gaggia.com/manual-machines/new-classic-e24/",
+    "fetched": "2026-12-13",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Already a transparent cut-out from the maker; cropped to its bounds, resized. No pixel of the product changed. Small source (660x622), never drawn larger than its own pixels.",
+    "credit_on_screen": "Photo: Gaggia"
+   },
+   {
+    "used_as": "Breville Bambino Plus (GPT's pick)",
+    "file": "breville_bambino_plus_cutout.png, from subjects/espresso-machines/photos/breville_BES500_carousel_1.png",
+    "maker": "Breville",
+    "url": "https://assets.breville.com/BES500/BES500USCM_CAROUSEL1.png",
+    "page": "https://www.breville.com/en-us/product/bes500",
+    "fetched": "2026-12-13",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Already a transparent cut-out from the maker; cropped to its bounds, resized. No pixel of the product changed. Shown steaming into its included milk jug, as the maker shot it.",
+    "credit_on_screen": "Photo: Breville"
+   }
+  ],
+  "prices": [
+   {
+    "product": "Gaggia Classic Pro E24",
+    "shown": "about $549",
+    "spoken": "about five hundred and fifty dollars",
+    "source": "https://www.gaggia-na.com/products/gaggia-classic-pro",
+    "date": "2026-12-13",
+    "note": "Stainless Steel finish; the colour finishes are $599; no sale shown",
+    "as_in_subject_file": "about $549 (gaggia-na.com, Stainless Steel finish, 2026-12-13; the eight colour finishes are $599; no sale price shown)"
+   },
+   {
+    "product": "Breville Bambino Plus",
+    "shown": "about $399.95",
+    "spoken": "about four hundred",
+    "source": "https://www.breville.com/en-us/product/bes500",
+    "date": "2026-12-13",
+    "note": "sale price, regular $499.95, no end date shown",
+    "as_in_subject_file": "about $399.95 sale, regular $499.95 (breville.com, 2026-12-13; promo shown with the regular price struck through)"
+   }
+  ],
+  "facts": [
+   {
+    "text": "Old-school manual, or milk frothed for you?",
+    "from": "buyer_question, shortened"
+   },
+   {
+    "text": "Claude picked manual: the Gaggia Classic Pro",
+    "from": "claude.pick (a line; shown as the Classic Pro E24, the only one Gaggia US sells); criteria Milk frothing: 'Manual'"
+   },
+   {
+    "text": "58 mm portafilter, brass boiler, made in Italy; manual steam wand, you texture the milk yourself",
+    "from": "criteria Build and size and Milk frothing, gaggia_classic_pro_e24"
+   },
+   {
+    "text": "\"...rewards a good grinder and stays useful as skills grow.\"",
+    "from": "claude.why_quote, a fragment of Claude's own sentence"
+   },
+   {
+    "text": "GPT picked automatic: the Breville Bambino Plus",
+    "from": "gpt.pick (BES500); 'automatic milk steaming' is its own phrase"
+   },
+   {
+    "text": "3 seconds to heat up, the maker says; automatic milk, 3 temperatures, 3 textures; 2 years limited warranty",
+    "from": "criteria Heat-up time, Milk frothing, Warranty, breville_bambino_plus_bes500"
+   },
+   {
+    "text": "\"...automatic milk steaming for convenient daily use.\"",
+    "from": "gpt.why_quote, a fragment of GPT's own sentence"
+   },
+   {
+    "text": "Gemini judged them blind, five times; A and B swapped at every ask",
+    "from": "judge.asks[*].chose and .A; judge.blind; judge.verdict"
+   },
+   {
+    "text": "Breville. x5, 5 of 5",
+    "from": "judge.asks[*].chose"
+   },
+   {
+    "text": "Its first reason, every time: the sale price, and a longer warranty",
+    "from": "judge.asks[*].reasons[0]: all five put the $399.95 sale price and the two-year warranty first; the quote is ask 1's"
+   },
+   {
+    "text": "It judged the makers' specs and prices; the coffee was not compared",
+    "from": "honesty: the judge read a dossier of maker facts and prices"
+   },
+   {
+    "text": "Search: 1 Billion Models, 1billionmodels.com, product picks by AI",
+    "from": "C:/dev/intelligence-ranking/config/markets/en-US.site.json: brand.name, site_url, brand.descriptor"
+   },
+   {
+    "text": "We may earn a commission when you buy through our site.",
+    "from": "The site's affiliate disclosure (D-142, rule 6): the site earns a commission from store links; the video has no link."
+   }
+  ]
+ }
+}

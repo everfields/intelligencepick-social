@@ -1,0 +1,339 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- 1 Billion Models, "Ask it again": the one fixed scene. Everything that changes comes from the piece (timeline.piece). -->
+<style>
+@font-face{font-family:Inter;src:url(fonts/InterVariable.ttf);font-weight:100 900}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:540px;height:960px;overflow:hidden;background:#14110f}
+#stage{position:absolute;left:0;top:0;width:1080px;height:1920px;transform:scale(.5);transform-origin:0 0;overflow:hidden;
+ font-family:Inter,sans-serif;font-variation-settings:"opsz" 32;color:#14110f;font-feature-settings:"ss01","tnum","case"}
+.abs{position:absolute;left:0;top:0;will-change:transform,opacity;transform-origin:0 0}
+#white{background:#f1f0ec;width:1080px}
+#orange{background:#ff4f17;width:1080px}
+#ink{background:#14110f;width:1080px;height:1920px}
+.h{font-weight:900;letter-spacing:-.045em;line-height:.92;white-space:nowrap}
+.cap{font-weight:800;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+.chip{display:inline-block;padding:14px 26px 13px;border-radius:999px;font-weight:800;letter-spacing:.14em;font-size:34px;text-transform:uppercase;white-space:nowrap}
+.q{font-family:Georgia,serif;font-style:italic;line-height:1.18}
+.small{font-weight:600;font-size:27px;letter-spacing:.01em;opacity:.72}
+img.p{position:absolute;left:0;top:0;transform-origin:50% 50%;will-change:transform}
+.fact{font-weight:800;font-size:44px;letter-spacing:-.02em;line-height:1.05;margin-top:26px}
+.fact span{display:block;font-weight:600;font-size:27px;letter-spacing:.02em;opacity:.7;margin-top:4px}
+.case > :first-child{margin-top:0}
+.case .q{font-size:38px;margin-top:30px}
+.case .who{margin-top:8px}
+.dial{position:relative;width:130px;height:130px;border-radius:50%;border:8px solid #14110f}
+.dial div{position:absolute;left:53px;top:-4px;width:8px;height:61px;background:#ff4f17;transform-origin:4px 61px;border-radius:4px}
+.dial + .fact{margin-top:16px}
+#band{width:1080px;height:350px;background:#14110f;color:#f1f0ec}
+.slot{position:absolute;top:216px;width:96px;height:96px;border-radius:50%;border:4px dashed rgba(241,240,236,.35)}
+.mark{position:absolute;top:216px;width:96px;height:96px;border-radius:50%;color:#14110f;font-weight:900;font-size:56px;line-height:96px;text-align:center}
+.stamp{position:absolute;left:0;top:0;border:9px solid currentColor;border-radius:22px;padding:6px 30px 10px;font-weight:900;font-size:98px;letter-spacing:-.02em;line-height:1;white-space:nowrap;
+ -webkit-mask-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence baseFrequency='.045' numOctaves='3' seed='4'/><feColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.2 1.72'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
+#r3 .cmp{font-size:68px}
+#r3 .vs{font-size:48px;font-weight:700;letter-spacing:0;opacity:.75}
+#r3 .old{text-decoration:line-through;text-decoration-thickness:7px;opacity:.75}
+#r3 .q{font-size:33px;margin-top:16px}
+#r3 > :first-child{margin-top:0}
+#r3 .small{margin-top:8px;font-size:24px}
+#grain{width:1080px;height:1920px;opacity:.10;mix-blend-mode:multiply;pointer-events:none}
+</style></head><body>
+<div id="stage">
+ <div id="white" class="abs"></div>
+ <div id="orange" class="abs"></div>
+
+ <img id="pc" class="p c" style="filter:drop-shadow(0 26px 30px rgba(20,17,15,.22))">
+ <img id="pg" class="p c" style="filter:drop-shadow(0 30px 34px rgba(60,10,0,.38))">
+
+ <!-- "Photo: <maker>" sits under each photo for as long as the photo is on screen -->
+ <div id="creditC" class="abs small c" style="font-size:24px;white-space:nowrap"></div>
+ <div id="creditG" class="abs small c" style="font-size:24px;white-space:nowrap"></div>
+
+ <!-- the buyer's question -->
+ <div id="q1" class="abs h c" style="left:64px"></div>
+ <div id="q2" class="abs h c" style="left:64px;color:#f1f0ec"></div>
+ <div id="asked" class="abs" style="left:0;width:1080px;text-align:center"><span id="askedt" class="chip c" style="background:#14110f;color:#f1f0ec;font-size:46px;letter-spacing:.02em;text-transform:none;padding:22px 44px">We asked two AIs.</span></div>
+
+ <!-- name chips -->
+ <div id="chipC" class="abs c"><span class="chip" style="background:#14110f;color:#f1f0ec" id="chipCt">Claude</span></div>
+ <div id="chipG" class="abs c"><span class="chip" style="background:#f1f0ec;color:#14110f" id="chipGt">GPT</span></div>
+
+ <!-- Claude's case, on the white world -->
+ <div id="c1" class="abs h c" style="left:64px"></div>
+ <div id="c2" class="abs h c" style="left:64px"></div>
+ <div id="c3" class="abs c" style="left:64px;max-width:836px"><div id="c3h" class="h" style="font-size:104px"></div><div id="c3s" class="small" style="margin-top:10px"></div></div>
+ <div id="cf" class="abs case c" style="left:64px"></div>
+
+ <!-- GPT's case, on the orange world -->
+ <div id="g1" class="abs h c" style="left:64px;color:#f1f0ec"></div>
+ <div id="g2" class="abs h c" style="left:64px"></div>
+ <div id="g3" class="abs c" style="left:64px;max-width:836px;color:#f1f0ec"><div id="g3h" class="h" style="font-size:100px"></div><div id="g3s" class="small" style="margin-top:10px;opacity:.9"></div></div>
+ <div id="gf" class="abs case c" style="left:64px"></div>
+
+ <div id="stamps"></div>
+
+ <!-- the judge band rides the border -->
+ <div id="band" class="abs">
+  <div id="b1" class="cap c" style="position:absolute;left:64px;top:30px;font-size:38px">So a third AI, Gemini,</div>
+  <div id="b2" class="h c" style="position:absolute;left:62px;top:84px">judged them blind.</div>
+  <div id="b3" class="h c" style="position:absolute;left:64px;top:222px;font-size:72px"></div>
+  <div id="bcount" class="h c" style="position:absolute;left:64px;top:222px;font-size:72px"></div>
+  <div id="slots"></div>
+ </div>
+ <div id="blindnote" class="abs c" style="left:170px"><span class="chip" style="background:#14110f;color:#f1f0ec;font-size:24px"></span></div>
+ <div id="swapnote" class="abs c" style="left:170px"><span class="chip" style="background:#14110f;color:#f1f0ec;font-size:24px"></span></div>
+
+ <!-- the reason -->
+ <div id="r1" class="abs cap c" style="left:64px;font-size:40px"></div>
+ <div id="r2" class="abs h c" style="left:60px"></div>
+ <div id="r3" class="abs c" style="left:64px;width:450px"></div>
+
+ <!-- the pick -->
+ <div id="p0" class="abs cap c" style="left:64px;font-size:44px">The pick:</div>
+ <div id="p1" class="abs h c" style="left:58px"></div>
+ <div id="p2" class="abs h c" style="left:64px"></div>
+ <div id="p3" class="abs c" style="left:64px"><span class="chip" style="background:#14110f;color:#f1f0ec;font-size:40px;letter-spacing:0;text-transform:none;padding:18px 32px"></span></div>
+
+ <!-- end card -->
+ <div id="ink" class="abs"></div>
+ <div id="e0" class="abs cap c" style="left:64px;font-size:40px;color:#ff4f17">Search:</div>
+ <div id="e1" class="abs c" style="left:64px;width:836px;height:130px;border-radius:65px;background:#f1f0ec">
+   <svg width="58" height="58" viewBox="0 0 64 64" style="position:absolute;left:36px;top:36px"><circle cx="27" cy="27" r="19" fill="none" stroke="#14110f" stroke-width="7"/><path d="M42 42 L58 58" stroke="#14110f" stroke-width="8" stroke-linecap="round"/></svg>
+   <div id="e1t" class="h" style="position:absolute;left:114px;top:0;line-height:130px;letter-spacing:-.035em"></div>
+ </div>
+ <div id="e2" class="abs h c" style="left:64px;color:#ff4f17;letter-spacing:-.03em">1billionmodels.com</div>
+ <div id="e3" class="abs c" style="left:64px;font-size:36px;font-weight:600;color:#f1f0ec;opacity:.8">product picks by AI</div>
+ <div id="e4" class="abs c" style="left:64px;font-size:27px;font-weight:600;color:#f1f0ec;line-height:1.35"></div>
+ <div id="e5" class="abs c" style="left:64px;font-size:27px;font-weight:600;color:#f1f0ec;line-height:1.35;white-space:nowrap">We may earn a commission when you buy through our site.</div>
+
+ <div id="aimade" class="abs c"><span class="chip" style="font-size:22px;padding:9px 16px 8px;border:3px solid currentColor;letter-spacing:.16em">AI-made</span></div>
+ <svg id="grain" class="abs"><filter id="gn"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.1 -.25"/></filter><rect width="1080" height="1920" filter="url(#gn)"/></svg>
+</div>
+<script>
+const INK = '#14110f', PAPER = '#f1f0ec', ORANGE = '#ff4f17';
+// Safe on YouTube Shorts and on TikTok: nothing above 220 (top bar), nothing below 1480 (caption area),
+// nothing right of 900 from y 800 down (the column of buttons), 64 of margin elsewhere.
+const TOP = 220, BOTTOM = 1480, LEFT = 64, RIGHT = 1016, RIGHT_LOW = 900, LOW_FROM = 810;
+const D0 = 850, DJ = 815, BAND = 350;                   // the border at rest, in the judge beat; the band's height
+const $ = (id) => document.getElementById(id);
+const cl = (x) => Math.max(0, Math.min(1, x));
+const seg = (a, b, t) => cl((t - a) / (b - a));
+const eo = (x) => 1 - Math.pow(1 - x, 3);
+const eio = (x) => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const back = (x) => { const c = 2.2; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+// keyframes: [[time, value, ease, duration]]: the move ends at time and lasts duration; the value is held between
+function kf(t, keys) {
+  if (t <= keys[0][0]) return keys[0][1];
+  for (let i = 1; i < keys.length; i++) {
+    const [t1, v1, e, d] = keys[i]; const dur = d ?? .5;
+    if (t < t1 - dur) return keys[i - 1][1];
+    if (t < t1) return keys[i - 1][1] + (v1 - keys[i - 1][1]) * (e || eio)((t - (t1 - dur)) / dur);
+  }
+  return keys[keys.length - 1][1];
+}
+// show an element between a and b: slides in from dy, fades out
+function show(id, t, a, b, o = {}) {
+  const el = $(id); const i = eo(seg(a, a + (o.din ?? .28), t)); const out = 1 - seg(b, b + (o.dout ?? .18), t);
+  el.style.opacity = (t < a ? 0 : Math.min(1, i * 1.6) * out * (o.op ?? 1)).toFixed(3); el.dataset.moving = i < 1 ? 1 : '';
+  el.style.transform = `translate(${o.x ?? 0}px,${(o.y ?? 0) + (1 - i) * (o.dy ?? 46)}px) scale(${o.s ?? 1})`;
+  return el;
+}
+// a product photo fitted whole inside a box, with room under it for its credit line
+function box(x0, y0, x1, y1, asp, ax = 'c', ay = 'c', maxH = 1e9) {
+  y1 -= 36;
+  const h = Math.max(0, Math.min(y1 - y0, (x1 - x0) / asp, maxH)), w = h * asp;
+  return { h, w, cx: ax === 'r' ? x1 - w / 2 : (x0 + x1) / 2, cy: ay === 'b' ? y1 - h / 2 : (y0 + y1) / 2 };
+}
+const mix = (a, b, w) => ({ cx: a.cx + (b.cx - a.cx) * w, cy: a.cy + (b.cy - a.cy) * w, h: a.h + (b.h - a.h) * w });
+function place(img, nat, s, k = 1, dy = 0) {
+  img.style.transform = `translate(${s.cx - nat.w / 2}px,${s.cy - nat.h / 2 + dy}px) scale(${Math.max(0, s.h * k / nat.h)})`;
+}
+function fit(el, maxW, maxFont) {                        // the largest type up to maxFont that keeps the line inside maxW
+  el.style.fontSize = maxFont + 'px';
+  const w = el.scrollWidth; if (w > maxW) el.style.fontSize = Math.floor(maxFont * maxW / w) + 'px';
+}
+const H = (id) => $(id).offsetHeight;
+const WORDS = ['Zero', 'Once', 'Twice', 'Three times', 'Four times', 'Five times', 'Six times', 'Seven times'];
+
+let P, L, S, Q, V, N, W, Y = {}, SC = {}, T = {}, NAT = {}, DS = [], DEND, DR, STAMP = [], FLIPS = [], LAB = [];
+window.__viol = {};
+window.load = async (tl) => {
+  P = tl.piece; L = tl.lines; S = tl.stamps; Q = tl.cues; V = P.judge.votes; N = V.length;
+  const nG = V.filter((v) => v === 'gpt').length; W = nG * 2 > N ? 'gpt' : 'claude';
+  const C = P.claude, G = P.gpt, R = P.reason, K = P.pick;
+  // ---- words
+  $('pc').src = tl.photos.claude; $('pg').src = tl.photos.gpt;
+  $('q1').innerHTML = P.question[0]; $('q2').innerHTML = P.question[1];
+  const caseHTML = (o, who) => (o.dial_rpm ? '<div class="dial"><div></div></div>' : '') + o.facts.map((f) => `<div class="fact">${f[0]}<span>${f[1]}</span></div>`).join('') +
+    `<div class="q">&ldquo;${o.quote}&rdquo;</div><div class="small who">${who}, in its own words</div>`;
+  $('c1').innerHTML = C.picked; $('c2').innerHTML = C.name; $('c3h').innerHTML = C.price; $('c3s').innerHTML = C.price_note; $('cf').innerHTML = caseHTML(C, 'Claude'); $('creditC').textContent = C.credit;
+  $('g1').innerHTML = G.picked; $('g2').innerHTML = G.name; $('g3h').innerHTML = G.price; $('g3s').innerHTML = G.price_note; $('gf').innerHTML = caseHTML(G, 'GPT'); $('creditG').textContent = G.credit;
+  $('gf').querySelector('.q').style.color = PAPER; $('gf').querySelector('.who').style.opacity = .9;
+  $('b3').textContent = WORDS[N] + '.';
+  $('blindnote').firstChild.textContent = P.judge.blind_note || ''; $('swapnote').firstChild.textContent = P.judge.swap_note || '';
+  $('r1').innerHTML = R.lead; $('r2').innerHTML = R.big;
+  $('r3').innerHTML = (R.compare ? `<div class="h cmp">${R.compare[0]} <span class="vs">vs</span> <span class="old">${R.compare[1]}</span></div>` : '') +
+    `<div class="q">&ldquo;${R.quote}&rdquo;</div><div class="small">${R.note}</div>`;
+  $('p1').innerHTML = K.brand; $('p2').innerHTML = K.rest;
+  $('p3').firstChild.innerHTML = `${K.price} <span style="opacity:.6;font-weight:600;font-size:28px">&nbsp;${K.price_note}</span>`;
+  $('e4').innerHTML = P.disclosure;
+  // the winning world's colours: light type on orange, ink on white
+  $('r2').style.color = $('p1').style.color = W === 'gpt' ? PAPER : INK; $('p2').style.color = W === 'gpt' ? INK : ORANGE;
+  // ---- stamps and tally marks, one per ask
+  let d = DJ; const step = Math.min(86, 430 / N), n = { gpt: 0, claude: 0 };
+  V.forEach((v, k) => {
+    d += v === 'gpt' ? -step : step; DS.push(d);
+    const el = document.createElement('div'); el.className = 'stamp c'; el.id = 'st' + k; el.textContent = P[v].stamp; el.style.color = v === 'gpt' ? PAPER : ORANGE; $('stamps').appendChild(el);   // paper ink on the orange world, orange ink on the white one
+    const x = 900 - 96 - (N - 1 - k) * 108;
+    $('slots').insertAdjacentHTML('beforeend', `<div class="slot" style="left:${x}px"></div><div class="mark" id="k${k}" style="left:${x}px;background:${v === 'gpt' ? ORANGE : PAPER}">&#10003;</div>`);
+    STAMP.push({ side: v, j: n[v]++ });
+  });
+  DEND = d; DR = W === 'gpt' ? 380 : 1325;               // after the last ask; with the winning world owning the screen
+  // which product is A at each ask; the chips flip when the labels change
+  LAB = P.judge.a_is || V.map(() => 'claude');
+  for (let k = 1; k < N; k++) if (LAB[k] !== LAB[k - 1]) FLIPS.push(k);
+  await document.fonts.load('900 100px Inter'); await document.fonts.load('italic 40px Georgia'); await document.fonts.ready;
+  for (const im of document.images) if (!im.complete) await new Promise((r) => { im.onload = r; im.onerror = r; });
+  NAT.c = { w: $('pc').naturalWidth, h: $('pc').naturalHeight }; NAT.g = { w: $('pg').naturalWidth, h: $('pg').naturalHeight };
+  const ac = NAT.c.w / NAT.c.h, ag = NAT.g.w / NAT.g.h;
+  // ---- sizes and stacks (type shrinks to fit; blocks stack from their real heights)
+  fit($('q1'), RIGHT - LEFT, 160); fit($('q2'), RIGHT_LOW - LEFT, 132); Y.q1 = D0 - 48 - H('q1'); Y.q2 = D0 + 34;
+  fit($('c1'), RIGHT - LEFT, 138); fit($('c2'), RIGHT - LEFT, 104); fit($('c3h'), RIGHT - LEFT, 104);
+  Y.c1 = 312; Y.c2 = Y.c1 + H('c1') + 13; Y.c3 = Y.c2 + H('c2') + 14; Y.cf = Y.c3 + H('c3') + 48;
+  T.cC = box(484, Y.cf - 48, RIGHT_LOW, 1262, ac, 'r');
+  $('cf').style.width = Math.min(520, T.cC.cx - T.cC.w / 2 - 84) + 'px'; SC.cf = Math.min(1, (1262 - Y.cf) / H('cf'));
+  fit($('g1'), RIGHT - LEFT, 132); fit($('g2'), RIGHT_LOW - LEFT, 84); fit($('g3h'), RIGHT_LOW - LEFT, 100);
+  Y.g1 = 556; Y.g2 = Y.g1 + H('g1') + 13; Y.g3 = Y.g2 + H('g2') + 14; Y.gf = Y.g3 + H('g3') + 30;
+  T.gG = box(484, Y.gf - 15, RIGHT_LOW, 1475, ag, 'r');
+  $('gf').style.width = Math.min(520, T.gG.cx - T.gG.w / 2 - 84) + 'px'; SC.gf = Math.min(1, (1475 - Y.gf) / H('gf'));
+  fit($('b2'), RIGHT_LOW - LEFT, 100); fit($('b3'), 285, 72);
+  for (const s of STAMP) { const el = $('st' + STAMP.indexOf(s)); fit(el, 540, 98); s.w = el.offsetWidth; s.h = el.offsetHeight; }
+  const sp = (side, room) => Math.min(170, room / Math.max(1, n[side] - 1));
+  T.spG = sp('gpt', 1445 - 125 - (DEND + 265)); T.spC = sp('claude', (DEND - BAND / 2 - 20 - 125) - 250);   // 30 of room for the tilt
+  const rTop = W === 'gpt' ? 585 : 296, rEnd = W === 'gpt' ? 1475 : 1130;
+  fit($('r1'), RIGHT_LOW - LEFT, 40); fit($('r2'), RIGHT_LOW - LEFT, 160);
+  Y.r1 = rTop; Y.r2 = rTop + 60; Y.r3 = Y.r2 + H('r2') + 23; SC.r3 = Math.min(1, (rEnd - Y.r3) / H('r3'));
+  T.R = box(530, Y.r3 - 15, RIGHT_LOW, rEnd - 5, W === 'gpt' ? ag : ac, 'r', 'b');
+  fit($('p1'), RIGHT - LEFT, 250); fit($('p2'), RIGHT - LEFT, 106); Y.p2 = 290 + H('p1') + 4;
+  const aw = W === 'gpt' ? ag : ac;
+  T.P = box(LEFT, Y.p2 + H('p2') + 28, RIGHT_LOW, 1376, aw);
+  Y.e_p2 = 286 + H('p1') * .68 + 8; T.E = box(180, Y.e_p2 + H('p2') * .74 + 22, RIGHT_LOW, 885, aw);
+  SC.p3 = Math.min(1, (RIGHT_LOW - LEFT) / $('p3').offsetWidth); SC.note = Math.min(1, (RIGHT_LOW - 170) / Math.max($('blindnote').offsetWidth, $('swapnote').offsetWidth));
+  fit($('e2'), RIGHT_LOW - LEFT, 84);
+  $('e1t').textContent = '1 Billion Models'; fit($('e1t'), 836 - 114 - 44, 88); $('e1t').textContent = '';
+  // products at rest in each beat
+  T.cQ = box(180, 230, 900, 630, ac); T.gQ = box(180, 1030, 900, 1470, ag);   // the question
+  T.gC = box(300, 1312, 780, 1468, ag);                                       // GPT's pick waits small while Claude's case is made
+  T.cG = box(300, 240, 780, 426, ac);                                         // and the other way round
+  return tl.duration;
+};
+
+function check(t) {                                      // records anything that sits under either network's interface
+  for (const el of document.querySelectorAll('.c')) {
+    let op = 1; for (let e = el; e && e.id !== 'stage'; e = e.parentElement) op *= parseFloat(e.style.opacity === '' ? 1 : e.style.opacity);
+    if (op < .5 || el.dataset.moving || (el.parentElement.id === 'band' && t > L.n7[0] - .45)) continue;
+    if (el.classList.contains('stamp') && t < S[+el.id.slice(2)] + .2) continue;   // the slam itself
+    const r = el.getBoundingClientRect(); const b = { l: r.left * 2, t: r.top * 2, r: r.right * 2, b: r.bottom * 2 };
+    if (b.r - b.l < 2 || b.b - b.t < 2) continue;
+    const band = $('band').getBoundingClientRect();
+    if (el.parentElement.id === 'band' && (b.t < band.top * 2 - 1 || b.b > band.bottom * 2 + 1)) continue;   // still clipped by the band
+    const over = Math.max(TOP - b.t, b.b - BOTTOM, LEFT - 8 - b.l, b.r - (b.b > LOW_FROM ? RIGHT_LOW : RIGHT), 0);
+    if (over > 3 && over > (window.__viol[el.id]?.over ?? 0)) window.__viol[el.id] = { over: Math.round(over), t: +t.toFixed(2), box: [b.l, b.t, b.r, b.b].map(Math.round) };
+  }
+}
+
+window.seek = async (t) => {
+  const n2 = L.n2[0], n3 = L.n3[0], n4 = L.n4[0], n5 = L.n5[0], n6 = L.n6[0], n7 = L.n7[0], n8 = L.n8[0];
+  const gptWins = W === 'gpt';
+  // ---- the border between the two worlds
+  const dk = [[0, D0], [n3 + .15, 1290, eio, .55], [n4 + .15, 440, eio, .6], [n5 + .2, DJ, eio, .6]];
+  S.forEach((s, k) => dk.push([s + .2, DS[k], back, .2]));
+  dk.push([n6 + .1, DR, eio, .5]); dk.push([n7 + .1, gptWins ? -420 : 2340, eio, .5]);
+  const D = kf(t, dk), Dc = Math.max(0, Math.min(1920, D));
+  $('white').style.height = Dc + 'px';
+  $('orange').style.transform = `translateY(${Dc}px)`; $('orange').style.height = (1920 - Dc) + 'px';
+  const bandH = BAND * eio(seg(n5 - .15, n5 + .25, t));  // the band grows on the border
+  const band = $('band'); band.style.height = bandH + 'px'; band.style.transform = `translateY(${D - bandH / 2}px)`; band.style.overflow = 'hidden';
+  // ---- products: each rests in its world, the loser is squeezed out, the winner goes on to the reason, the pick and the end card
+  const sIdx = S.filter((s) => t >= s).length;          // asks answered
+  const hit = sIdx ? Math.exp(-(t - S[sIdx - 1]) * 9) * (V[sIdx - 1] === 'gpt' ? 1 : -1) : 0;   // decaying impact of the last stamp
+  const ac = NAT.c.w / NAT.c.h, ag = NAT.g.w / NAT.g.h;
+  const wa = eio(seg(n3 - .4, n3 + .15, t)), wb = eio(seg(n4 - .45, n4 + .15, t)), wc = eio(seg(n5 - .4, n5 + .2, t));
+  const wd = eio(seg(n6 - .4, n6 + .1, t)), we = eio(seg(n7 - .35, n7 + .15, t)), wf = eio(seg(n8 - .3, n8 + .2, t));
+  let sc = mix(mix(mix(T.cQ, T.cC, wa), T.cG, wb), box(200, 245, 880, D - BAND / 2 - 20, ac, 'c', 'c', 520), wc);
+  let sg = mix(mix(mix(T.gQ, T.gC, wa), T.gG, wb), box(200, D + BAND / 2 + 85, 880, 1460, ag, 'c', 'c', 620), wc);
+  const onward = (s) => mix(mix(mix(s, T.R, wd), T.P, we), T.E, wf);
+  if (gptWins) sg = onward(sg); else sc = onward(sc);
+  const lost = 1 - seg(n6 - .35, n6 - .1, t);
+  const float = Math.sin(t * 1.3) * 5 * (1 - wd);       // the white world floats, slowly
+  place($('pc'), NAT.c, sc, 1 - .05 * hit, float); place($('pg'), NAT.g, sg, 1 + .05 * hit);
+  const vis = (s) => cl((s.h - 40) / 20);                // a photo squeezed to almost nothing is gone, with its credit
+  $('pc').style.opacity = (gptWins ? lost : 1) * vis(sc); $('pg').style.opacity = (gptWins ? 1 : lost) * vis(sg);
+  const credit = (id, s, k, dy, op) => { const el = $(id); el.style.opacity = (op * vis(s) * .8).toFixed(3); el.style.transform = `translate(${s.cx - el.offsetWidth / 2}px,${s.cy + s.h * k / 2 + 6 + dy}px)`; };
+  credit('creditC', sc, 1 - .05 * hit, float, gptWins ? lost : 1); credit('creditG', sg, 1 + .05 * hit, 0, gptWins ? 1 : lost);
+  // ---- the question
+  show('q1', t, .05, n2 - .18, { y: Y.q1, dy: 60 });
+  show('q2', t, .75, n2 - .18, { y: Y.q2, dy: -60 });
+  show('asked', t, n2, n3 - .4, { y: D0 - 50, dy: 0 }); $('askedt').style.transform = `scale(${.7 + .3 * back(seg(n2, n2 + .25, t))})`;
+  // ---- chips: Claude and GPT, then A and B once the judge is blind; they flip when the labels are swapped
+  const blindAt = n5 + Q.n5[0] + .05;
+  const blind = t >= blindAt, aIsClaude = LAB[FLIPS.filter((k) => t >= S[k] - .12).length ? FLIPS.filter((k) => t >= S[k] - .12).pop() : 0] === 'claude';
+  $('chipCt').textContent = blind ? (aIsClaude ? 'A' : 'B') : 'Claude';
+  $('chipGt').textContent = blind ? (aIsClaude ? 'B' : 'A') : 'GPT';
+  const flip = (a) => { const x = seg(a - .12, a + .12, t); return Math.abs(Math.cos(x * Math.PI)); };
+  let fl = flip(blindAt); FLIPS.forEach((k) => { fl *= flip(S[k] - .12); });
+  const roomC = cl((D - bandH / 2 - 300) / 40), gy = D + Math.max(50, bandH / 2 + 30), roomG = cl((BOTTOM - gy - 61) / 40);
+  $('chipC').style.opacity = seg(n2, n2 + .2, t) * (1 - seg(n6 - .2, n6, t)) * roomC; $('chipC').style.transform = `translate(64px,232px) scaleY(${fl})`;
+  $('chipG').style.opacity = seg(n2 + .12, n2 + .32, t) * (1 - seg(n6 - .2, n6, t)) * roomG; $('chipG').style.transform = `translate(64px,${gy}px) scaleY(${fl})`;
+  // ---- Claude's case
+  const cEnd = n4 - .42;
+  show('c1', t, n3 + .05, cEnd, { y: Y.c1 }); show('c2', t, n3 + Q.n3[0], cEnd, { y: Y.c2 }); show('c3', t, n3 + Q.n3[1], cEnd, { y: Y.c3 });
+  show('cf', t, n3 + .7, cEnd, { y: Y.cf, dy: 30, s: SC.cf });
+  const dial = $('cf').querySelector('.dial div'); if (dial) dial.style.transform = `rotate(${t * P.claude.dial_rpm * 6}deg)`;   // its real speed
+  // ---- GPT's case
+  const gEnd = n5 - .42;
+  show('g1', t, n4 + .05, gEnd, { y: Y.g1 }); show('g2', t, n4 + Q.n4[0], gEnd, { y: Y.g2 }); show('g3', t, n4 + Q.n4[1], gEnd, { y: Y.g3 });
+  show('gf', t, n4 + .7, gEnd, { y: Y.gf, dy: 30, s: SC.gf });
+  // ---- the judge band
+  const b2At = n5 + Q.n5[0] + .05, b3At = n5 + Q.n5[1] + .1;
+  $('b1').style.opacity = seg(n5, n5 + .2, t) * .85; $('b2').style.opacity = seg(b2At, b2At + .15, t);
+  $('b2').style.transform = `translateY(${(1 - eo(seg(b2At, b2At + .25, t))) * 30}px)`;
+  $('b3').style.opacity = seg(b3At, b3At + .12, t) * (1 - seg(S[0] - .05, S[0], t));
+  const got = { gpt: 0, claude: 0 }; for (let k = 0; k < sIdx; k++) got[V[k]]++;
+  const clean = got.gpt === 0 || got.claude === 0;       // "3 of 5" while the judge has not wavered, "3 to 1" once it has
+  $('bcount').style.opacity = t >= S[0] ? 1 : 0;
+  $('bcount').textContent = !sIdx ? '' : clean ? `${sIdx} of ${N}` : `${got[W]} to ${got[gptWins ? 'claude' : 'gpt']}`;
+  for (let k = 0; k < N; k++) {
+    const a = seg(S[k], S[k] + .16, t), on = t >= S[k], s = STAMP[k], el = $('st' + k);
+    $('k' + k).style.opacity = on ? 1 : 0; $('k' + k).style.transform = `scale(${on ? 2.2 - 1.2 * eo(a) : 0})`;
+    const rot = [-6, 5, -4, 7, -5][s.j % 5];           // on the white world the stamps keep clear of the chip and the AI-made mark
+    const x = s.side === 'gpt' ? Math.min([330, 80, 350, 70, 300][s.j % 5], 890 - s.w) : Math.max(LEFT, Math.min([330, 150, 350, 140, 300][s.j % 5], 840 - s.w));
+    const y = s.side === 'gpt' ? Math.min(Dc + 265 + s.j * T.spG, 1445 - s.h) : Math.max(Dc - BAND / 2 - 20 - s.h - s.j * T.spC, 250);
+    el.style.opacity = on ? (1 - seg(n6 - .3, n6 - .05, t)) * .96 : 0;
+    el.style.transform = `translate(${x}px,${y}px) rotate(${rot}deg) scale(${2.4 - 1.4 * eo(a)})`;
+  }
+  const noteY = D + bandH / 2 + 30, roomN = cl((BOTTOM - noteY - 50) / 40), swapAt = FLIPS.length ? S[FLIPS[0]] : 1e9;
+  show('blindnote', t, b2At + .15, Math.min(swapAt, n6) - .3, { y: noteY, dy: 0, s: SC.note, op: P.judge.blind_note ? roomN : 0 });
+  show('swapnote', t, swapAt - .1, n6 - .3, { y: noteY, dy: 0, s: SC.note, op: P.judge.swap_note ? roomN : 0 });
+  // ---- the reason
+  const rEnd = n7 - .4, r2At = n6 + Q.n6[0] - .25;
+  show('r1', t, n6, rEnd, { y: Y.r1 }); show('r2', t, r2At, rEnd, { y: Y.r2, dy: 70 }); show('r3', t, r2At + .4, rEnd, { y: Y.r3, dy: 30, s: SC.r3 });
+  // ---- the pick, which shrinks to make room for the end card
+  const pk = kf(t, [[0, 0], [n8 + .2, 1, eio, .5]]), p1At = n7 + Q.n7[0];
+  show('p0', t, n7, 99, { y: 240 - 8 * pk });
+  show('p1', t, p1At, 99, { y: 290 - 4 * pk, dy: 70, s: 1 - .32 * pk });
+  show('p2', t, p1At + .35, 99, { y: Y.p2 + (Y.e_p2 - Y.p2) * pk, s: 1 - .26 * pk });
+  show('p3', t, p1At + .55, n8 + .1, { y: 1392, dy: 30, s: SC.p3 });
+  // ---- end card
+  $('ink').style.transform = `translateY(${kf(t, [[0, 1920], [n8 + .2, 905, eio, .5]])}px)`;
+  const typeAt = n8 + Q.n8[0];
+  show('e0', t, n8 + .05, 99, { y: 942 }); show('e1', t, n8 + .15, 99, { y: 1002 });
+  const full = '1 Billion Models'; const typed = Math.round(full.length * seg(typeAt, typeAt + .9, t));
+  $('e1t').innerHTML = full.slice(0, typed) + (t < typeAt + 1.15 && Math.floor(t * 4) % 2 === 0 ? `<span style="color:${ORANGE}">|</span>` : '');
+  show('e2', t, typeAt + .9, 99, { y: 1164 }); show('e3', t, typeAt + 1.05, 99, { y: 1262, op: .8 }); show('e4', t, typeAt + 1.25, 99, { y: 1340, dy: 0 }); show('e5', t, typeAt + 1.25, 99, { y: 1340 + H('e4') + 6, dy: 0 });
+  // ---- AI-made mark: ink on the white world, light on the band, the orange and the end card
+  const am = $('aimade'); am.style.transform = 'translate(852px,232px)'; am.style.color = D - bandH / 2 > 280 ? INK : PAPER; am.style.opacity = t >= typeAt + 1.25 ? 0 : .8;
+  await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+  check(t);
+};
+</script></body></html>
