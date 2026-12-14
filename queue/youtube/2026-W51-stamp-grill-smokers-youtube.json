@@ -1,0 +1,21 @@
+{
+  "id": "2026-W51-stamp-grill-smokers-youtube",
+  "network": "youtube",
+  "format": "stamp",
+  "batch": "2026-W51",
+  "media": {
+    "file": "2026-W51-stamp-grill-smokers.mp4",
+    "sha256": "a452d25b6dbd26802d4f7795ab3f8ac1f383408f359ef832af43eed8caf4d58d",
+    "kind": "video"
+  },
+  "caption": "A ceramic kamado or a wood-pellet grill? Claude picked the Kamado Joe Classic Joe Series III, GPT picked the Weber Searwood 600. A third AI, Gemini, judged them blind five times: Weber, 5 of 5.\n1 Billion Models, product picks by AI: 1billionmodels.com\nAI-made, synthetic voices. Prices are approximate, read on the makers' sites on Dec 14, 2026: about $2,199.99 for the Kamado Joe and about $999 regular for the Weber, on sale at $899. We may earn a commission when you buy through our site.\n\nPhotos: Kamado Joe, Weber, from their own product pages. The models judged from their trained knowledge, with no web access; nobody tested these products. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "Ceramic kamado or wood-pellet grill? | 1billionmodels.com",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": true,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-24T13:00:10Z"
+}
