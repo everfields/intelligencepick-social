@@ -1,0 +1,202 @@
+{
+ "slug": "home-speakers",
+ "subject_file": "C:/dev/social-samples-2026-12-14/subjects/home-speakers/subject.json",
+ "question": [
+  "A wired bookshelf pair,",
+  "or one Wi-Fi speaker?"
+ ],
+ "claude": {
+  "photo": "edifier_r1280t_cutout.png",
+  "credit": "Photo: Edifier",
+  "picked": "picked the pair:",
+  "name": "the Edifier R1280T,",
+  "price": "about $149.99",
+  "price_note": "the pair &middot; us.edifier.com, as archived Nov 20, 2026",
+  "facts": [
+   [
+    "A powered pair",
+    "42 W RMS in total"
+   ],
+   [
+    "4-inch drivers",
+    "silk-dome tweeters, wooden enclosures"
+   ]
+  ],
+  "quote": "&hellip;proper stereo without buying a receiver.",
+  "stamp": "EDIFIER.",
+  "say": "[Edifier](/ˈɛdəfˌIəɹ/)."
+ },
+ "gpt": {
+  "photo": "sonos_era_100_cutout.png",
+  "credit": "Photo: Sonos",
+  "picked": "picked one speaker:",
+  "name": "the Sonos Era 100,",
+  "price": "about $219",
+  "price_note": "regular (on sale at $179) &middot; sonos.com, Dec 14, 2026",
+  "facts": [
+   [
+    "One speaker",
+    "two can be paired in stereo"
+   ],
+   [
+    "Wi-Fi + Bluetooth",
+    "and voice control"
+   ],
+   [
+    "Turntable line-in",
+    "via aux cable and Sonos's adapter"
+   ]
+  ],
+  "quote": "&hellip;Wi-Fi streaming, and Bluetooth make it a versatile everyday speaker&hellip;",
+  "stamp": "SONOS.",
+  "say": "[Sonos](/sˈOnOs/)."
+ },
+ "judge": {
+  "a_is": [
+   "claude",
+   "gpt",
+   "claude",
+   "gpt",
+   "claude"
+  ],
+  "blind_note": "Blind: not told which AI picked which",
+  "swap_note": "A and B swapped each time. Same answer.",
+  "votes": [
+   "gpt",
+   "gpt",
+   "gpt",
+   "gpt",
+   "gpt"
+  ]
+ },
+ "reason": {
+  "lead": "Its first reason, every time:",
+  "big": "Wi-Fi,<br>Bluetooth,<br>voice control.",
+  "quote": "Includes Wi-Fi, Bluetooth, and voice control for convenient everyday streaming.",
+  "note": "Gemini, in its own words. It weighed one Sonos against the Edifier pair on the makers' specs and prices; no speaker was heard."
+ },
+ "pick": {
+  "brand": "Sonos",
+  "rest": "Era 100.",
+  "price": "about $219",
+  "price_note": "regular price, sonos.com, Dec 14, 2026"
+ },
+ "disclosure": "AI-made. Synthetic voices.<br>No speaker was heard.",
+ "say": {
+  "n1": "A wired bookshelf pair, or one Wi-Fi speaker?",
+  "n3": "Claude picked the pair: |the [Edifier](/ˈɛdəfˌIəɹ/) R twelve eighty T, |about a hundred and fifty dollars.",
+  "n4": "GPT picked one speaker: |the [Sonos](/sˈOnOs/) Era one hundred, |about two hundred and twenty.",
+  "n6": "Its first reason, every time: |Wi-Fi, Bluetooth, and voice control.",
+  "n7": "The pick: |[Sonos](/sˈOnOs/) Era one hundred.",
+  "n2": "We asked two AIs.",
+  "n5": "So a third AI, Gemini, |judged them blind. |Five times.",
+  "n8": "Search: |one billion models, dot com."
+ },
+ "copy": {
+  "youtube_title": "Wired bookshelf pair or one Wi-Fi speaker? | 1billionmodels.com",
+  "youtube_description": "A classic wired bookshelf pair or one smart Wi-Fi speaker? Claude picked the Edifier R1280T (a powered pair), GPT picked the Sonos Era 100 (one speaker). A third AI, Gemini, judged them blind five times: Sonos, 5 of 5.\n1 Billion Models, product picks by AI: 1billionmodels.com\nAI-made, synthetic voices. Prices are approximate: about $149.99 for the Edifier pair (us.edifier.com, as archived Nov 20, 2026) and about $219 regular for one Sonos, on sale at $179 (sonos.com, Dec 14, 2026). We may earn a commission when you buy through our site.",
+  "tiktok_caption": "A wired bookshelf pair or one smart Wi-Fi speaker? Two AIs disagreed, so a third judged them blind. Five times. Same answer.\nAI-made by 1 Billion Models, 1billionmodels.com. We may earn a commission when you buy through our site.\n#speakers #homeaudio #ai"
+ },
+ "sources": {
+  "data": "social-samples-2026-12-14/subjects/home-speakers/subject.json: every fact on screen or spoken is a field of that file",
+  "page": "https://1billionmodels.com/electronics/home-audio-and-theater-products/home-audio-speakers",
+  "photos": [
+   {
+    "used_as": "Edifier R1280T Powered Bookshelf Speakers, the pair (Claude's pick)",
+    "file": "edifier_r1280t_cutout.png, from subjects/home-speakers/photos/claude_edifier_card.jpg",
+    "maker": "Edifier",
+    "url": "https://us.edifier.com/cdn/shop/files/R1280T-Brown-2.jpg?v=1761715829",
+    "page": "https://us.edifier.com/products/r1280t",
+    "fetched": "2026-12-14",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Cut out of its plain white ground with format/cutout.py (alpha only, no pixel of the product changed), cropped to its bounds, resized. The pair with its remote, as the maker shot it.",
+    "credit_on_screen": "Photo: Edifier"
+   },
+   {
+    "used_as": "Sonos Era 100, one speaker (GPT's pick)",
+    "file": "sonos_era_100_cutout.png, from subjects/home-speakers/photos/gpt_sonos_card.png",
+    "maker": "Sonos",
+    "url": "https://media.sonos.com/images/znqtjj88/production/a1600ea6637c536120885b6f78958fd3e18da97c-2000x1999.png?w=1200&q=100&auto=format",
+    "page": "https://www.sonos.com/en-us/shop/era-100",
+    "fetched": "2026-12-14",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Already a transparent cut-out from the maker; cropped to its bounds, resized. No pixel of the product changed.",
+    "credit_on_screen": "Photo: Sonos"
+   }
+  ],
+  "prices": [
+   {
+    "product": "Edifier R1280T Powered Bookshelf Speakers (pair)",
+    "shown": "about $149.99",
+    "spoken": "about a hundred and fifty dollars",
+    "source": "https://web.archive.org/web/20261120011022/https://us.edifier.com/products/r1280t",
+    "date": "2026-11-20",
+    "note": "maker's US store page as archived (the live page refused this PC, HTTP 429); price of the pair; some finishes out of stock then",
+    "as_in_subject_file": "about $149.99 (maker price, us.edifier.com, page as archived 2026-11-20)"
+   },
+   {
+    "product": "Sonos Era 100 (single speaker)",
+    "shown": "about $219",
+    "spoken": "about two hundred and twenty",
+    "source": "https://www.sonos.com/en-us/shop/era-100",
+    "date": "2026-12-14",
+    "note": "regular price, the one the judge saw; on sale at $179 on 2026-12-14 (maker data: msrp 219, price 179), said in the small line and the description",
+    "as_in_subject_file": "about $219 (regular, sonos.com, read 2026-12-14; on sale at $179 on 2026-12-14 (maker data: msrp 219, price 179))"
+   }
+  ],
+  "facts": [
+   {
+    "text": "A wired bookshelf pair, or one Wi-Fi speaker?",
+    "from": "buyer_question, shortened: 'A classic wired bookshelf pair, or one smart Wi-Fi speaker?'"
+   },
+   {
+    "text": "Claude picked the pair: the Edifier R1280T",
+    "from": "claude.pick; products.claude_pick.maker_model 'R1280T (pair)'"
+   },
+   {
+    "text": "A powered pair, 42 W RMS in total; 4-inch drivers, silk-dome tweeters, wooden enclosures",
+    "from": "criteria What it is, edifier_r1280t"
+   },
+   {
+    "text": "\"...proper stereo without buying a receiver.\"",
+    "from": "claude.why_quote, a fragment of Claude's own sentence"
+   },
+   {
+    "text": "GPT picked one speaker: the Sonos Era 100",
+    "from": "gpt.pick; products.gpt_pick.maker_model 'Era 100 (single speaker)'"
+   },
+   {
+    "text": "One speaker, two can be paired in stereo; Wi-Fi and Bluetooth, voice control; turntable line-in through an aux cable and the Sonos Line-In Adapter",
+    "from": "criteria What it is, sonos_era_100"
+   },
+   {
+    "text": "\"...Wi-Fi streaming, and Bluetooth make it a versatile everyday speaker...\"",
+    "from": "gpt.why_quote, a fragment of GPT's own sentence; its 'balanced sound' and 'multiroom system' are not in the maker facts read and are not shown"
+   },
+   {
+    "text": "Gemini judged them blind, five times; A and B swapped at every ask",
+    "from": "judge.asks[*].chose and .A; judge.blind; judge.verdict"
+   },
+   {
+    "text": "Sonos. x5, 5 of 5",
+    "from": "judge.asks[*].chose"
+   },
+   {
+    "text": "Its first reason, every time: Wi-Fi, Bluetooth, voice control",
+    "from": "judge.asks[*].reasons[0]: all five open on 'Wi-Fi, Bluetooth, and voice control' (four begin 'Includes', ask 2 'Offers'); the quote is ask 1's. Not a price reason: the Sonos is the dearer one."
+   },
+   {
+    "text": "It weighed one Sonos against the Edifier pair on the makers' specs and prices; no speaker was heard",
+    "from": "products.*.maker_model (pair, single speaker); honesty: the judge read a dossier of maker facts and prices"
+   },
+   {
+    "text": "Search: 1 Billion Models, 1billionmodels.com, product picks by AI",
+    "from": "C:/dev/intelligence-ranking/config/markets/en-US.site.json: brand.name, site_url, brand.descriptor"
+   },
+   {
+    "text": "We may earn a commission when you buy through our site.",
+    "from": "The site's affiliate disclosure (D-142, rule 6): the site earns a commission from store links; the video has no link."
+   }
+  ]
+ }
+}

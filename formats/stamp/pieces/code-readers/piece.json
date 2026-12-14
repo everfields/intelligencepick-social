@@ -1,0 +1,206 @@
+{
+ "slug": "code-readers",
+ "subject_file": "C:/dev/social-samples-2026-12-14/subjects/code-readers/subject.json",
+ "question": [
+  "A phone-app car scanner,",
+  "or a handheld scan tool?"
+ ],
+ "claude": {
+  "photo": "bluedriver_pro_cutout.png",
+  "credit": "Photo: BlueDriver",
+  "picked": "picked the phone app:",
+  "name": "the BlueDriver Pro,",
+  "price": "about $99.95",
+  "price_note": "Charcoal &middot; us.bluedriver.com, Dec 14, 2026",
+  "facts": [
+   [
+    "Plug-in sensor",
+    "read through a smartphone app"
+   ],
+   [
+    "ABS, airbags, TPMS",
+    "systems the maker says it reaches"
+   ]
+  ],
+  "quote": "&hellip;plus enhanced codes beyond the engine&hellip;",
+  "stamp": "BLUEDRIVER.",
+  "say": "Blue Driver."
+ },
+ "gpt": {
+  "photo": "innova_5610_cutout.png",
+  "credit": "Photo: Innova",
+  "picked": "picked the handheld:",
+  "name": "the Innova<br>CarScan Pro 5610,",
+  "price": "about $379.99",
+  "price_note": "regular (on sale at $349.99) &middot; innova.com, Dec 14, 2026",
+  "facts": [
+   [
+    "Bidirectional",
+    "handheld OBD2 scan tool"
+   ],
+   [
+    "Pairs with an app",
+    "RepairSolutions2, over Bluetooth"
+   ],
+   [
+    "1 year",
+    "warranty, as long as the BlueDriver's"
+   ]
+  ],
+  "quote": "&hellip;bidirectional controls for deeper DIY troubleshooting than a basic code reader.",
+  "stamp": "INNOVA.",
+  "say": "[Innova](/ɪnˈOvə/)."
+ },
+ "judge": {
+  "a_is": [
+   "claude",
+   "gpt",
+   "claude",
+   "gpt",
+   "claude"
+  ],
+  "blind_note": "Blind: not told which AI picked which",
+  "swap_note": "A and B swapped each time. Same answer.",
+  "votes": [
+   "claude",
+   "claude",
+   "claude",
+   "claude",
+   "claude"
+  ]
+ },
+ "reason": {
+  "lead": "Its first reason, every time:",
+  "big": "it costs<br>$280 less.",
+  "compare": [
+   "$99.95",
+   "$379.99"
+  ],
+  "quote": "Costs $99.95, saving $280 compared to the $379.99 Innova CarScan Pro 5610.",
+  "note": "Gemini, in its own words. It saw regular prices, not the Innova's $349.99 sale. It judged the makers' specs and prices; no car was scanned."
+ },
+ "pick": {
+  "brand": "BlueDriver",
+  "rest": "Pro.",
+  "price": "about $99.95",
+  "price_note": "Charcoal, us.bluedriver.com, Dec 14, 2026"
+ },
+ "disclosure": "AI-made. Synthetic voices.<br>No car was scanned.",
+ "say": {
+  "n1": "A phone-app car scanner, or a handheld scan tool?",
+  "n3": "Claude picked the phone app: |the Blue Driver Pro, |about a hundred dollars.",
+  "n4": "GPT picked the handheld: |the [Innova](/ɪnˈOvə/) Car Scan Pro fifty-six ten, |about three hundred and eighty.",
+  "n6": "Its first reason, every time: |it costs two hundred and eighty dollars less.",
+  "n7": "The pick: |Blue Driver Pro.",
+  "n2": "We asked two AIs.",
+  "n5": "So a third AI, Gemini, |judged them blind. |Five times.",
+  "n8": "Search: |one billion models, dot com."
+ },
+ "copy": {
+  "youtube_title": "Check-engine light on: phone app or scan tool? | 1billionmodels.com",
+  "youtube_description": "Check-engine light on: a phone-app scanner or a handheld scan tool? Claude picked the BlueDriver Pro, GPT picked the Innova CarScan Pro 5610. A third AI, Gemini, judged them blind five times: BlueDriver, 5 of 5.\n1 Billion Models, product picks by AI: 1billionmodels.com\nAI-made, synthetic voices. The BlueDriver is read through an app on your phone. Prices are approximate, read on the makers' sites on Dec 14, 2026: about $99.95 for the BlueDriver Pro in Charcoal (the Black one is $139.95) and about $379.99 regular for the Innova, on sale at $349.99. We may earn a commission when you buy through our site.",
+  "tiktok_caption": "Check-engine light on: a phone-app scanner or a handheld scan tool? Two AIs disagreed, so a third judged them blind. Five times. Same answer.\nAI-made by 1 Billion Models, 1billionmodels.com. We may earn a commission when you buy through our site.\n#checkenginelight #obd2 #ai"
+ },
+ "sources": {
+  "data": "social-samples-2026-12-14/subjects/code-readers/subject.json (prices and judge run refreshed 2026-12-14, see subjects/REFRESH.md): every fact on screen or spoken is a field of that file",
+  "page": "https://1billionmodels.com/automotive/automotive-tools-and-equipment/diagnostic-test-and-measurement-tools/code-readers-and-scan-tools",
+  "photos": [
+   {
+    "used_as": "BlueDriver Pro Bluetooth OBD2 Scanner (Claude's pick)",
+    "file": "bluedriver_pro_cutout.png, from subjects/code-readers/photos/claude_us_card.jpg",
+    "maker": "BlueDriver (Lemur Vehicle Monitors)",
+    "url": "https://web.archive.org/web/20261021225053im_/http://us.bluedriver.com/cdn/shop/files/B0GL9RL3XS.MAIN_1200x1200.jpg?v=1792599114",
+    "page": "https://us.bluedriver.com/products/bluedriver-pro-scan-tool",
+    "fetched": "2026-12-14",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Cut out of its plain white ground with format/cutout.py (alpha only, no pixel of the product changed), cropped to its bounds, resized. Small source (661x923 after the cut), never drawn larger than its own pixels. The maker page's main image; which of the two colour variants it shows is not recorded.",
+    "credit_on_screen": "Photo: BlueDriver"
+   },
+   {
+    "used_as": "Innova CarScan Pro 5610 (GPT's pick)",
+    "file": "innova_5610_cutout.png, from subjects/code-readers/photos/gpt_innova_card.png",
+    "maker": "Innova",
+    "url": "https://web.archive.org/web/20260904144401im_/http://www.innova.com/cdn/shop/files/Group_1000006217_1.png?v=1760469925",
+    "page": "https://www.innova.com/products/carscan-pro-5610",
+    "fetched": "2026-12-14",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Cut out with format/cutout.py (alpha only, no pixel of the product changed), cropped to its bounds, resized. The screen shows the maker's own demo menu, as the maker shot it.",
+    "credit_on_screen": "Photo: Innova"
+   }
+  ],
+  "prices": [
+   {
+    "product": "BlueDriver Pro Bluetooth OBD2 Scanner",
+    "shown": "about $99.95",
+    "spoken": "about a hundred dollars",
+    "source": "https://us.bluedriver.com/products/bluedriver-pro-scan-tool",
+    "date": "2026-12-14",
+    "note": "read live on the maker's US store; the Charcoal variant (SKU BDNG12PIN); the Black variant (SKU B00652G4TS) is $139.95; both in stock; no sale shown",
+    "as_in_subject_file": "about $99.95 (maker price, us.bluedriver.com, read live 2026-12-14; the maker page sells two variants: Charcoal (SKU BDNG12PIN) $99.95 and Black (SKU B00652G4TS) $139.95, both in stock; the $99.95 price is the Charcoal variant)"
+   },
+   {
+    "product": "Innova CarScan Pro 5610",
+    "shown": "about $379.99",
+    "spoken": "about three hundred and eighty",
+    "source": "https://www.innova.com/products/carscan-pro-5610",
+    "date": "2026-12-14",
+    "note": "regular price, the one the judge saw, read live on the maker's store; on sale at $349.99 there, said in the small line and the description",
+    "as_in_subject_file": "about $379.99 (regular, maker price, innova.com, read live 2026-12-14; on sale at $349.99 on the maker page)"
+   }
+  ],
+  "facts": [
+   {
+    "text": "A phone-app car scanner, or a handheld scan tool?",
+    "from": "buyer_question, shortened: 'Check-engine light on: a phone-app scanner or a handheld scan tool?'; 'car' stands in for the check-engine light, which the copy keeps"
+   },
+   {
+    "text": "Claude picked the phone app: the BlueDriver Pro",
+    "from": "claude.pick (a line; shown as products.claude_pick); 'phone-based scanner' is its own phrase"
+   },
+   {
+    "text": "Plug-in sensor read through a smartphone app; ABS, airbags, TPMS, systems the maker says it reaches",
+    "from": "criteria What it is, bluedriver_pro"
+   },
+   {
+    "text": "\"...plus enhanced codes beyond the engine...\"",
+    "from": "claude.why_quote, a fragment of Claude's own sentence; its 'live data', 'many makes' and 'without a subscription' are not in the maker facts read and are not shown"
+   },
+   {
+    "text": "GPT picked the handheld: the Innova CarScan Pro 5610",
+    "from": "gpt.pick; products.gpt_pick"
+   },
+   {
+    "text": "Bidirectional handheld OBD2 scan tool; pairs with the RepairSolutions2 app over Bluetooth; 1-year warranty, as long as the BlueDriver's",
+    "from": "criteria What it is and Warranty, innova_5610 and bluedriver_pro"
+   },
+   {
+    "text": "\"...bidirectional controls for deeper DIY troubleshooting than a basic code reader.\"",
+    "from": "gpt.why_quote, a fragment of GPT's own sentence"
+   },
+   {
+    "text": "Gemini judged them blind, five times; A and B swapped at every ask",
+    "from": "judge.asks[*].chose and .A; judge.blind; judge.verdict (run of 2026-12-14 on the live prices)"
+   },
+   {
+    "text": "BlueDriver. x5, 5 of 5",
+    "from": "judge.asks[*].chose"
+   },
+   {
+    "text": "Its first reason, every time: it costs $280 less ($99.95 vs $379.99)",
+    "from": "judge.asks[*].reasons[0]: all five put $99.95 against $379.99 first; 'saving $280' is ask 1's wording and the quote is ask 1's; the prices are the regular ones the judge saw"
+   },
+   {
+    "text": "It saw regular prices, not the Innova's $349.99 sale. It judged the makers' specs and prices; no car was scanned",
+    "from": "criteria Price (regular); honesty: regular price used, the judge read a dossier of maker facts and prices"
+   },
+   {
+    "text": "Search: 1 Billion Models, 1billionmodels.com, product picks by AI",
+    "from": "C:/dev/intelligence-ranking/config/markets/en-US.site.json: brand.name, site_url, brand.descriptor"
+   },
+   {
+    "text": "We may earn a commission when you buy through our site.",
+    "from": "The site's affiliate disclosure (D-142, rule 6): the site earns a commission from store links; the video has no link."
+   }
+  ]
+ }
+}

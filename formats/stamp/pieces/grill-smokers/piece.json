@@ -1,0 +1,206 @@
+{
+ "slug": "grill-smokers",
+ "subject_file": "C:/dev/social-samples-2026-12-14/subjects/grill-smokers/subject.json",
+ "question": [
+  "A ceramic kamado,",
+  "or a wood-pellet grill?"
+ ],
+ "claude": {
+  "photo": "kamado_joe_classic_joe_iii_cutout.png",
+  "credit": "Photo: Kamado Joe",
+  "picked": "picked the kamado:",
+  "name": "the Kamado Joe<br>Classic Joe Series III,",
+  "price": "about $2,199.99",
+  "price_note": "kamadojoe.com, Dec 14, 2026",
+  "facts": [
+   [
+    "Ceramic kamado",
+    "on a powder-coated steel cart"
+   ],
+   [
+    "3 tiers",
+    "Divide &amp; Conquer cooking system"
+   ]
+  ],
+  "quote": "&hellip;divide-and-conquer grates make it easy to live with.",
+  "stamp": "KAMADO JOE.",
+  "say": "[Kamado](/kəmˈɑdO/) Joe."
+ },
+ "gpt": {
+  "photo": "weber_searwood_600_cutout.png",
+  "credit": "Photo: Weber",
+  "picked": "picked pellets:",
+  "name": "the Weber<br>Searwood 600,",
+  "price": "about $999",
+  "price_note": "regular (on sale at $899) &middot; amer.weber.com, Dec 14, 2026",
+  "facts": [
+   [
+    "180 to 600 &deg;F",
+    "on wood pellets"
+   ],
+   [
+    "DirectFlame",
+    "searing"
+   ],
+   [
+    "15 minutes or less",
+    "to heat up, the maker says"
+   ]
+  ],
+  "quote": "&hellip;convenient pellet-fueled temperature control in one cooker.",
+  "stamp": "WEBER.",
+  "say": "[Weber](/wˈɛbəɹ/)."
+ },
+ "judge": {
+  "a_is": [
+   "claude",
+   "gpt",
+   "claude",
+   "gpt",
+   "claude"
+  ],
+  "blind_note": "Blind: not told which AI picked which",
+  "swap_note": "A and B swapped each time. Same answer.",
+  "votes": [
+   "gpt",
+   "gpt",
+   "gpt",
+   "gpt",
+   "gpt"
+  ]
+ },
+ "reason": {
+  "lead": "Its first reason, every time:",
+  "big": "the lower<br>price.",
+  "compare": [
+   "$999",
+   "<br>$2,199.99"
+  ],
+  "quote": "Costs $999.00, saving over $1,200 compared to the $2,199.99 Kamado Joe.",
+  "note": "Gemini, in its own words. It saw regular prices, not the Weber's $899 sale. It judged the makers' specs and prices; no food was cooked."
+ },
+ "pick": {
+  "brand": "Weber",
+  "rest": "Searwood 600.",
+  "price": "about $999",
+  "price_note": "regular, amer.weber.com, Dec 14, 2026"
+ },
+ "disclosure": "AI-made. Synthetic voices.<br>No food was cooked.",
+ "say": {
+  "n1": "A ceramic [kamado](/kəmˈɑdO/), or a wood-pellet grill?",
+  "n3": "Claude picked the [kamado](/kəmˈɑdO/): |the [Kamado](/kəmˈɑdO/) Joe Classic Joe Series Three, |about twenty-two hundred dollars.",
+  "n4": "GPT picked pellets: |the [Weber](/wˈɛbəɹ/) [Searwood](/sˈɪɹwˌʊd/) six hundred, |about a thousand.",
+  "n6": "Its first reason, every time: |the lower price.",
+  "n7": "The pick: |[Weber](/wˈɛbəɹ/) [Searwood](/sˈɪɹwˌʊd/) six hundred.",
+  "n2": "We asked two AIs.",
+  "n5": "So a third AI, Gemini, |judged them blind. |Five times.",
+  "n8": "Search: |one billion models, dot com."
+ },
+ "copy": {
+  "youtube_title": "Ceramic kamado or wood-pellet grill? | 1billionmodels.com",
+  "youtube_description": "A ceramic kamado or a wood-pellet grill? Claude picked the Kamado Joe Classic Joe Series III, GPT picked the Weber Searwood 600. A third AI, Gemini, judged them blind five times: Weber, 5 of 5.\n1 Billion Models, product picks by AI: 1billionmodels.com\nAI-made, synthetic voices. Prices are approximate, read on the makers' sites on Dec 14, 2026: about $2,199.99 for the Kamado Joe and about $999 regular for the Weber, on sale at $899. We may earn a commission when you buy through our site.",
+  "tiktok_caption": "A ceramic kamado or a wood-pellet grill? Two AIs disagreed, so a third judged them blind. Five times. Same answer.\nAI-made by 1 Billion Models, 1billionmodels.com. We may earn a commission when you buy through our site.\n#grilling #bbq #ai"
+ },
+ "sources": {
+  "data": "social-samples-2026-12-14/subjects/grill-smokers/subject.json (prices and judge run refreshed 2026-12-14, see subjects/REFRESH.md): every fact on screen or spoken is a field of that file",
+  "page": "https://1billionmodels.com/patio-lawn-and-garden/outdoor-cooking/outdoor-grills-and-smokers/combination-grill-smokers",
+  "photos": [
+   {
+    "used_as": "Kamado Joe Classic Joe Series III, on its cart (Claude's pick)",
+    "file": "kamado_joe_classic_joe_iii_cutout.png, from subjects/grill-smokers/photos/claude_kamadojoe_card.png",
+    "maker": "Kamado Joe",
+    "url": "https://www.kamadojoe.com/cdn/shop/files/KJ15040921_01_Hero_Etail.webp?v=1772470523",
+    "page": "https://www.kamadojoe.com/products/classic-joe-iii",
+    "fetched": "2026-12-14",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Cut out of its plain white ground with format/cutout.py, then the two tools the maker hung from the side shelves, and the white ground left enclosed under the grill, were cut away the same way (alpha only, no pixel of the grill changed); cropped to its bounds, resized. Where the right-hand tool's wire handle crossed in front of the grill body, that piece of wire stays in the photo: it could not be removed without repainting the grill.",
+    "credit_on_screen": "Photo: Kamado Joe"
+   },
+   {
+    "used_as": "Weber Searwood 600 Pellet Grill (GPT's pick)",
+    "file": "weber_searwood_600_cutout.png, from subjects/grill-smokers/photos/gpt_weber_searwood600_cutout.png",
+    "maker": "Weber",
+    "url": "https://amer.weber.com/cdn/shop/files/1500120_B2_1800x1800_sync.png",
+    "page": "https://amer.weber.com/en-us/products/searwood-600-pellet-grill-black-1500120",
+    "fetched": "2026-12-14",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Already a transparent cut-out from the maker; cropped to its bounds, resized. No pixel of the product changed.",
+    "credit_on_screen": "Photo: Weber"
+   }
+  ],
+  "prices": [
+   {
+    "product": "Kamado Joe Classic Joe Series III",
+    "shown": "about $2,199.99",
+    "spoken": "about twenty-two hundred dollars",
+    "source": "https://www.kamadojoe.com/products/classic-joe-iii",
+    "date": "2026-12-14",
+    "note": "read live on the maker's store; the default grill listing; the page also offers a standalone Series III grill at $1,999.99; no sale shown",
+    "as_in_subject_file": "about $2,199.99 (maker price, kamadojoe.com, read live 2026-12-14; the maker page also offers a standalone Series III grill at $1,999.99; $2,199.99 is the default grill listing)"
+   },
+   {
+    "product": "Weber Searwood 600 Pellet Grill",
+    "shown": "about $999",
+    "spoken": "about a thousand",
+    "source": "https://amer.weber.com/en-us/products/searwood-600-pellet-grill-black-1500120",
+    "date": "2026-12-14",
+    "note": "regular price, the one the judge saw, read live on the maker's store; on sale at $899 there, said in the small line and the description",
+    "as_in_subject_file": "about $999.00 (regular, maker price, amer.weber.com, read live 2026-12-14; on sale at $899.00 on the maker page)"
+   }
+  ],
+  "facts": [
+   {
+    "text": "A ceramic kamado, or a wood-pellet grill?",
+    "from": "buyer_question, shortened: 'A ceramic kamado or a wood-pellet grill?'"
+   },
+   {
+    "text": "Claude picked the kamado: the Kamado Joe Classic Joe Series III",
+    "from": "claude.pick (the Classic Joe line; shown as products.claude_pick, the Series III the maker lists)"
+   },
+   {
+    "text": "Ceramic kamado on a powder-coated steel cart; 3-tier Divide & Conquer cooking system",
+    "from": "criteria What it is, kamado_joe_classic_joe_iii"
+   },
+   {
+    "text": "\"...divide-and-conquer grates make it easy to live with.\"",
+    "from": "claude.why_quote, a fragment of Claude's own sentence; its 'low-and-slow to high-heat searing on a small load of lump charcoal' and 'hinge assist' are not in the maker facts read and are not shown"
+   },
+   {
+    "text": "GPT picked pellets: the Weber Searwood 600",
+    "from": "gpt.pick; products.gpt_pick; 'pellet-fueled' is its own phrase"
+   },
+   {
+    "text": "180 to 600 F on wood pellets; DirectFlame searing; 15 minutes or less to heat up, the maker says",
+    "from": "criteria What it is, weber_searwood_600"
+   },
+   {
+    "text": "\"...convenient pellet-fueled temperature control in one cooker.\"",
+    "from": "gpt.why_quote, a fragment of GPT's own sentence"
+   },
+   {
+    "text": "Gemini judged them blind, five times; A and B swapped at every ask",
+    "from": "judge.asks[*].chose and .A; judge.blind; judge.verdict (run of 2026-12-14 on the live prices)"
+   },
+   {
+    "text": "Weber. x5, 5 of 5",
+    "from": "judge.asks[*].chose"
+   },
+   {
+    "text": "Its first reason, every time: the lower price ($999 vs $2,199.99)",
+    "from": "judge.asks[*].reasons[0]: all five put $999.00 against $2,199.99 first (three say 'saving over $1,200', two 'less than half'); the quote is ask 1's; the prices are the regular ones the judge saw"
+   },
+   {
+    "text": "It saw regular prices, not the Weber's $899 sale. It judged the makers' specs and prices; no food was cooked",
+    "from": "criteria Price (regular); honesty: regular price used, the judge read a dossier of maker facts and prices"
+   },
+   {
+    "text": "Search: 1 Billion Models, 1billionmodels.com, product picks by AI",
+    "from": "C:/dev/intelligence-ranking/config/markets/en-US.site.json: brand.name, site_url, brand.descriptor"
+   },
+   {
+    "text": "We may earn a commission when you buy through our site.",
+    "from": "The site's affiliate disclosure (D-142, rule 6): the site earns a commission from store links; the video has no link."
+   }
+  ]
+ }
+}

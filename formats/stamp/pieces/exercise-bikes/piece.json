@@ -1,0 +1,206 @@
+{
+ "slug": "exercise-bikes",
+ "subject_file": "C:/dev/social-samples-2026-12-14/subjects/exercise-bikes/subject.json",
+ "question": [
+  "A spin bike for app classes,",
+  "or an air BikeErg?"
+ ],
+ "claude": {
+  "photo": "schwinn_ic4_cutout.png",
+  "credit": "Photo: Schwinn",
+  "picked": "picked the spin bike:",
+  "name": "the Schwinn IC4,",
+  "price": "about $999",
+  "price_note": "regular ($899 on sale) &middot; Schwinn, archived Nov 8, 2026",
+  "facts": [
+   [
+    "100 levels",
+    "of magnetic resistance"
+   ],
+   [
+    "Works with apps",
+    "Peloton and JRNY, on your own device"
+   ]
+  ],
+  "quote": "&hellip;make it a well-built indoor cycle&hellip;",
+  "stamp": "SCHWINN.",
+  "say": "[Schwinn](/ʃwˈɪn/)."
+ },
+ "gpt": {
+  "photo": "concept2_bikeerg_cutout.png",
+  "credit": "Photo: Concept2",
+  "picked": "picked air resistance:",
+  "name": "the Concept2 BikeErg,",
+  "price": "about $1,100",
+  "price_note": "concept2.com, Dec 14, 2026",
+  "facts": [
+   [
+    "Air resistance",
+    "from a flywheel"
+   ],
+   [
+    "Power and endurance",
+    "what the maker says it builds"
+   ],
+   [
+    "In stock",
+    "at Concept2, Dec 14, 2026"
+   ]
+  ],
+  "quote": "&hellip;my pick for long-term training.",
+  "stamp": "CONCEPT2.",
+  "say": "Concept Two."
+ },
+ "judge": {
+  "a_is": [
+   "claude",
+   "gpt",
+   "claude",
+   "gpt",
+   "claude"
+  ],
+  "blind_note": "Blind: not told which AI picked which",
+  "swap_note": "A and B swapped each time. Same answer.",
+  "votes": [
+   "claude",
+   "claude",
+   "claude",
+   "claude",
+   "claude"
+  ]
+ },
+ "reason": {
+  "lead": "Its first reason, every time:",
+  "big": "the lower<br>price.",
+  "compare": [
+   "$999",
+   "$1,100"
+  ],
+  "quote": "Lower regular price at $999.00 compared to $1,100.00 for the Concept2 BikeErg.",
+  "note": "Gemini, in its own words. It saw regular prices, not the Schwinn's $899 sale. It judged the makers' specs and prices; no bike was ridden."
+ },
+ "pick": {
+  "brand": "Schwinn",
+  "rest": "IC4.",
+  "price": "about $999",
+  "price_note": "regular, Schwinn, archived Nov 8, 2026"
+ },
+ "disclosure": "AI-made. Synthetic voices.<br>No bike was ridden.",
+ "say": {
+  "n1": "A spin bike for app classes, or an air Bike Erg?",
+  "n3": "Claude picked the spin bike: |the [Schwinn](/ʃwˈɪn/) I C four, |about a thousand dollars.",
+  "n4": "GPT picked air resistance: |the Concept Two Bike Erg, |about eleven hundred.",
+  "n6": "Its first reason, every time: |the lower price.",
+  "n7": "The pick: |[Schwinn](/ʃwˈɪn/) I C four.",
+  "n2": "We asked two AIs.",
+  "n5": "So a third AI, Gemini, |judged them blind. |Five times.",
+  "n8": "Search: |one billion models, dot com."
+ },
+ "copy": {
+  "youtube_title": "Spin bike for app classes or an air BikeErg? | 1billionmodels.com",
+  "youtube_description": "A spin bike for app classes or an air-resistance BikeErg? Claude picked the Schwinn IC4, GPT picked the Concept2 BikeErg. A third AI, Gemini, judged them blind five times: Schwinn, 5 of 5.\n1 Billion Models, product picks by AI: 1billionmodels.com\nAI-made, synthetic voices. The Schwinn's app classes (Peloton, JRNY) run on your own phone or tablet. Prices are approximate: about $999 regular for the Schwinn (schwinnfitness.com, as archived Nov 8, 2026, when it was on sale at $899) and about $1,100 for the BikeErg (concept2.com, Dec 14, 2026). We may earn a commission when you buy through our site.",
+  "tiktok_caption": "A spin bike for app classes or an air BikeErg? Two AIs disagreed, so a third judged them blind. Five times. Same answer.\nAI-made by 1 Billion Models, 1billionmodels.com. We may earn a commission when you buy through our site.\n#exercisebike #homegym #ai"
+ },
+ "sources": {
+  "data": "social-samples-2026-12-14/subjects/exercise-bikes/subject.json: every fact on screen or spoken is a field of that file",
+  "page": "https://1billionmodels.com/sports-and-outdoors/sports-and-fitness/exercise-and-fitness-equipment/cardio-training/exercise-bikes",
+  "photos": [
+   {
+    "used_as": "Schwinn IC4 Indoor Cycling Bike (Claude's pick)",
+    "file": "schwinn_ic4_cutout.png, from subjects/exercise-bikes/photos/claude_schwinnfitness_card.png",
+    "maker": "Schwinn (Johnson Health Tech)",
+    "url": "https://www.schwinnfitness.com/cdn/shop/files/schwinn-ic4-indoor-cycling-bike.png?v=1765321048",
+    "page": "https://www.schwinnfitness.com/products/schwinn-ic4-indoor-cycling-bike",
+    "fetched": "2026-12-14",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Already a transparent cut-out from the maker, with its own soft floor shadow; cropped to its bounds, resized. No pixel of the product changed. Shown with its dumbbells and tablet holder, as the maker shot it.",
+    "credit_on_screen": "Photo: Schwinn"
+   },
+   {
+    "used_as": "Concept2 BikeErg, black (GPT's pick)",
+    "file": "concept2_bikeerg_cutout.png, from subjects/exercise-bikes/photos/gpt_concept2_card.png",
+    "maker": "Concept2",
+    "url": "https://cms.concept2.com/sites/default/files/styles/max_2048/public/2024-02/BIKE_ERG_BLACK_Profile_2_1920px.png?itok=QldY8Wxj",
+    "page": "https://www.concept2.com/ergs/bikeerg",
+    "fetched": "2026-12-14",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Already a transparent cut-out from the maker, with its own floor shadow; cropped to its bounds, resized. No pixel of the product changed.",
+    "credit_on_screen": "Photo: Concept2"
+   }
+  ],
+  "prices": [
+   {
+    "product": "Schwinn IC4 Indoor Cycling Bike",
+    "shown": "about $999",
+    "spoken": "about a thousand dollars",
+    "source": "https://web.archive.org/web/20261108235442/https://www.schwinnfitness.com/products/schwinn-ic4-indoor-cycling-bike",
+    "date": "2026-11-08",
+    "note": "regular price, the one the judge saw, from the maker page as archived (the live page refused this PC, HTTP 429); on sale at $899 in that archived page, said in the small line and the description",
+    "as_in_subject_file": "about $999 (regular, schwinnfitness.com, page as archived 2026-11-08; on sale at $899 in the archived page (maker data: og:price 999.00, offer 899))"
+   },
+   {
+    "product": "Concept2 BikeErg",
+    "shown": "about $1,100",
+    "spoken": "about eleven hundred",
+    "source": "https://www.concept2.com/ergs/bikeerg",
+    "date": "2026-12-14",
+    "note": "maker price, read live; listed in stock",
+    "as_in_subject_file": "about $1,100 (maker price, concept2.com, read 2026-12-14)"
+   }
+  ],
+  "facts": [
+   {
+    "text": "A spin bike for app classes, or an air BikeErg?",
+    "from": "buyer_question, shortened: 'A spin bike for app classes, or an air-resistance BikeErg?'"
+   },
+   {
+    "text": "Claude picked the spin bike: the Schwinn IC4",
+    "from": "claude.pick; products.claude_pick"
+   },
+   {
+    "text": "100 levels of magnetic resistance; works with the Peloton and JRNY apps on your own device",
+    "from": "criteria What it is, schwinn_ic4"
+   },
+   {
+    "text": "\"...make it a well-built indoor cycle...\"",
+    "from": "claude.why_quote, a fragment of Claude's own sentence; its 'quiet', 'open Bluetooth' and 'many training apps' are not in the maker facts read and are not shown"
+   },
+   {
+    "text": "GPT picked air resistance: the Concept2 BikeErg",
+    "from": "gpt.pick; products.gpt_pick; 'adjustable air resistance' is its own phrase"
+   },
+   {
+    "text": "Air resistance from a flywheel; power and endurance, what the maker says it builds; in stock at Concept2, Dec 14, 2026",
+    "from": "criteria What it is, concept2_bikeerg; products.gpt_pick.availability"
+   },
+   {
+    "text": "\"...my pick for long-term training.\"",
+    "from": "gpt.why_quote, a fragment of GPT's own sentence; its 'durable construction' and 'workout tracking without a required subscription' are not in the maker facts read and are not shown"
+   },
+   {
+    "text": "Gemini judged them blind, five times; A and B swapped at every ask",
+    "from": "judge.asks[*].chose and .A; judge.blind; judge.verdict"
+   },
+   {
+    "text": "Schwinn. x5, 5 of 5",
+    "from": "judge.asks[*].chose"
+   },
+   {
+    "text": "Its first reason, every time: the lower price ($999 vs $1,100)",
+    "from": "judge.asks[*].reasons[0]: all five put the lower price first (four say 'Costs $101 less', ask 4 'Lower regular price'); the quote is ask 4's, the one without a blind label in it; the prices are the regular ones the judge saw"
+   },
+   {
+    "text": "It saw regular prices, not the Schwinn's $899 sale. It judged the makers' specs and prices; no bike was ridden",
+    "from": "criteria Price (regular); honesty: regular price used, the judge read a dossier of maker facts and prices"
+   },
+   {
+    "text": "Search: 1 Billion Models, 1billionmodels.com, product picks by AI",
+    "from": "C:/dev/intelligence-ranking/config/markets/en-US.site.json: brand.name, site_url, brand.descriptor"
+   },
+   {
+    "text": "We may earn a commission when you buy through our site.",
+    "from": "The site's affiliate disclosure (D-142, rule 6): the site earns a commission from store links; the video has no link."
+   }
+  ]
+ }
+}
