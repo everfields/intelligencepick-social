@@ -1,0 +1,21 @@
+{
+  "id": "2026-W51-stamp-work-boots-youtube",
+  "network": "youtube",
+  "format": "stamp",
+  "batch": "2026-W51",
+  "media": {
+    "file": "2026-W51-stamp-work-boots.mp4",
+    "sha256": "0bb53a351d67ae1ced28c1a7ebccc4ca39e58795cea34c26af9ae46f6b3d35fc",
+    "kind": "video"
+  },
+  "caption": "Steel-toe work boots: a $160 Timberland PRO or a $280 made-in-USA Red Wing? Claude picked the Timberland PRO Pit Boss, GPT picked the Red Wing SuperSole 2.0 (style 2406). A third AI, Gemini, judged them blind five times: Red Wing, 5 of 5, and not on price: its first reason was the safety ratings Red Wing lists (ASTM F2413-24, I/C, EH, SR).\nBoth picks on 1 Billion Models, product picks by AI: 1billionmodels.com/clothing-shoes-and-jewelry/mens-fashion/mens-shoes/mens-boots/mens-work-and-safety-boots/mens-industrial-and-construction-boots\nAI-made, synthetic voices. No boot was worn. The judge saw only what each maker's page states, and Timberland's page lists fewer specs. Prices are approximate, read on the makers' sites on Dec 14, 2026: about $160 for the Timberland and about $279.99 for the Red Wing. We may earn a commission when you buy through our site.\n\nPhotos: Timberland, Red Wing Shoes, from their own product pages. The models judged from their trained knowledge, with no web access; nobody tested these products. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "Steel toe: $160 Timberland PRO or $280 Red Wing? | 1billionmodels.com",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": true,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-18T13:00:15Z"
+}
