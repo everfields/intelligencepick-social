@@ -1,0 +1,21 @@
+{
+  "id": "2026-W51-stamp-code-readers-youtube",
+  "network": "youtube",
+  "format": "stamp",
+  "batch": "2026-W51",
+  "media": {
+    "file": "2026-W51-stamp-code-readers.mp4",
+    "sha256": "5b1be96537381dae743357c9d9a4922f88ed1ee1e758990df991efc3a25a5222",
+    "kind": "video"
+  },
+  "caption": "Check-engine light on: a phone-app scanner or a handheld scan tool? Claude picked the BlueDriver Pro, GPT picked the Innova CarScan Pro 5610. A third AI, Gemini, judged them blind five times: BlueDriver, 5 of 5.\n1 Billion Models, product picks by AI: 1billionmodels.com\nAI-made, synthetic voices. The BlueDriver is read through an app on your phone. Prices are approximate, read on the makers' sites on Dec 14, 2026: about $99.95 for the BlueDriver Pro in Charcoal (the Black one is $139.95) and about $379.99 regular for the Innova, on sale at $349.99. We may earn a commission when you buy through our site.\n\nPhotos: BlueDriver (Lemur Vehicle Monitors), Innova, from their own product pages. The models judged from their trained knowledge, with no web access; nobody tested these products. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "Check-engine light on: phone app or scan tool? | 1billionmodels.com",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": true,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-23T13:00:09Z"
+}
