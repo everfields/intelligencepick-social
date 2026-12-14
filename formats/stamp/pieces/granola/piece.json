@@ -1,0 +1,210 @@
+{
+ "slug": "granola",
+ "subject_file": "C:/dev/social-samples-2026-12-14/subjects/granola/subject.json",
+ "question": [
+  "Ancient-grain granola,",
+  "or pumpkin-seed clusters?"
+ ],
+ "claude": {
+  "photo": "purely_elizabeth_original_cutout.png",
+  "credit": "Photo: Purely Elizabeth",
+  "picked": "picked ancient grains:",
+  "name": "the Purely Elizabeth<br>Original,",
+  "price": "about $7.99",
+  "price_note": "12 oz bag, one-time price &middot; purelyelizabeth.com, Dec 14, 2026",
+  "facts": [
+   [
+    "Gluten-free",
+    "organic oats, ancient grains and seeds"
+   ],
+   [
+    "12 oz bag",
+    "with coconut sugar and cinnamon"
+   ]
+  ],
+  "quote": "&hellip;a gluten-free granola with a good cluster texture&hellip;",
+  "stamp": "PURELY ELIZABETH.",
+  "say": "Purely Elizabeth."
+ },
+ "gpt": {
+  "photo": "natures_path_pumpkin_flax_cutout.png",
+  "credit": "Photo: Nature's Path",
+  "picked": "picked pumpkin seeds:",
+  "name": "the Nature's Path<br>Pumpkin Seed + Flax,",
+  "price": "about $4.58",
+  "price_note": "11.5 oz pack &middot; naturespath.com, Dec 14, 2026",
+  "facts": [
+   [
+    "Organic",
+    "whole-grain oat clusters"
+   ],
+   [
+    "Pumpkin seeds, flax",
+    "cinnamon and salt"
+   ],
+   [
+    "11.5 oz pack",
+    "half an ounce less than the bag"
+   ]
+  ],
+  "quote": "&hellip;nutty flavor and satisfying texture, especially with plain yogurt.",
+  "stamp": "NATURE'S PATH.",
+  "say": "Nature's Path."
+ },
+ "judge": {
+  "a_is": [
+   "claude",
+   "gpt",
+   "claude",
+   "gpt",
+   "claude"
+  ],
+  "blind_note": "Blind: not told which AI picked which",
+  "swap_note": "A and B swapped each time. Same answer.",
+  "votes": [
+   "gpt",
+   "gpt",
+   "gpt",
+   "gpt",
+   "gpt"
+  ]
+ },
+ "reason": {
+  "lead": "Its first reason, every time:",
+  "big": "the lower<br>price.",
+  "compare": [
+   "$4.58",
+   "<br>$7.99"
+  ],
+  "quote": "Significantly lower price at $4.58 versus $7.99 for nearly the same package weight.",
+  "note": "Gemini, in its own words. Prices are per pack: 11.5 oz against 12 oz. It judged the makers' facts and prices; no granola was eaten."
+ },
+ "pick": {
+  "brand": "Nature's Path",
+  "rest": "Pumpkin Seed + Flax.",
+  "price": "about $4.58",
+  "price_note": "11.5 oz pack, naturespath.com, Dec 14, 2026"
+ },
+ "disclosure": "AI-made. Synthetic voices.<br>No granola was eaten.",
+ "say": {
+  "n1": "Ancient-grain granola, or pumpkin-seed clusters?",
+  "n3": "Claude picked ancient grains: |the Purely Elizabeth Original, |about eight dollars for twelve ounces.",
+  "n4": "GPT picked pumpkin seeds: |the Nature's Path Pumpkin Seed Plus Flax, |about four sixty for eleven and a half.",
+  "n6": "Its first reason, every time: |the lower price.",
+  "n7": "The pick: |Nature's Path Pumpkin Seed Plus Flax.",
+  "n2": "We asked two AIs.",
+  "n5": "So a third AI, Gemini, |judged them blind. |Five times.",
+  "n8": "Search: |one billion models, dot com."
+ },
+ "copy": {
+  "youtube_title": "Ancient-grain granola or pumpkin-seed clusters? | 1billionmodels.com",
+  "youtube_description": "Ancient-grain granola or pumpkin-seed clusters? Three AIs convened over breakfast. Claude picked the Purely Elizabeth Original Ancient Grain Granola, GPT picked the Nature's Path Organic Pumpkin Seed + Flax Granola. A third AI, Gemini, judged them blind five times: Nature's Path, 5 of 5.\nBoth picks on 1 Billion Models, product picks by AI: 1billionmodels.com/grocery-and-gourmet-food/granola\nAI-made, synthetic voices. No granola was eaten. Prices are approximate, read on the makers' sites on Dec 14, 2026: about $7.99 for the 12 oz Purely Elizabeth bag ($6.79 with its subscription) and about $4.58 for the 11.5 oz Nature's Path pack. The two packs differ in size. We may earn a commission when you buy through our site.",
+  "tiktok_caption": "Ancient-grain granola or pumpkin-seed clusters? Three AIs convened over granola: two disagreed, so the third judged them blind. Five times. Same answer.\nAI-made by 1 Billion Models. We may earn a commission when you buy through our site. Both picks: 1billionmodels.com/grocery-and-gourmet-food/granola\n#granola #breakfast #ai"
+ },
+ "sources": {
+  "data": "social-samples-2026-12-14/subjects/granola/subject.json (prices read live 2026-12-14 and unchanged, so the judge run stands, see subjects/REFRESH.md): every fact on screen or spoken is a field of that file",
+  "page": "https://1billionmodels.com/grocery-and-gourmet-food/granola",
+  "photos": [
+   {
+    "used_as": "Purely Elizabeth Original Ancient Grain Granola, 12 oz (Claude's pick)",
+    "file": "purely_elizabeth_original_cutout.png, from subjects/granola/photos/claude_purelyelizabeth_card.png",
+    "maker": "Purely Elizabeth",
+    "url": "https://purelyelizabeth.com/cdn/shop/files/OriginalAncientGrain_Hero_864e40ed-1495-401c-bb53-71d82f600b43.webp?v=1757619610",
+    "page": "https://purelyelizabeth.com/products/original-granola",
+    "fetched": "2026-12-14",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Put through format/cutout.py, which keeps the maker's own transparency or cuts the plain ground away (alpha only, no pixel of the pouch changed); cropped to its bounds, resized. The front of the pouch, as the maker shot it.",
+    "credit_on_screen": "Photo: Purely Elizabeth"
+   },
+   {
+    "used_as": "Nature's Path Organic Pumpkin Seed + Flax Granola, 11.5 oz (GPT's pick)",
+    "file": "natures_path_pumpkin_flax_cutout.png, from subjects/granola/photos/gpt_naturespath_card.png",
+    "maker": "Nature's Path",
+    "url": "https://web.archive.org/web/20261208194132im_/http://naturespath.com/cdn/shop/files/Pumpkin_Seed_plus_Flax_Granola_058449890072-89007U_EA_1_20260901212518.png?v=1788298021",
+    "page": "https://naturespath.com/products/pumpkin-seed-plus-flax-granola-np-us",
+    "fetched": "2026-12-14",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Cut out of its plain ground with format/cutout.py (alpha only, no pixel of the pack changed), cropped to its bounds, resized. The front of the pack, as the maker shot it.",
+    "credit_on_screen": "Photo: Nature's Path"
+   }
+  ],
+  "prices": [
+   {
+    "product": "Purely Elizabeth Original Ancient Grain Granola (12 oz)",
+    "shown": "about $7.99",
+    "spoken": "about eight dollars for twelve ounces",
+    "source": "https://purelyelizabeth.com/products/original-granola",
+    "date": "2026-12-14",
+    "note": "read live on the maker's store; the one-time price of the 12 oz bag, the one the judge saw; the subscribe-and-save price there is $6.79, said in the description",
+    "as_in_subject_file": "about $7.99 (maker price, purelyelizabeth.com, read live 2026-12-14; subscribe-and-save price $6.79 on the maker page; one-time price $7.99)"
+   },
+   {
+    "product": "Nature's Path Organic Pumpkin Seed + Flax Granola (11.5 oz)",
+    "shown": "about $4.58",
+    "spoken": "about four sixty for eleven and a half",
+    "source": "https://naturespath.com/products/pumpkin-seed-plus-flax-granola-np-us",
+    "date": "2026-12-14",
+    "note": "read live on the maker's US store; the 11.5 oz, 1 pack listing, the price the judge saw",
+    "as_in_subject_file": "about $4.58 (maker price, naturespath.com, read live 2026-12-14)"
+   }
+  ],
+  "facts": [
+   {
+    "text": "Ancient-grain granola, or pumpkin-seed clusters?",
+    "from": "buyer_question, shortened: 'Ancient-grain granola or pumpkin-seed clusters? Which granola should I buy?'"
+   },
+   {
+    "text": "Claude picked ancient grains: the Purely Elizabeth Original",
+    "from": "claude.pick (the Original Ancient Grain Granola line; shown as products.claude_pick, the 12 oz bag the maker lists)"
+   },
+   {
+    "text": "Gluten-free; organic oats, ancient grains and seeds; 12 oz bag, with coconut sugar and cinnamon",
+    "from": "criteria What it is, purely_elizabeth_original; products.claude_pick.maker_model (Original, 12 oz bag)"
+   },
+   {
+    "text": "\"...a gluten-free granola with a good cluster texture...\"",
+    "from": "claude.why_quote, a fragment of Claude's own sentence; 'gluten-free' is the maker's claim, the texture is Claude's own opinion and is shown only as its words"
+   },
+   {
+    "text": "GPT picked pumpkin seeds: the Nature's Path Pumpkin Seed + Flax",
+    "from": "gpt.pick; products.gpt_pick"
+   },
+   {
+    "text": "Organic whole-grain oat clusters; pumpkin seeds, flax, cinnamon and salt; 11.5 oz pack, half an ounce less than the bag",
+    "from": "criteria What it is, natures_path_pumpkin_flax; products.gpt_pick.maker_model (11.5 oz, 1 pack); 12 oz minus 11.5 oz"
+   },
+   {
+    "text": "\"...nutty flavor and satisfying texture, especially with plain yogurt.\"",
+    "from": "gpt.why_quote, a fragment of GPT's own sentence; an opinion, shown only as its words"
+   },
+   {
+    "text": "Gemini judged them blind, five times; A and B swapped at every ask",
+    "from": "judge.asks[*].chose and .A; judge.blind; judge.verdict"
+   },
+   {
+    "text": "Nature's Path. x5, 5 of 5",
+    "from": "judge.asks[*].chose"
+   },
+   {
+    "text": "Its first reason, every time: the lower price ($4.58 vs $7.99)",
+    "from": "judge.asks[*].reasons[0]: all five put $4.58 against $7.99 first, for 'nearly the same' or 'very similar' package size; the quote is ask 1's"
+   },
+   {
+    "text": "Prices are per pack: 11.5 oz against 12 oz. It judged the makers' facts and prices; no granola was eaten",
+    "from": "products.*.name and maker_model (the two sizes); honesty: the judge read a dossier of maker facts and prices"
+   },
+   {
+    "text": "Search: 1 Billion Models, 1billionmodels.com, product picks by AI",
+    "from": "C:/dev/intelligence-ranking/config/markets/en-US.site.json: brand.name, site_url, brand.descriptor"
+   },
+   {
+    "text": "We may earn a commission when you buy through our site.",
+    "from": "The site's affiliate disclosure (D-142, rule 6): the site earns a commission from store links; the video has no link."
+   },
+   {
+    "text": "copy: 1billionmodels.com/grocery-and-gourmet-food/granola",
+    "from": "category.page_url, written without its scheme: the category's own page, where both picks are shown"
+   }
+  ]
+ }
+}

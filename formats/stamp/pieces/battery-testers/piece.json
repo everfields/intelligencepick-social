@@ -1,0 +1,210 @@
+{
+ "slug": "battery-testers",
+ "subject_file": "C:/dev/social-samples-2026-12-14/subjects/battery-testers/subject.json",
+ "question": [
+  "A $129 battery tester,",
+  "or a $90 one?"
+ ],
+ "claude": {
+  "photo": "foxwell_bt705_cutout.png",
+  "credit": "Photo: Foxwell",
+  "picked": "picked the pricier one:",
+  "name": "the Foxwell BT705,",
+  "price": "about $129",
+  "price_note": "regular (on sale at $120) &middot; foxwelldiag.com, Dec 14, 2026",
+  "facts": [
+   [
+    "100 to 2000 CCA",
+    "on 12 V and 24 V batteries"
+   ],
+   [
+    "Flooded, AGM, GEL",
+    "battery types the maker lists"
+   ]
+  ],
+  "quote": "&hellip;giving a quick and repeatable state-of-health result.",
+  "stamp": "FOXWELL.",
+  "say": "[Foxwell](/fˈɑkswˌɛl/)."
+ },
+ "gpt": {
+  "photo": "topdon_bt200_cutout.png",
+  "credit": "Photo: TOPDON",
+  "picked": "picked the cheaper one:",
+  "name": "the TOPDON BT200,",
+  "price": "about $89.99",
+  "price_note": "regular (on sale at $69) &middot; topdon.us, Dec 14, 2026",
+  "facts": [
+   [
+    "3 tests",
+    "battery, cranking and charging"
+   ],
+   [
+    "99.5% accuracy",
+    "the maker claims"
+   ],
+   [
+    "1 year",
+    "warranty, as long as the Foxwell's"
+   ]
+  ],
+  "quote": "Tests battery health, cranking performance, and charging systems&hellip;",
+  "stamp": "TOPDON.",
+  "say": "[TOPDON](/tˈɑpdˌɑn/)."
+ },
+ "judge": {
+  "a_is": [
+   "claude",
+   "gpt",
+   "claude",
+   "gpt",
+   "claude"
+  ],
+  "blind_note": "Blind: not told which AI picked which",
+  "swap_note": "A and B swapped each time. Same answer.",
+  "votes": [
+   "gpt",
+   "gpt",
+   "gpt",
+   "gpt",
+   "gpt"
+  ]
+ },
+ "reason": {
+  "lead": "Its first reason, every time:",
+  "big": "it costs<br>$39 less.",
+  "compare": [
+   "$89.99",
+   "<br>$129"
+  ],
+  "quote": "Costs $89.99, saving nearly $40 compared to the $129.00 Foxwell BT705.",
+  "note": "Gemini, in its own words. It saw regular prices, not the sales ($120 and $69). It judged the makers' specs and prices; no battery was tested."
+ },
+ "pick": {
+  "brand": "TOPDON",
+  "rest": "BT200.",
+  "price": "about $89.99",
+  "price_note": "regular, topdon.us, Dec 14, 2026"
+ },
+ "disclosure": "AI-made. Synthetic voices.<br>No battery was tested.",
+ "say": {
+  "n1": "A hundred and twenty-nine dollar battery tester, or a ninety dollar one?",
+  "n3": "Claude picked the pricier one: |the [Foxwell](/fˈɑkswˌɛl/) B T seven oh five, |about one twenty-nine.",
+  "n4": "GPT picked the cheaper one: |the [TOPDON](/tˈɑpdˌɑn/) B T two hundred, |about ninety.",
+  "n6": "Its first reason, every time: |it costs thirty-nine dollars less.",
+  "n7": "The pick: |[TOPDON](/tˈɑpdˌɑn/) B T two hundred.",
+  "n2": "We asked two AIs.",
+  "n5": "So a third AI, Gemini, |judged them blind. |Five times.",
+  "n8": "Search: |one billion models, dot com."
+ },
+ "copy": {
+  "youtube_title": "Car battery dying? A $129 tester or a $90 one? | 1billionmodels.com",
+  "youtube_description": "Is the car battery dying? A $129 battery tester or a $90 one? Claude picked the Foxwell BT705, GPT picked the TOPDON BT200. A third AI, Gemini, judged them blind five times: TOPDON, 5 of 5.\nBoth picks on 1 Billion Models, product picks by AI: 1billionmodels.com/automotive/automotive-tools-and-equipment/diagnostic-test-and-measurement-tools/battery-testers\nAI-made, synthetic voices. No battery was tested. Prices are approximate, read on the makers' sites on Dec 14, 2026: about $129 regular for the Foxwell, on sale at $120, and about $89.99 regular for the TOPDON, on sale at $69. We may earn a commission when you buy through our site.",
+  "tiktok_caption": "Is the car battery dying? A $129 tester or a $90 one? Two AIs disagreed, so a third judged them blind. Five times. Same answer.\nAI-made by 1 Billion Models. We may earn a commission when you buy through our site. Both picks: 1billionmodels.com/automotive/automotive-tools-and-equipment/diagnostic-test-and-measurement-tools/battery-testers\n#carbattery #batterytester #ai"
+ },
+ "sources": {
+  "data": "social-samples-2026-12-14/subjects/battery-testers/subject.json (prices and judge run refreshed 2026-12-14, see subjects/REFRESH.md): every fact on screen or spoken is a field of that file",
+  "page": "https://1billionmodels.com/automotive/automotive-tools-and-equipment/diagnostic-test-and-measurement-tools/battery-testers",
+  "photos": [
+   {
+    "used_as": "Foxwell BT705 Battery Tester (Claude's pick)",
+    "file": "foxwell_bt705_cutout.png, from subjects/battery-testers/photos/claude_foxwelldiag_card.jpg",
+    "maker": "Foxwell",
+    "url": "https://www.foxwelldiag.com/cdn/shop/files/BT705_Main_pictures.jpg?v=1754555828&width=2048",
+    "page": "https://www.foxwelldiag.com/products/foxwell-bt705",
+    "fetched": "2026-12-14",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Cut out of its plain white ground with format/cutout.py; the white screen and the white keys, which cutout.py had taken for ground, were given back with pieces/battery-testers/fix_alpha.py (mode fillholes). Alpha only, no pixel of the product changed; cropped to its bounds, resized. The screen shows the maker's own demo reading, and the cable runs out of the bottom of the frame, both as the maker shot it.",
+    "credit_on_screen": "Photo: Foxwell"
+   },
+   {
+    "used_as": "TOPDON BT200 Battery Tester, with its clamps (GPT's pick)",
+    "file": "topdon_bt200_cutout.png, from subjects/battery-testers/photos/gpt_topdon_card.jpg",
+    "maker": "TOPDON",
+    "url": "https://www.topdon.us/cdn/shop/products/BT200_58d41e1a-f7ec-40aa-a71e-131403757763.jpg?v=1643164850",
+    "page": "https://www.topdon.us/products/bt200",
+    "fetched": "2026-12-14",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Cut out of its plain white ground with format/cutout.py; the white part of the screen, which cutout.py had taken for ground, was given back with pieces/battery-testers/fix_alpha.py (mode fillholes, tester body only; the gaps between the clamps stay cut). Alpha only, no pixel of the product changed; cropped to its bounds, resized. The screen shows the maker's own demo reading, and the cables run out of the bottom of the frame, both as the maker shot it.",
+    "credit_on_screen": "Photo: TOPDON"
+   }
+  ],
+  "prices": [
+   {
+    "product": "Foxwell BT705 Battery Tester",
+    "shown": "about $129",
+    "spoken": "about one twenty-nine",
+    "source": "https://www.foxwelldiag.com/products/foxwell-bt705",
+    "date": "2026-12-14",
+    "note": "regular price, the one the judge saw, read live on the maker's store; on sale at $120 there, said in the small line and the description",
+    "as_in_subject_file": "about $129.00 (regular, maker price, foxwelldiag.com, read live 2026-12-14; on sale at $120.00 on the maker page)"
+   },
+   {
+    "product": "TOPDON BT200 Battery Tester",
+    "shown": "about $89.99",
+    "spoken": "about ninety",
+    "source": "https://www.topdon.us/products/bt200",
+    "date": "2026-12-14",
+    "note": "regular price, the one the judge saw, read live on the maker's store; on sale at $69 there, said in the small line and the description",
+    "as_in_subject_file": "about $89.99 (regular, maker price, topdon.us, read live 2026-12-14; on sale at $69.00 on the maker page)"
+   }
+  ],
+  "facts": [
+   {
+    "text": "A $129 battery tester, or a $90 one?",
+    "from": "buyer_question, shortened: 'Is the car battery dying? A $129 tester or a $70 one? Which should I buy?'; its '$70' was the TOPDON's archived price and is replaced by the regular price read live on 2026-12-14 ($89.99, said as $90); the copy keeps 'Is the car battery dying?'"
+   },
+   {
+    "text": "Claude picked the pricier one: the Foxwell BT705",
+    "from": "claude.pick; products.claude_pick; criteria Price (regular): $129.00 against $89.99"
+   },
+   {
+    "text": "100 to 2000 CCA on 12 V and 24 V batteries; flooded, AGM, GEL, battery types the maker lists",
+    "from": "criteria What it is, foxwell_bt705"
+   },
+   {
+    "text": "\"...giving a quick and repeatable state-of-health result.\"",
+    "from": "claude.why_quote, a fragment of Claude's own sentence; its 'conductance', 'EFB' and 'cranking and charging voltage' are not in the maker facts read and are not shown"
+   },
+   {
+    "text": "GPT picked the cheaper one: the TOPDON BT200",
+    "from": "gpt.pick; products.gpt_pick; criteria Price (regular)"
+   },
+   {
+    "text": "3 tests: battery, cranking and charging; 99.5% accuracy, the maker claims; 1-year warranty, as long as the Foxwell's",
+    "from": "criteria What it is and Warranty, topdon_bt200 and foxwell_bt705; the accuracy figure is the maker's own claim and is shown as such"
+   },
+   {
+    "text": "\"Tests battery health, cranking performance, and charging systems...\"",
+    "from": "gpt.why_quote, the start of GPT's own sentence; its 'color display' and 'lead-acid battery types' are not in the maker facts read and are not shown"
+   },
+   {
+    "text": "Gemini judged them blind, five times; A and B swapped at every ask",
+    "from": "judge.asks[*].chose and .A; judge.blind; judge.verdict (run of 2026-12-14 on the live prices)"
+   },
+   {
+    "text": "TOPDON. x5, 5 of 5",
+    "from": "judge.asks[*].chose"
+   },
+   {
+    "text": "Its first reason, every time: it costs $39 less ($89.99 vs $129)",
+    "from": "judge.asks[*].reasons[0]: all five put the $89.99 price first ('nearly $40', '$39.01', 'about $39', '$39 less'); $129.00 minus $89.99 is $39.01; the quote is ask 5's, which names the Foxwell instead of 'Product A'; the prices are the regular ones the judge saw"
+   },
+   {
+    "text": "It saw regular prices, not the sales ($120 and $69). It judged the makers' specs and prices; no battery was tested",
+    "from": "criteria Price (regular); honesty: regular price used, on sale at $120.00 and $69.00; the judge read a dossier of maker facts and prices"
+   },
+   {
+    "text": "Search: 1 Billion Models, 1billionmodels.com, product picks by AI",
+    "from": "C:/dev/intelligence-ranking/config/markets/en-US.site.json: brand.name, site_url, brand.descriptor"
+   },
+   {
+    "text": "We may earn a commission when you buy through our site.",
+    "from": "The site's affiliate disclosure (D-142, rule 6): the site earns a commission from store links; the video has no link."
+   },
+   {
+    "text": "copy: 1billionmodels.com/automotive/automotive-tools-and-equipment/diagnostic-test-and-measurement-tools/battery-testers",
+    "from": "category.page_url, written without its scheme: the category's own page, where both picks are shown"
+   }
+  ]
+ }
+}
