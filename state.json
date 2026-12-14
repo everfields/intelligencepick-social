@@ -2,7 +2,7 @@
   "alarms": {
     "_metrics_buffer": {
       "cleared": true,
-      "sent_at": "2026-12-13T13:33:24Z"
+      "sent_at": "2026-12-14T22:45:27Z"
     },
     "heartbeat": {
       "cleared": true,
@@ -222,6 +222,7 @@
       "network": "youtube"
     },
     "cLVSZIpqXH4": {
+      "breakout": "2026-12-14T22:45:27Z",
       "first_seen": "2026-11-28T02:12:11Z",
       "item": "2026-W49-answer-yesoul-t5-vs-sole-f80-radar-youtube",
       "network": "youtube"
