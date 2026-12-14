@@ -1,0 +1,210 @@
+{
+ "slug": "washing-machines",
+ "subject_file": "C:/dev/social-samples-2026-12-14/subjects/washing-machines/subject.json",
+ "question": [
+  "An old-school top loader,",
+  "or a big front loader?"
+ ],
+ "claude": {
+  "photo": "speed_queen_tc5_cutout.png",
+  "credit": "Photo: Speed Queen",
+  "picked": "picked the top loader:",
+  "name": "the Speed Queen TC5,",
+  "price": "about $1,499",
+  "price_note": "authorized dealer, on backorder &middot; speedqueenresidential.com, Dec 14, 2026",
+  "facts": [
+   [
+    "Mechanical transmission",
+    "in a top-load washer"
+   ],
+   [
+    "5 years",
+    "full factory warranty"
+   ]
+  ],
+  "quote": "&hellip;built to be repaired rather than replaced.",
+  "stamp": "SPEED QUEEN.",
+  "say": "Speed Queen."
+ },
+ "gpt": {
+  "photo": "lg_wm4000hwa_cutout.png",
+  "credit": "Photo: LG",
+  "picked": "picked the front loader:",
+  "name": "the LG WM4000HWA,",
+  "price": "about $949",
+  "price_note": "White &middot; lg.com, Dec 14, 2026",
+  "facts": [
+   [
+    "4.5 cu. ft.",
+    "front-load washer"
+   ],
+   [
+    "TurboWash 360",
+    "and built-in intelligence, in LG's words"
+   ],
+   [
+    "2 years",
+    "limited warranty, against Speed Queen's 5"
+   ]
+  ],
+  "quote": "&hellip;a 4.5-cubic-foot drum, and TurboWash 360 make it a versatile everyday front-loader.",
+  "stamp": "LG.",
+  "say": "L G."
+ },
+ "judge": {
+  "a_is": [
+   "claude",
+   "gpt",
+   "claude",
+   "gpt",
+   "claude"
+  ],
+  "blind_note": "Blind: not told which AI picked which",
+  "swap_note": "A and B swapped each time. Same answer.",
+  "votes": [
+   "gpt",
+   "gpt",
+   "gpt",
+   "gpt",
+   "gpt"
+  ]
+ },
+ "reason": {
+  "lead": "Its first reason, every time:",
+  "big": "it costs<br>$550 less.",
+  "compare": [
+   "$949",
+   "<br>$1,499"
+  ],
+  "quote": "Costs $949, saving $550 compared to the $1,499 Speed Queen TC5.",
+  "note": "Gemini, in its own words. The Speed Queen price is an authorized dealer's, where it is on backorder. It judged the pages' specs and prices; no laundry was washed."
+ },
+ "pick": {
+  "brand": "LG",
+  "rest": "WM4000HWA.",
+  "price": "about $949",
+  "price_note": "White, lg.com, Dec 14, 2026"
+ },
+ "disclosure": "AI-made. Synthetic voices.<br>No laundry was washed.",
+ "say": {
+  "n1": "An old-school top loader, or a big front loader?",
+  "n3": "Claude picked the top loader: |the Speed Queen T C five, |about fifteen hundred dollars.",
+  "n4": "GPT picked the front loader: |the L G W M four thousand, |about nine fifty.",
+  "n6": "Its first reason, every time: |it costs five hundred and fifty dollars less.",
+  "n7": "The pick: |L G W M four thousand.",
+  "n2": "We asked two AIs.",
+  "n5": "So a third AI, Gemini, |judged them blind. |Five times.",
+  "n8": "Search: |one billion models, dot com."
+ },
+ "copy": {
+  "youtube_title": "Old-school top loader or big front loader? | 1billionmodels.com",
+  "youtube_description": "An old-school top loader or a big front loader? Which washer should I buy? Claude picked the Speed Queen TC5, GPT picked the LG WM4000HWA. A third AI, Gemini, judged them blind five times: LG, 5 of 5.\nBoth picks on 1 Billion Models, product picks by AI: 1billionmodels.com/appliances/laundry-appliances/washers-and-dryers/clothes-washing-machines\nAI-made, synthetic voices. No laundry was washed. Prices are approximate, read on Dec 14, 2026: about $1,499 for the Speed Queen TC5 at an authorized Speed Queen dealer, where it was on backorder, and about $949 for the LG in White on LG's own site. We may earn a commission when you buy through our site.",
+  "tiktok_caption": "An old-school top loader or a big front loader? Two AIs disagreed, so a third judged them blind. Five times. Same answer.\nAI-made by 1 Billion Models. We may earn a commission when you buy through our site. Both picks: 1billionmodels.com/appliances/laundry-appliances/washers-and-dryers/clothes-washing-machines\n#washingmachine #laundry #ai"
+ },
+ "sources": {
+  "data": "social-samples-2026-12-14/subjects/washing-machines/subject.json (prices read live 2026-12-14 and unchanged, so the judge run stands, see subjects/READY-C.md): every fact on screen or spoken is a field of that file",
+  "page": "https://1billionmodels.com/appliances/laundry-appliances/washers-and-dryers/clothes-washing-machines",
+  "photos": [
+   {
+    "used_as": "Speed Queen TC5 Top Load Washer, TC5003WN (Claude's pick)",
+    "file": "speed_queen_tc5_cutout.png, from subjects/washing-machines/photos/claude_speedqueenresidential_card.png",
+    "maker": "Speed Queen",
+    "url": "https://assets.skulytics.io/assets/images/TC5003WN_105429500.webp",
+    "page": "https://www.speedqueenresidential.com/product/speed-queen-tc5-top-load-washer-with-speed-queen-classic-clean-tc5003wn",
+    "fetched": "2026-12-14",
+    "licence": "Maker's own product image, as served on its authorized dealer's product page; no licence stated; used under D-142",
+    "treatment": "Cut out of its plain white ground with format/cutout.py (alpha only, no pixel of the washer changed), cropped to its bounds, resized. Small source: the washer is 494x736 px after the cut; it appears only in the question and in Claude's case, below its own pixels.",
+    "credit_on_screen": "Photo: Speed Queen"
+   },
+   {
+    "used_as": "LG WM4000HWA 4.5 cu. ft. Front Load Washer (GPT's pick)",
+    "file": "lg_wm4000hwa_cutout.png, from subjects/washing-machines/photos/gpt_lg_wm4000hwa_front_2000x1328.jpg",
+    "maker": "LG",
+    "url": "https://media.us.lg.com/transform/test-PDPGalleryZoom-2000x1328/a18a7451-361e-4ec5-8028-3f087a75f779/Washer-WM4000HWA-Front-gallery_5000x5000",
+    "page": "https://www.lg.com/us/washers-dryers/lg-wm4000hwa-front-load-washer",
+    "fetched": "2026-12-14",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Cut out of its plain white ground with format/cutout.py --tol 5 (a white washer on white: the default tolerance ate its control panel); one small white pocket that the cut had taken for ground was given back with pieces/battery-testers/fix_alpha.py (mode fillholes). Alpha only, no pixel of the washer changed; cropped to its bounds (843x1218 px), resized.",
+    "credit_on_screen": "Photo: LG"
+   }
+  ],
+  "prices": [
+   {
+    "product": "Speed Queen TC5 Top Load Washer (TC5003WN)",
+    "shown": "about $1,499",
+    "spoken": "about fifteen hundred dollars",
+    "source": "https://www.speedqueenresidential.com/product/speed-queen-tc5-top-load-washer-with-speed-queen-classic-clean-tc5003wn",
+    "date": "2026-12-14",
+    "note": "read live; speedqueenresidential.com is an authorized dealer's site (All Make Appliance), not Speed Queen's own, which shows only an MSRP (subjects/READY-C.md); White TC5003WN, listed BackOrder: orderable, ships later; said in the small line, the reason note and the description",
+    "as_in_subject_file": "about $1,499 (maker price, speedqueenresidential.com, read live 2026-12-14; White TC5003WN, listed BackOrder: orderable, ships later)"
+   },
+   {
+    "product": "LG WM4000HWA 4.5 cu. ft. Front Load Washer",
+    "shown": "about $949",
+    "spoken": "about nine fifty",
+    "source": "https://www.lg.com/us/washers-dryers/lg-wm4000hwa-front-load-washer",
+    "date": "2026-12-14",
+    "note": "read live on the maker's own page; White; the Black Steel one is $999; Add to Cart shown",
+    "as_in_subject_file": "about $949 (maker price, lg.com, read live 2026-12-14; White; Black Steel $999)"
+   }
+  ],
+  "facts": [
+   {
+    "text": "An old-school top loader, or a big front loader?",
+    "from": "buyer_question, shortened: 'An old-school top loader or a big front loader? Which washer should I buy?'"
+   },
+   {
+    "text": "Claude picked the top loader: the Speed Queen TC5",
+    "from": "claude.pick (the TC5 line; shown as products.claude_pick, the TC5003WN)"
+   },
+   {
+    "text": "Mechanical transmission in a top-load washer; 5-year full factory warranty",
+    "from": "criteria What it is and Warranty, speed_queen_tc5 (as the dealer's product page states them)"
+   },
+   {
+    "text": "\"...built to be repaired rather than replaced.\"",
+    "from": "claude.why_quote, the end of Claude's own sentence: its own judgement of the design, shown only as its words; its 'agitator', 'mechanical controls' and 'heavy-duty' are not in the facts read and are not shown"
+   },
+   {
+    "text": "GPT picked the front loader: the LG WM4000HWA",
+    "from": "gpt.pick; products.gpt_pick"
+   },
+   {
+    "text": "4.5 cu. ft. front-load washer; TurboWash 360 and built-in intelligence, in LG's words; 2-year limited warranty, against Speed Queen's 5",
+    "from": "criteria What it is and Warranty, lg_wm4000hwa and speed_queen_tc5"
+   },
+   {
+    "text": "\"...a 4.5-cubic-foot drum, and TurboWash 360 make it a versatile everyday front-loader.\"",
+    "from": "gpt.why_quote, a fragment of GPT's own sentence; its 'strong cleaning' and 'efficient water use' are not in the maker facts read and are not shown"
+   },
+   {
+    "text": "Gemini judged them blind, five times; A and B swapped at every ask",
+    "from": "judge.asks[*].chose and .A; judge.blind; judge.verdict"
+   },
+   {
+    "text": "LG. x5, 5 of 5",
+    "from": "judge.asks[*].chose"
+   },
+   {
+    "text": "Its first reason, every time: it costs $550 less ($949 vs $1,499)",
+    "from": "judge.asks[*].reasons[0]: all five put $949 against $1,499 first (four say $550, one 'significantly lower price'); the quote is ask 1's"
+   },
+   {
+    "text": "The Speed Queen price is an authorized dealer's, where it is on backorder. It judged the pages' specs and prices; no laundry was washed",
+    "from": "subjects/READY-C.md, washing-machines source note; products.claude_pick.availability; honesty: the judge read a dossier of maker facts and prices (its second reason, every time, was the backorder)"
+   },
+   {
+    "text": "Search: 1 Billion Models, 1billionmodels.com, product picks by AI",
+    "from": "C:/dev/intelligence-ranking/config/markets/en-US.site.json: brand.name, site_url, brand.descriptor"
+   },
+   {
+    "text": "We may earn a commission when you buy through our site.",
+    "from": "The site's affiliate disclosure (D-142, rule 6): the site earns a commission from store links; the video has no link."
+   },
+   {
+    "text": "copy: 1billionmodels.com/appliances/laundry-appliances/washers-and-dryers/clothes-washing-machines",
+    "from": "category.page_url, written without its scheme: the category's own page, where both picks are shown"
+   }
+  ]
+ }
+}

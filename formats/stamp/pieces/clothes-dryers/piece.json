@@ -1,0 +1,210 @@
+{
+ "slug": "clothes-dryers",
+ "subject_file": "C:/dev/social-samples-2026-12-14/subjects/clothes-dryers/subject.json",
+ "question": [
+  "A $1,749 dryer built to last,",
+  "or a smart one under $1,000?"
+ ],
+ "claude": {
+  "photo": "speed_queen_dr7_cutout.png",
+  "credit": "Photo: Speed Queen",
+  "picked": "picked the one built to last:",
+  "name": "the Speed Queen DR7,",
+  "price": "about $1,749",
+  "price_note": "list price, sold through dealers &middot; speedqueen.com, Dec 14, 2026",
+  "facts": [
+   [
+    "Moisture sensor",
+    "and over-dry protection"
+   ],
+   [
+    "ENERGY STAR",
+    "certified, with steam and Pet Plus cycles"
+   ]
+  ],
+  "quote": "&hellip;the dryer most likely to run for decades&hellip;",
+  "stamp": "SPEED QUEEN.",
+  "say": "Speed Queen."
+ },
+ "gpt": {
+  "photo": "lg_dlex4000w_cutout.png",
+  "credit": "Photo: LG",
+  "picked": "picked the smart one:",
+  "name": "the LG DLEX4000W,",
+  "price": "about $949",
+  "price_note": "White &middot; lg.com, Dec 14, 2026",
+  "facts": [
+   [
+    "7.4 cu. ft.",
+    "ultra large capacity, in LG's words"
+   ],
+   [
+    "TurboSteam",
+    "to refresh clothes between washes"
+   ],
+   [
+    "Wi-Fi and AI",
+    "the ThinQ app; AI selects dry settings"
+   ]
+  ],
+  "quote": "&hellip;steam options make it a versatile choice for everyday laundry.",
+  "stamp": "LG.",
+  "say": "L G."
+ },
+ "judge": {
+  "a_is": [
+   "claude",
+   "gpt",
+   "claude",
+   "gpt",
+   "claude"
+  ],
+  "blind_note": "Blind: not told which AI picked which",
+  "swap_note": "A and B swapped each time. Same answer.",
+  "votes": [
+   "gpt",
+   "gpt",
+   "gpt",
+   "gpt",
+   "gpt"
+  ]
+ },
+ "reason": {
+  "lead": "Its first reason, every time:",
+  "big": "it saves<br>$800.",
+  "compare": [
+   "$949",
+   "<br>$1,749"
+  ],
+  "quote": "Costs $949.00, saving $800 compared to the $1,749.00 Speed Queen DR7.",
+  "note": "Gemini, in its own words. The $1,749 is Speed Queen's list price; dealers sell it. It judged the makers' specs and prices; no towel was dried."
+ },
+ "pick": {
+  "brand": "LG",
+  "rest": "DLEX4000W.",
+  "price": "about $949",
+  "price_note": "White, lg.com, Dec 14, 2026"
+ },
+ "disclosure": "AI-made. Synthetic voices.<br>No towel was dried.",
+ "say": {
+  "n1": "A seventeen-forty-nine dollar dryer built to last, or a smart one under a thousand?",
+  "n3": "Claude picked the one built to last: |the Speed Queen D R seven, |about seventeen fifty.",
+  "n4": "GPT picked the smart one: |the L G D L E X four thousand, |about nine fifty.",
+  "n6": "Its first reason, every time: |it saves eight hundred dollars.",
+  "n7": "The pick: |L G D L E X four thousand.",
+  "n2": "We asked two AIs.",
+  "n5": "So a third AI, Gemini, |judged them blind. |Five times.",
+  "n8": "Search: |one billion models, dot com."
+ },
+ "copy": {
+  "youtube_title": "A $1,749 dryer, or a smart one under $1,000? | 1billionmodels.com",
+  "youtube_description": "Buying a dryer: a Speed Queen built to last at $1,749, or a big smart steam dryer under $1,000? Claude picked the Speed Queen DR7, GPT picked the LG DLEX4000W. A third AI, Gemini, judged them blind five times: LG, 5 of 5.\nBoth picks on 1 Billion Models, product picks by AI: 1billionmodels.com/appliances/laundry-appliances/washers-and-dryers/clothes-dryers\nAI-made, synthetic voices. No towel was dried. Prices are approximate, read on the makers' sites on Dec 14, 2026: about $1,749 for the Speed Queen DR7, its maker's list price (it is sold through dealers), and about $949 for the LG in White. We may earn a commission when you buy through our site.",
+  "tiktok_caption": "A $1,749 dryer built to last, or a smart one under $1,000? Two AIs disagreed, so a third judged them blind. Five times. Same answer.\nAI-made by 1 Billion Models. We may earn a commission when you buy through our site. Both picks: 1billionmodels.com/appliances/laundry-appliances/washers-and-dryers/clothes-dryers\n#dryer #laundryroom #ai"
+ },
+ "sources": {
+  "data": "social-samples-2026-12-14/subjects/clothes-dryers/subject.json (prices and judge run of 2026-12-14, see subjects/READY-C.md): every fact on screen or spoken is a field of that file, except the two models' quotes, which that file does not hold and which come from the site's stored answers (see facts)",
+  "page": "https://1billionmodels.com/appliances/laundry-appliances/washers-and-dryers/clothes-dryers",
+  "photos": [
+   {
+    "used_as": "Speed Queen DR7 Electric Dryer, DR7004WE (Claude's pick)",
+    "file": "speed_queen_dr7_cutout.png, from subjects/clothes-dryers/photos/claude_speedqueen_dr7_front.jpg",
+    "maker": "Speed Queen",
+    "url": "https://speedqueen.com/wp-content/uploads/2019/03/DR7_Front.jpg",
+    "page": "https://speedqueen.com/products/electric-dryers/dr7004we/",
+    "fetched": "2026-12-14",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Cut out of its plain white ground with format/cutout.py --tol 5 (a white dryer on white: the default tolerance ate its body), then the floor shadow that the tight cut kept was cleared with pieces/clothes-dryers/trim_shadow.py. Alpha only, no pixel of the dryer changed; cropped to its bounds, resized. A strip of that shadow stays under the feet, white on the off-white world. Small source: the dryer is 448x739 px; it appears only in the question and in Claude's case, below its own pixels.",
+    "credit_on_screen": "Photo: Speed Queen"
+   },
+   {
+    "used_as": "LG DLEX4000W 7.4 cu. ft. Front Load Electric Dryer (GPT's pick)",
+    "file": "lg_dlex4000w_cutout.png, from subjects/clothes-dryers/photos/gpt_lg_dlex4000w_front_crop.jpg",
+    "maker": "LG",
+    "url": "https://media.us.lg.com/transform/test-PDPGalleryZoom-2000x1328/05feab7e-51a0-4856-abe2-e152b4b9b635/Dryer-DLEX4000W-Front-gallery-01_2576x2576",
+    "page": "https://www.lg.com/us/washers-dryers/lg-dlex4000w-front-load-electric-dryer",
+    "fetched": "2026-12-14",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "The subject's 728x1096 crop of the maker's 2000x1328 image (cropped only to leave out two badges printed beside the dryer), cut out of its white ground with format/cutout.py --tol 5 (the default tolerance ate the control panel). Alpha only, no pixel of the dryer changed; cropped to its bounds (707x1018 px), resized, never drawn above its own pixels.",
+    "credit_on_screen": "Photo: LG"
+   }
+  ],
+  "prices": [
+   {
+    "product": "Speed Queen DR7 Electric Dryer (DR7004WE)",
+    "shown": "about $1,749",
+    "spoken": "about seventeen fifty",
+    "source": "https://speedqueen.com/products/electric-dryers/dr7004we/",
+    "date": "2026-12-14",
+    "note": "the MSRP printed on the maker's own page, read live; Speed Queen sells through dealers and has no cart on its site; said in the small line, the reason note and the description",
+    "as_in_subject_file": "about $1,749.00 (maker price, read live 2026-12-14); honesty: $1,749 is the MSRP printed on the maker page; Speed Queen sells through dealers, with no cart on its own site"
+   },
+   {
+    "product": "LG DLEX4000W 7.4 cu. ft. Front Load Electric Dryer",
+    "shown": "about $949",
+    "spoken": "about nine fifty",
+    "source": "https://www.lg.com/us/washers-dryers/lg-dlex4000w-front-load-electric-dryer",
+    "date": "2026-12-14",
+    "note": "read live on the maker's own page; White; the Black Steel one is $999; Add to Cart shown",
+    "as_in_subject_file": "about $949.00 (maker price, read live 2026-12-14); honesty: White $949.00; Black Steel $999.00 on the maker page"
+   }
+  ],
+  "facts": [
+   {
+    "text": "A $1,749 dryer built to last, or a smart one under $1,000?",
+    "from": "buyer_question, shortened and turned so that Claude's pick comes first: 'Buying a dryer: a big smart steam dryer under $1,000, or a Speed Queen built to last at $1,749?'; 'built to last' is the buyer's phrase, not a maker spec"
+   },
+   {
+    "text": "Claude picked the one built to last: the Speed Queen DR7",
+    "from": "claude.pick (the DR7 line; shown as products.claude_pick, the DR7004WE)"
+   },
+   {
+    "text": "Moisture sensor and over-dry protection; ENERGY STAR certified, with steam and Pet Plus cycles",
+    "from": "criteria Maker specs, speed_queen_dr7"
+   },
+   {
+    "text": "\"...the dryer most likely to run for decades...\"",
+    "from": "NOT in subject.json, which holds no quote for this subject. Claude's own stored answer for category e76043eb78a8 in C:/dev/intelligence-ranking/data/current/appliances.jsonl (the file earlier subjects name as source_file): 'A commercial-grade build, simple serviceable parts and moisture-sensing drying make it the dryer most likely to run for decades without electronics failures.' A fragment: its own forecast, shown only as its words; 'commercial-grade', 'serviceable parts' and 'without electronics failures' are not in the maker facts read and are not shown"
+   },
+   {
+    "text": "GPT picked the smart one: the LG DLEX4000W",
+    "from": "gpt.pick; products.gpt_pick; criteria Maker specs (Wi-Fi, ThinQ app, AI selects dry settings)"
+   },
+   {
+    "text": "7.4 cu. ft. ultra large capacity, in LG's words; TurboSteam to refresh clothes between washes; Wi-Fi and AI: the ThinQ app, AI selects dry settings",
+    "from": "criteria Maker specs, lg_dlex4000w"
+   },
+   {
+    "text": "\"...steam options make it a versatile choice for everyday laundry.\"",
+    "from": "NOT in subject.json. GPT's own stored answer for category e76043eb78a8 in C:/dev/intelligence-ranking/data/jury/us/jury.jsonl: 'A roomy 7.4-cubic-foot drum, moisture-sensing cycles, and steam options make it a versatile choice for everyday laundry.' A fragment; its 'moisture-sensing cycles' is not in the maker specs read and is not shown"
+   },
+   {
+    "text": "Gemini judged them blind, five times; A and B swapped at every ask",
+    "from": "judge.asks[*].chose and .A; judge.blind; judge.verdict (run of 2026-12-14)"
+   },
+   {
+    "text": "LG. x5, 5 of 5",
+    "from": "judge.asks[*].chose"
+   },
+   {
+    "text": "Its first reason, every time: it saves $800 ($949 vs $1,749)",
+    "from": "judge.asks[*].reasons[0]: all five put the $800 difference first ('saving $800' twice, 'costs $800 less' three times); the quote is ask 1's"
+   },
+   {
+    "text": "The $1,749 is Speed Queen's list price; dealers sell it. It judged the makers' specs and prices; no towel was dried",
+    "from": "honesty: MSRP printed on the maker page, sold through dealers; the judge read a dossier of maker facts, prices and specs"
+   },
+   {
+    "text": "Search: 1 Billion Models, 1billionmodels.com, product picks by AI",
+    "from": "C:/dev/intelligence-ranking/config/markets/en-US.site.json: brand.name, site_url, brand.descriptor"
+   },
+   {
+    "text": "We may earn a commission when you buy through our site.",
+    "from": "The site's affiliate disclosure (D-142, rule 6): the site earns a commission from store links; the video has no link."
+   },
+   {
+    "text": "copy: 1billionmodels.com/appliances/laundry-appliances/washers-and-dryers/clothes-dryers",
+    "from": "category.page_url, written without its scheme: the category's own page, where both picks are shown"
+   }
+  ]
+ }
+}
