@@ -17,7 +17,9 @@
       "enabled": true,
       "route": "buffer",
       "slots": [
-        "12:07"
+        "09:07",
+        "12:07",
+        "15:07"
       ],
       "handle": "1billionmodels"
     },
@@ -34,7 +36,9 @@
       "route": "direct",
       "synthetic_media": true,
       "slots": [
-        "13:37"
+        "09:37",
+        "12:37",
+        "15:37"
       ]
     },
     "x": {
@@ -59,7 +63,7 @@
   "runway": {
     "alarm_days": 0,
     "target_days": 10,
-    "note": "alarm_days 0 while D-146's test runs: the channel carries only stamps, about five a week, so an empty queue between them is expected; the silent alarm (7 days without a post) still covers a stop."
+    "note": "alarm_days 0 while D-146's test runs: the channel carries only stamps (three a day per network since 2026-12-14, made in batches), so an empty queue between them is expected; the silent alarm (7 days without a post) still covers a stop."
   },
   "heartbeat_alarm_hours": 36,
   "silent_alarm_days": 7,
@@ -69,7 +73,7 @@
     }
   },
   "note": "1 Billion Models (US) only: YouTube Shorts (direct) and TikTok (Buffer, personal account) are approved by D-030/D-031 and gate #197. Pinterest is not posted from here: it auto-publishes the site's own pin feeds; this repo only watches its public RSS (`outside`). Instagram and X stay off (D-031). Any enabled network that is not live, or silent for 7 days, raises a cos:alarm (pipe 1.5.2).",
-  "slots_note": "D-146 (2026-12-13): TikTok 12:07 and YouTube 13:37 New York (18:07 and 19:37 Madrid), inside the hours the PC that wakes the publisher is awake; were 18:07 and 20:37. Still one slot a day per network (D-097, D-121).",
+  "slots_note": "D-146 as changed by the founder on 2026-12-14: three stamps a day per network. TikTok 09:07, 12:07, 15:07 and YouTube 09:37, 12:37, 15:37 New York (15:07 to 22:37 Madrid), each opening up to 40 minutes later, inside the hours the PC that wakes the publisher is awake (about 09:00 to 23:00 Madrid). Three slots fit both networks' engine caps (max_24h 3 on YouTube, 5 on TikTok; 120-minute gap). Were one a day: TikTok 12:07, YouTube 13:37 (2026-12-13), and 18:07 and 20:37 before that.",
   "intake": {
     "phash_distance": 4,
     "note": "D-146 (2026-12-13): the stamp's fixed look puts different videos 5.0 to 17.4 apart on the five-frame hash (two pairs at 5.0 and 5.2), while a re-upload of the same file measures 0 to 2 (Every Little Room D-169), so the bar is 4, not 10. Stamps sit 23.4 or more from every answer post."
