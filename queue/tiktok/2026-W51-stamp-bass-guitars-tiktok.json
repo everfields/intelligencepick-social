@@ -1,0 +1,21 @@
+{
+  "id": "2026-W51-stamp-bass-guitars-tiktok",
+  "network": "tiktok",
+  "format": "stamp",
+  "batch": "2026-W51",
+  "media": {
+    "file": "2026-W51-stamp-bass-guitars.mp4",
+    "sha256": "75cd4ac31ba64efff42702e37769fee46e0d359e88e574fd23effb7f56d09627",
+    "kind": "video"
+  },
+  "caption": "A Squier bass at about $530 or a Fender at about $850? Two AIs disagreed, so a third judged them blind. Five times. Same answer.\nAI-made by 1 Billion Models, 1billionmodels.com. We may earn a commission when you buy through our site.\n#bassguitar #fender #ai\n\nPhotos: Squier by Fender (Fender Musical Instruments Corp.), Fender (Fender Musical Instruments Corp.), from their own product pages. The models judged from their trained knowledge, with no web access; nobody tested these products. AI-made video, synthetic voices. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "Squier or Fender bass: about $530 or $850? | 1billionmodels.com",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": true,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-22T13:00:08Z"
+}
