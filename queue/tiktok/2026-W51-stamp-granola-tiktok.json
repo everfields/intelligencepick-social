@@ -1,0 +1,21 @@
+{
+  "id": "2026-W51-stamp-granola-tiktok",
+  "network": "tiktok",
+  "format": "stamp",
+  "batch": "2026-W51",
+  "media": {
+    "file": "2026-W51-stamp-granola.mp4",
+    "sha256": "ed02bc60959fab489e188084ce18d84911713e64ab43d413ac51937743b2af08",
+    "kind": "video"
+  },
+  "caption": "Ancient-grain granola or pumpkin-seed clusters? Three AIs convened over granola: two disagreed, so the third judged them blind. Five times. Same answer.\nAI-made by 1 Billion Models. We may earn a commission when you buy through our site. Both picks: 1billionmodels.com/grocery-and-gourmet-food/granola\n#granola #breakfast #ai\n\nPhotos: Purely Elizabeth, Nature's Path, from their own product pages. The models judged from their trained knowledge, with no web access; nobody tested these products. AI-made video, synthetic voices. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "Ancient-grain granola or pumpkin-seed clusters? | 1billionmodels.com",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": true,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-17T13:00:12Z"
+}

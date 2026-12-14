@@ -1,0 +1,21 @@
+{
+  "id": "2026-W51-stamp-granola-youtube",
+  "network": "youtube",
+  "format": "stamp",
+  "batch": "2026-W51",
+  "media": {
+    "file": "2026-W51-stamp-granola.mp4",
+    "sha256": "ed02bc60959fab489e188084ce18d84911713e64ab43d413ac51937743b2af08",
+    "kind": "video"
+  },
+  "caption": "Ancient-grain granola or pumpkin-seed clusters? Three AIs convened over breakfast. Claude picked the Purely Elizabeth Original Ancient Grain Granola, GPT picked the Nature's Path Organic Pumpkin Seed + Flax Granola. A third AI, Gemini, judged them blind five times: Nature's Path, 5 of 5.\nBoth picks on 1 Billion Models, product picks by AI: 1billionmodels.com/grocery-and-gourmet-food/granola\nAI-made, synthetic voices. No granola was eaten. Prices are approximate, read on the makers' sites on Dec 14, 2026: about $7.99 for the 12 oz Purely Elizabeth bag ($6.79 with its subscription) and about $4.58 for the 11.5 oz Nature's Path pack. The two packs differ in size. We may earn a commission when you buy through our site.\n\nPhotos: Purely Elizabeth, Nature's Path, from their own product pages. The models judged from their trained knowledge, with no web access; nobody tested these products. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "Ancient-grain granola or pumpkin-seed clusters? | 1billionmodels.com",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": true,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-17T13:00:12Z"
+}
