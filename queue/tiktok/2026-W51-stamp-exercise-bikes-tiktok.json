@@ -1,0 +1,21 @@
+{
+  "id": "2026-W51-stamp-exercise-bikes-tiktok",
+  "network": "tiktok",
+  "format": "stamp",
+  "batch": "2026-W51",
+  "media": {
+    "file": "2026-W51-stamp-exercise-bikes.mp4",
+    "sha256": "ad7e3e40e42dbcebf225dcc6f251ac353b310cfd3d04c2e69cb80f0f21e81b28",
+    "kind": "video"
+  },
+  "caption": "A spin bike for app classes or an air BikeErg? Two AIs disagreed, so a third judged them blind. Five times. Same answer.\nAI-made by 1 Billion Models, 1billionmodels.com. We may earn a commission when you buy through our site.\n#exercisebike #homegym #ai\n\nPhotos: Schwinn (Johnson Health Tech), Concept2, from their own product pages. The models judged from their trained knowledge, with no web access; nobody tested these products. AI-made video, synthetic voices. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "Spin bike for app classes or an air BikeErg? | 1billionmodels.com",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": true,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-25T13:00:11Z"
+}
