@@ -1,0 +1,21 @@
+{
+  "id": "2026-W51-stamp-battery-testers-tiktok",
+  "network": "tiktok",
+  "format": "stamp",
+  "batch": "2026-W51",
+  "media": {
+    "file": "2026-W51-stamp-battery-testers.mp4",
+    "sha256": "1fd15319daa6c1e3debe7badd001a9396b6628848720bfb76aed91f08c94ab1d",
+    "kind": "video"
+  },
+  "caption": "Is the car battery dying? A $129 tester or a $90 one? Two AIs disagreed, so a third judged them blind. Five times. Same answer.\nAI-made by 1 Billion Models. We may earn a commission when you buy through our site. Both picks: 1billionmodels.com/automotive/automotive-tools-and-equipment/diagnostic-test-and-measurement-tools/battery-testers\n#carbattery #batterytester #ai\n\nPhotos: Foxwell, TOPDON, from their own product pages. The models judged from their trained knowledge, with no web access; nobody tested these products. AI-made video, synthetic voices. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "Car battery dying? A $129 tester or a $90 one? | 1billionmodels.com",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": true,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-17T13:00:13Z"
+}

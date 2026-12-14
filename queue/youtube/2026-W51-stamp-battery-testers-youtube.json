@@ -1,0 +1,21 @@
+{
+  "id": "2026-W51-stamp-battery-testers-youtube",
+  "network": "youtube",
+  "format": "stamp",
+  "batch": "2026-W51",
+  "media": {
+    "file": "2026-W51-stamp-battery-testers.mp4",
+    "sha256": "1fd15319daa6c1e3debe7badd001a9396b6628848720bfb76aed91f08c94ab1d",
+    "kind": "video"
+  },
+  "caption": "Is the car battery dying? A $129 battery tester or a $90 one? Claude picked the Foxwell BT705, GPT picked the TOPDON BT200. A third AI, Gemini, judged them blind five times: TOPDON, 5 of 5.\nBoth picks on 1 Billion Models, product picks by AI: 1billionmodels.com/automotive/automotive-tools-and-equipment/diagnostic-test-and-measurement-tools/battery-testers\nAI-made, synthetic voices. No battery was tested. Prices are approximate, read on the makers' sites on Dec 14, 2026: about $129 regular for the Foxwell, on sale at $120, and about $89.99 regular for the TOPDON, on sale at $69. We may earn a commission when you buy through our site.\n\nPhotos: Foxwell, TOPDON, from their own product pages. The models judged from their trained knowledge, with no web access; nobody tested these products. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "Car battery dying? A $129 tester or a $90 one? | 1billionmodels.com",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": true,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-17T13:00:13Z"
+}
