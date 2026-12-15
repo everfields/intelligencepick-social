@@ -1,0 +1,21 @@
+{
+  "id": "2026-W51-stamp-ph-meters-youtube",
+  "network": "youtube",
+  "format": "stamp",
+  "batch": "2026-W51",
+  "media": {
+    "file": "2026-W51-stamp-ph-meters.mp4",
+    "sha256": "a81795bda92f327b067f681037c0be43519ab2b9b6eb0a594857dd4974bffbdd",
+    "kind": "video"
+  },
+  "caption": "Checking pH in a hydroponic reservoir: a $110 pocket tester kit or a $99 pH pen? Claude picked the Apera Instruments PH60 (the kit with pH 4, 7 and 10 buffers), GPT picked the Bluelab pH Pen. A third AI, Gemini, judged them blind five times: Apera, 5 of 5. Every first reason was the probe: the PH60's can be replaced, and Bluelab's own comparison table lists the pH Pen's probe as not replaceable. All five asks also said the kit costs $11 more. Claude also names a Bluelab Combo Meter for pH, EC and temperature in one device.\nBoth picks on 1 Billion Models, product picks by AI: 1billionmodels.com/patio-lawn-and-garden/gardening-and-lawn-care/indoor-gardening-and-hydroponics/hydroponic-ph-testing-and-control\nAI-made, synthetic voices. No water was tested. Prices are approximate, read on the makers' sites on Dec 15, 2026: about $110 for the Apera PH60 kit and about $99 for the Bluelab pH Pen. We may earn a commission when you buy through our site.\n\nPhotos: Apera Instruments, Bluelab, from their own product pages. The models judged from their trained knowledge, with no web access; nobody tested these products. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "pH meter: a $110 Apera kit or a $99 Bluelab pen? | 1billionmodels.com",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": true,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-20T13:00:20Z"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2026-W51-stamp-ph-meters-tiktok",
+  "network": "tiktok",
+  "format": "stamp",
+  "batch": "2026-W51",
+  "media": {
+    "file": "2026-W51-stamp-ph-meters.mp4",
+    "sha256": "a81795bda92f327b067f681037c0be43519ab2b9b6eb0a594857dd4974bffbdd",
+    "kind": "video"
+  },
+  "caption": "Two AIs split on a pH meter for a hydroponic grow: the $110 Apera PH60 kit or the $99 Bluelab pen. A blind third AI picked the same one five times, for the part Bluelab lists as not replaceable on its pen: the probe.\nAI-made by 1 Billion Models. We may earn a commission when you buy through our site. Both picks: 1billionmodels.com/patio-lawn-and-garden/gardening-and-lawn-care/indoor-gardening-and-hydroponics/hydroponic-ph-testing-and-control\n#hydroponics #indoorgarden #ai\n\nPhotos: Apera Instruments, Bluelab, from their own product pages. The models judged from their trained knowledge, with no web access; nobody tested these products. AI-made video, synthetic voices. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "pH meter: a $110 Apera kit or a $99 Bluelab pen? | 1billionmodels.com",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": true,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-20T13:00:20Z"
+}
