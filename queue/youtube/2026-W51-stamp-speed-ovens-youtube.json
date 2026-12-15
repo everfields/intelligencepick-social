@@ -1,0 +1,21 @@
+{
+  "id": "2026-W51-stamp-speed-ovens-youtube",
+  "network": "youtube",
+  "format": "stamp",
+  "batch": "2026-W51",
+  "media": {
+    "file": "2026-W51-stamp-speed-ovens.mp4",
+    "sha256": "d630c1dc3d3d39b00d603e8086c36bb9823e39b86c926b2cb62b99c48d426709",
+    "kind": "video"
+  },
+  "caption": "A speed-cook oven: a $500 countertop Breville or a $2,799 built-in GE Advantium? Claude picked the Breville Combi Wave 3 in 1 (BMO870), GPT picked the GE Profile Advantium wall oven (PSB9120SFSS). A third AI, Gemini, judged them blind five times: Breville, 5 of 5, and the price was its first reason every time.\nBoth picks on 1 Billion Models, product picks by AI: 1billionmodels.com/home-and-kitchen/kitchen-and-dining/kitchen-small-appliances/microwave-ovens/speed-cooking-microwave-ovens\nAI-made, synthetic voices. No meal was cooked. Prices are approximate, read on the makers' sites on Dec 15, 2026: about $499.95 for the Breville, and about $2,799 for the GE, its regular price (on sale at $2,519 that day; GE sells it through retailers). We may earn a commission when you buy through our site.\n\nPhotos: Breville, GE Appliances, from their own product pages. The models judged from their trained knowledge, with no web access; nobody tested these products. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "Speed oven: $500 Breville or $2,799 GE Advantium? | 1billionmodels.com",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": true,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-19T13:00:17Z"
+}

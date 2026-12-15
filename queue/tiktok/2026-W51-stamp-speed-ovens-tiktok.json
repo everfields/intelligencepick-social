@@ -1,0 +1,21 @@
+{
+  "id": "2026-W51-stamp-speed-ovens-tiktok",
+  "network": "tiktok",
+  "format": "stamp",
+  "batch": "2026-W51",
+  "media": {
+    "file": "2026-W51-stamp-speed-ovens.mp4",
+    "sha256": "d630c1dc3d3d39b00d603e8086c36bb9823e39b86c926b2cb62b99c48d426709",
+    "kind": "video"
+  },
+  "caption": "A $500 countertop Breville or a $2,799 built-in GE Advantium? Two AIs disagreed on the speed oven, so a third judged them blind. Five times. Same answer, and the price came first every time.\nAI-made by 1 Billion Models. We may earn a commission when you buy through our site. Both picks: 1billionmodels.com/home-and-kitchen/kitchen-and-dining/kitchen-small-appliances/microwave-ovens/speed-cooking-microwave-ovens\n#speedoven #kitchen #ai\n\nPhotos: Breville, GE Appliances, from their own product pages. The models judged from their trained knowledge, with no web access; nobody tested these products. AI-made video, synthetic voices. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "Speed oven: $500 Breville or $2,799 GE Advantium? | 1billionmodels.com",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": true,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-19T13:00:17Z"
+}
