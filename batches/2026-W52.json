@@ -1,0 +1,225 @@
+{
+  "week": "2026-W52",
+  "posts": [
+    {
+      "id": "2026-W52-answer-hot-wheels-f1-2026-die-cast-novelty",
+      "format": "answer",
+      "networks": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Hot Wheels F1 2026 cars: when they reach stores, and the one set you can pre-order now",
+      "caption": "Hot Wheels F1 2026: Mattel puts all 11 teams of the 2026 grid at 1:64, but the first single cars, Sergio Pérez's No. 11 Cadillac and Gabriel Bortoleto's No. 5 Audi, reach mass retailers in February 2027. The one thing you can order today is the $220 Season Display Set, a pre-order on Mattel Creations, one per customer, that the maker says ships on or before November 5, 2027. Dates and store pages as we checked them on December 15: https://1billionmodels.com/radar/hot-wheels-f1-2026/die-cast?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=novelty&utm_content=hot-wheels-f1-2026-die-cast\n\n#hotwheels #f1 #diecast\n\nIndependent: not made or paid for by Mattel, Hot Wheels or Formula 1. The AI pick (Claude Opus 5.5) was made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases.",
+      "captions": {
+        "tiktok": "An F1 fan on your list? Hot Wheels' 2026 grid cars are not in stores yet: Mattel dates the first two, the No. 11 Cadillac and the No. 5 Audi, for February 2027, and the other 20 through 2027. On December 15 the only thing to order was the $220 Season Display Set, a pre-order on Mattel Creations. Dates as we checked them: 1billionmodels.com/hot-wheels-f1-2026-die-cast\n\n#hotwheels #f1 #diecast\n\nIndependent: not made or paid for by Mattel, Hot Wheels or Formula 1. AI pick made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases. AI-made video."
+      },
+      "earliest": "2026-12-19T13:00:00Z",
+      "latest": "2027-01-15T00:00:00Z",
+      "page": "https://1billionmodels.com/radar/hot-wheels-f1-2026/die-cast",
+      "link": "https://1billionmodels.com/radar/hot-wheels-f1-2026/die-cast?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=novelty&utm_content=hot-wheels-f1-2026-die-cast",
+      "script": "Hot Wheels F1 2026, all 11 teams at 1:64: when can you buy one? / Mattel's dates: No. 11 Cadillac and No. 5 Audi in February 2027, the rest through 2027 (22 cars), track sets in spring. / Orderable Dec 15: the $220 Season Display Set, pre-order at Mattel Creations, one per customer, ships by Nov 5, 2027. / For an F1 fan now, Claude picks Bburago Formula 1, not Hot Wheels. / Where to order: one billion models dot com slash hot wheels f1 2026 die cast.",
+      "prompts": {
+        "voice": "am_michael",
+        "speed": 1.12,
+        "spec": {
+          "tag": "Hot Wheels F1 2026 · die-cast",
+          "fine": "Independent: not made or paid for by Mattel, Hot Wheels or Formula 1. Dates and price as checked on Dec 15, 2026. AI pick made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases.",
+          "fineAlways": true,
+          "brand": {
+            "name": "1 Billion Models",
+            "accent_part": "",
+            "site": "1billionmodels.com",
+            "cta": "Where to order: 1billionmodels.com"
+          },
+          "scenes": [
+            {
+              "type": "hook",
+              "kicker": "Hot Wheels F1 2026",
+              "title": "All 11 teams at 1:64. When can you buy one?",
+              "sub": "Mattel's own pages, read on December 15, 2026.",
+              "say": "Hot Wheels F1 twenty twenty-six: all eleven teams, at one sixty-four. When can you actually buy one?"
+            },
+            {
+              "type": "facts",
+              "title": "What Mattel has dated",
+              "items": [
+                {
+                  "k": "Feb 2027",
+                  "v": "First single cars: No. 11 Cadillac and No. 5 Audi, at mass retailers",
+                  "tone": "yellow",
+                  "say": "The first single cars, Pérez's Cadillac and Bortoleto's Audi, reach mass retailers in February twenty twenty-seven."
+                },
+                {
+                  "k": "Later in 2027",
+                  "v": "No. 77 Cadillac, No. 27 Audi, then nine more teams: 22 cars",
+                  "tone": "purple",
+                  "say": "The rest follow through the year, twenty-two cars in all."
+                },
+                {
+                  "k": "Spring 2027",
+                  "v": "Hot Wheels Racing F1 track sets, for play",
+                  "tone": "purple",
+                  "say": "Track sets for play come in the spring."
+                }
+              ]
+            },
+            {
+              "type": "compare",
+              "title": "Orderable on Dec 15: one set",
+              "wide": true,
+              "items": [
+                {
+                  "price": "$220",
+                  "name": "2026 F1 Season Display Set",
+                  "line": "Pre-order at Mattel Creations, one per customer: 22 cars",
+                  "sound": "Pre-order",
+                  "tone": "yellow",
+                  "say": "The one thing you can order today: the Season Display Set, two hundred twenty dollars, a pre-order at Mattel Creations."
+                },
+                {
+                  "price": "Ships",
+                  "name": "On or before Nov 5, 2027",
+                  "line": "Cars arranged by the 2026 final standings",
+                  "sound": "Late 2027",
+                  "tone": "purple",
+                  "say": "It ships by November fifth, twenty twenty-seven."
+                }
+              ]
+            },
+            {
+              "type": "verdict",
+              "title": "For an F1 fan, before February",
+              "label": "Claude Opus 5.5 · AI pick",
+              "name": "Bburago Formula 1",
+              "why": "Its pick for Formula 1 fans: affordable licensed F1 team cars, chosen from what it knew to June 2026.",
+              "not": "Collectors who want high-detail premium models.",
+              "say": "For an F1 fan right now, Claude picks Bburago Formula one. It is not Hot Wheels.",
+              "note": "Not Hot Wheels F1; how its scale and material compare is not confirmed."
+            },
+            {
+              "type": "end",
+              "cta": "Where to order",
+              "title": "Every date and store page, and the day we checked.",
+              "site": "1billionmodels.com/hot-wheels-f1-2026-die-cast",
+              "say": "Where to order: one billion models dot com slash hot wheels F1 twenty twenty-six die cast."
+            }
+          ]
+        }
+      },
+      "ai": {
+        "generated": false,
+        "realistic": false
+      }
+    },
+    {
+      "id": "2026-W52-answer-crayola-super-mario-kids-crayons-novelty",
+      "format": "answer",
+      "networks": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Crayola Super Mario: the four sets, what is in each, and where to buy them",
+      "caption": "Crayola announced four Super Mario art sets, made with Nintendo, on November 23. On December 15 none was on sale at any store we read: crayola.com lists them with no price and no store, says the rollout at major US retailers begins this December, and plans full distribution for early 2027. Only the 58-piece Art Case has crayons; the 96-page coloring book comes without any. Each set, its page and the day we checked: https://1billionmodels.com/radar/crayola-super-mario/kids-crayons?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=novelty&utm_content=crayola-super-mario-kids-crayons\n\n#crayola #supermario #coloring\n\nIndependent: not made or paid for by Crayola or Nintendo. The AI pick (Claude Opus 5.5) was made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases.",
+      "captions": {
+        "tiktok": "Looking for the Crayola Super Mario sets? Crayola's own pages say \"Coming Soon!\" with no price and no store, and on December 15 none of the four was on sale anywhere we read. If you want crayons with it, only the Art Case has them: 24 crayons and 14 markers. Each set as we checked it: 1billionmodels.com/crayola-super-mario-kids-crayons\n\n#crayola #supermario #coloring\n\nIndependent: not made or paid for by Crayola or Nintendo. AI pick made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases. AI-made video."
+      },
+      "earliest": "2026-12-19T13:00:01Z",
+      "latest": "2027-01-15T00:00:00Z",
+      "page": "https://1billionmodels.com/radar/crayola-super-mario/kids-crayons",
+      "link": "https://1billionmodels.com/radar/crayola-super-mario/kids-crayons?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=novelty&utm_content=crayola-super-mario-kids-crayons",
+      "script": "Crayola and Nintendo made four Super Mario sets: where can you buy them? / On crayola.com, no price and no store: Art Case (58 pieces, the only one with crayons), Coloring Book (96 pages), Color Wonder mess-free set, Color and Sticker set. / For a child now, Claude picks Crayola Crayons, not a Super Mario product; they go with the coloring book. / Crayola: rollout from December, full distribution early 2027; which stores and which day not confirmed. / Where to buy: one billion models dot com slash crayola super mario kids crayons.",
+      "prompts": {
+        "voice": "af_heart",
+        "speed": 1.1,
+        "spec": {
+          "tag": "Crayola Super Mario · kids' crayons",
+          "fine": "Independent: not made or paid for by Crayola or Nintendo. Read on crayola.com on Dec 15, 2026. AI pick made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases.",
+          "fineAlways": true,
+          "brand": {
+            "name": "1 Billion Models",
+            "accent_part": "",
+            "site": "1billionmodels.com",
+            "cta": "Where to buy: 1billionmodels.com"
+          },
+          "scenes": [
+            {
+              "type": "hook",
+              "kicker": "Crayola Super Mario",
+              "title": "Four Super Mario art sets. Where can you buy them?",
+              "sub": "Crayola's own pages, read on December 15, 2026.",
+              "say": "Crayola and Nintendo made four Super Mario art sets. Where can you actually buy them?"
+            },
+            {
+              "type": "compare",
+              "title": "On crayola.com: no price, no store",
+              "wide": true,
+              "items": [
+                {
+                  "price": "58 pcs",
+                  "name": "Super Mario Art Case",
+                  "line": "The only set with crayons: 24, plus 14 markers",
+                  "sound": "Coming soon",
+                  "tone": "yellow",
+                  "say": "The Art Case, fifty-eight pieces, is the only set with crayons."
+                },
+                {
+                  "price": "3 more",
+                  "name": "Coloring book, Color Wonder, sticker set",
+                  "line": "Pages and markers, but no crayons",
+                  "sound": "Coming soon",
+                  "tone": "yellow",
+                  "say": "The other three, a coloring book, a mess-free Color Wonder set and a sticker set, have no crayons."
+                }
+              ]
+            },
+            {
+              "type": "verdict",
+              "title": "Crayons for a child, now",
+              "label": "Claude Opus 5.5 · AI pick",
+              "name": "Crayola Crayons",
+              "why": "Our AI pick for kids' crayons: firm wax, consistent color, breaks far less than generic crayons. Chosen by 1 of 2 models, from what it knew to June 2026.",
+              "not": "Toddlers under about 2.",
+              "say": "For a child now, Claude picks plain Crayola Crayons. They go with the coloring book, which has none.",
+              "note": "Not a Super Mario product."
+            },
+            {
+              "type": "facts",
+              "title": "When Crayola says it comes",
+              "items": [
+                {
+                  "k": "Dec 2026",
+                  "v": "Rollout at major US retailers begins",
+                  "tone": "yellow",
+                  "say": "Crayola says the rollout at major retailers begins this December."
+                },
+                {
+                  "k": "Early 2027",
+                  "v": "Full distribution planned",
+                  "tone": "purple",
+                  "say": "Full distribution, early twenty twenty-seven."
+                },
+                {
+                  "k": "Dec 15",
+                  "v": "On sale at no store we read; stores, day and price not confirmed",
+                  "tone": "red",
+                  "say": "On December fifteenth, no store we read had it, and which stores, which day and what price are not confirmed."
+                }
+              ]
+            },
+            {
+              "type": "end",
+              "cta": "Where to buy",
+              "title": "Each set, its page and the day we checked.",
+              "site": "1billionmodels.com/crayola-super-mario-kids-crayons",
+              "say": "Where to buy: one billion models dot com slash crayola super mario kids crayons."
+            }
+          ]
+        }
+      },
+      "ai": {
+        "generated": false,
+        "realistic": false
+      }
+    }
+  ]
+}
