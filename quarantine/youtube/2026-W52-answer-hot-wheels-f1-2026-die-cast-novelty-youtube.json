@@ -18,5 +18,30 @@
   },
   "trial": false,
   "earliest": "2026-12-19T13:00:00Z",
-  "latest": "2027-01-15T00:00:00Z"
+  "latest": "2027-01-15T00:00:00Z",
+  "intake": {
+    "ok": false,
+    "at": "2026-12-15T10:46:40Z",
+    "problems": [
+      "a serial number in the caption or title (part 3, #12, 3/10): every post stands alone"
+    ],
+    "warnings": [],
+    "probe": {
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 51.3,
+      "video_codec": "h264",
+      "pix_fmt": "yuv420p",
+      "fps": 30.0,
+      "audio_codec": "aac",
+      "bytes": 4624392
+    },
+    "phash": [
+      "73343b364a944e00",
+      "3b372f8080804600",
+      "6bc36b004a954600",
+      "377e5b0000014600",
+      "73535b0c7b904600"
+    ]
+  }
 }
