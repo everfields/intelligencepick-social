@@ -1,0 +1,21 @@
+{
+  "id": "2026-W51-stamp-ebikes-tiktok",
+  "network": "tiktok",
+  "format": "stamp",
+  "batch": "2026-W51",
+  "media": {
+    "file": "2026-W51-stamp-ebikes.mp4",
+    "sha256": "0f205a1b345190381fbca12167d3e6c67a127192b20cf0a8bba5dae36758d010",
+    "kind": "video"
+  },
+  "caption": "A $1,999 Aventon hub motor or a $3,999 Specialized mid-drive for the commute? Two AIs disagreed, so a third judged them blind. Five times. Same answer, and it went for the bike at half the price.\nAI-made by 1 Billion Models. We may earn a commission when you buy through our site. Both picks: 1billionmodels.com/sports-and-outdoors/outdoor-recreation/cycling-equipment/bikes/adult-electric-bicycles\n#ebike #commute #ai\n\nPhotos: Aventon, Specialized, from their own product pages. The models judged from their trained knowledge, with no web access; nobody tested these products. AI-made video, synthetic voices. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "E-bike: $1,999 Aventon or $3,999 Specialized? | 1billionmodels.com",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": true,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-20T13:00:18Z"
+}
