@@ -1,0 +1,210 @@
+{
+ "slug": "speed-ovens",
+ "subject_file": "C:/dev/social-samples-2026-12-15/subjects/speed-ovens/subject.json",
+ "question": [
+  "A $500 countertop Breville,",
+  "or a $2,799 built-in GE?"
+ ],
+ "claude": {
+  "photo": "breville_bmo870_cutout.png",
+  "picked": "picked the countertop one:",
+  "name": "the Breville<br>Combi Wave 3 in 1,",
+  "price": "about $499.95",
+  "price_note": "BMO870 &middot; breville.com, Dec 15, 2026",
+  "facts": [
+   [
+    "Microwave, convection oven",
+    "and air fryer in one unit"
+   ],
+   [
+    "Inverter microwave",
+    "19 smart presets, 1.1 cu ft"
+   ]
+  ],
+  "quote": "&hellip;a capable microwave, a true convection oven and an air fryer in one countertop box&hellip;",
+  "stamp": "BREVILLE.",
+  "say": "Breville.",
+  "credit": "Photo: Breville"
+ },
+ "gpt": {
+  "photo": "ge_psb9120sfss_cutout.png",
+  "picked": "picked the built-in one:",
+  "name": "the GE Profile<br>Advantium wall oven,",
+  "price": "about $2,799",
+  "price_note": "regular; $2,519 on sale &middot; geappliances.com, Dec 15, 2026",
+  "facts": [
+   [
+    "Halogen speedcook",
+    "skips the preheating, in GE's words"
+   ],
+   [
+    "2 to 4 times faster",
+    "than a regular oven, GE says"
+   ],
+   [
+    "Built-in, 30 in.",
+    "1.7 cu ft, 175+ menus"
+   ]
+  ],
+  "quote": "Combines microwave, convection, and halogen cooking for versatile meals&hellip;",
+  "stamp": "GE.",
+  "say": "G E.",
+  "credit": "Photo: GE Appliances"
+ },
+ "judge": {
+  "a_is": [
+   "claude",
+   "gpt",
+   "claude",
+   "gpt",
+   "claude"
+  ],
+  "blind_note": "Blind: not told which AI picked which",
+  "swap_note": "A and B swapped each time. Same answer.",
+  "votes": [
+   "claude",
+   "claude",
+   "claude",
+   "claude",
+   "claude"
+  ]
+ },
+ "reason": {
+  "lead": "Its first reason, every time:",
+  "big": "the price.",
+  "compare": [
+   "$499.95",
+   "<br>$2,799"
+  ],
+  "quote": "Costs $499.95 compared to $2,799.00, making it far more accessible for a typical buyer.",
+  "note": "Gemini, in its own words. $2,799 is GE's regular price; it was $2,519 on sale. It judged the makers' specs and prices; no meal was cooked."
+ },
+ "pick": {
+  "brand": "Breville",
+  "rest": "Combi Wave 3 in 1.",
+  "price": "about $499.95",
+  "price_note": "BMO870, breville.com, Dec 15, 2026"
+ },
+ "disclosure": "AI-made. Synthetic voices.<br>No meal was cooked.",
+ "say": {
+  "n1": "A five hundred dollar countertop Breville, or a twenty-seven ninety-nine built-in G E?",
+  "n2": "We asked two AIs.",
+  "n3": "Claude picked the countertop one: |the Breville Combi Wave three in one, |about five hundred dollars.",
+  "n4": "GPT picked the built-in one: |the G E Profile Advantium wall oven, |about twenty-eight hundred.",
+  "n5": "So a third AI, Gemini, |judged them blind. |Five times.",
+  "n6": "Its first reason, every time: |the price.",
+  "n7": "The pick: |Breville Combi Wave three in one.",
+  "n8": "Search: |one billion models, dot com."
+ },
+ "copy": {
+  "youtube_title": "Speed oven: $500 Breville or $2,799 GE Advantium? | 1billionmodels.com",
+  "youtube_description": "A speed-cook oven: a $500 countertop Breville or a $2,799 built-in GE Advantium? Claude picked the Breville Combi Wave 3 in 1 (BMO870), GPT picked the GE Profile Advantium wall oven (PSB9120SFSS). A third AI, Gemini, judged them blind five times: Breville, 5 of 5, and the price was its first reason every time.\nBoth picks on 1 Billion Models, product picks by AI: 1billionmodels.com/home-and-kitchen/kitchen-and-dining/kitchen-small-appliances/microwave-ovens/speed-cooking-microwave-ovens\nAI-made, synthetic voices. No meal was cooked. Prices are approximate, read on the makers' sites on Dec 15, 2026: about $499.95 for the Breville, and about $2,799 for the GE, its regular price (on sale at $2,519 that day; GE sells it through retailers). We may earn a commission when you buy through our site.",
+  "tiktok_caption": "A $500 countertop Breville or a $2,799 built-in GE Advantium? Two AIs disagreed on the speed oven, so a third judged them blind. Five times. Same answer, and the price came first every time.\nAI-made by 1 Billion Models. We may earn a commission when you buy through our site. Both picks: 1billionmodels.com/home-and-kitchen/kitchen-and-dining/kitchen-small-appliances/microwave-ovens/speed-cooking-microwave-ovens\n#speedoven #kitchen #ai"
+ },
+ "sources": {
+  "data": "social-samples-2026-12-15/subjects/speed-ovens/subject.json (prices and judge run of 2026-12-15, see company/social/stamp/READY-2026-12-15.md): every fact on screen or spoken is a field of that file, except the two models' quotes, which come from the site's stored answers (see facts)",
+  "page": "https://1billionmodels.com/home-and-kitchen/kitchen-and-dining/kitchen-small-appliances/microwave-ovens/speed-cooking-microwave-ovens",
+  "photos": [
+   {
+    "used_as": "Breville the Combi Wave 3 in 1 (BMO870) (Claude's pick)",
+    "file": "breville_bmo870_cutout.png, from subjects/speed-ovens/photos/claude_breville_bmo870_pdp.png",
+    "maker": "Breville",
+    "url": "https://assets.breville.com/cdn-cgi/image/width=1300,format=auto/BMO870/BMO870BSS1BUC1/pdp_1300px_NEW.png?pdp",
+    "page": "https://www.breville.com/en-us/product/bmo870",
+    "fetched": "2026-12-15",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Already on a transparent ground in the maker's PNG; cropped to its bounds with format/cutout.py (alpha only, no pixel of the oven changed), resized.",
+    "credit_on_screen": "Photo: Breville"
+   },
+   {
+    "used_as": "GE Profile 30 in. Single Wall Oven with Advantium Technology (PSB9120SFSS) (GPT's pick)",
+    "file": "ge_psb9120sfss_cutout.png, from subjects/speed-ovens/photos/gpt_ge_psb9120sfss_front.jpg",
+    "maker": "GE Appliances",
+    "url": "https://cdn11.bigcommerce.com/s-pacto3wrn2/images/stencil/original/products/3200/1047274/f9ee964f51a7d14b2a38a569c3184d1faea114c2__59510.1776507717.jpg?c=2",
+    "page": "https://www.geappliances.com/appliance/GE-Profile-30-in-Single-Wall-Oven-with-Advantium-Technology-PSB9120SFSS",
+    "fetched": "2026-12-15",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Cut out of its plain white ground with format/cutout.py (alpha only, no pixel of the oven changed), cropped to its bounds, resized.",
+    "credit_on_screen": "Photo: GE Appliances"
+   }
+  ],
+  "prices": [
+   {
+    "product": "Breville the Combi Wave 3 in 1 (BMO870)",
+    "shown": "about $499.95",
+    "spoken": "about five hundred dollars",
+    "source": "https://www.breville.com/en-us/product/bmo870",
+    "date": "2026-12-15",
+    "note": "read live on the maker's own page; Add to cart shown; no sale noted in the subject file",
+    "as_in_subject_file": "about $499.95 (maker price, read live 2026-12-15)"
+   },
+   {
+    "product": "GE Profile 30 in. Single Wall Oven with Advantium Technology (PSB9120SFSS)",
+    "shown": "about $2,799",
+    "spoken": "about twenty-eight hundred",
+    "source": "https://www.geappliances.com/appliance/GE-Profile-30-in-Single-Wall-Oven-with-Advantium-Technology-PSB9120SFSS",
+    "date": "2026-12-15",
+    "note": "read live on the maker's own page; price shown with a Find a Store button (no cart on the page); on sale at $2,519.00 that day",
+    "as_in_subject_file": "about $2,799.00 (regular, maker price, read live 2026-12-15; on sale at $2,519.00 on the maker page)"
+   }
+  ],
+  "facts": [
+   {
+    "text": "A $500 countertop Breville, or a $2,799 built-in GE?",
+    "from": "buyer_question, shortened: 'A speed-cook oven: a $500 countertop Breville or a $2,799 built-in GE Advantium?'; $500 rounds the $499.95 read live"
+   },
+   {
+    "text": "Claude picked the countertop one: the Breville Combi Wave 3 in 1",
+    "from": "claude.pick (the Combi Wave 3 in 1 line; shown as products.claude_pick, BMO870)"
+   },
+   {
+    "text": "Microwave, convection oven and air fryer in one unit; inverter microwave, 19 smart presets, 1.1 cu ft",
+    "from": "criteria Maker specs, breville_bmo870"
+   },
+   {
+    "text": "\"...a capable microwave, a true convection oven and an air fryer in one countertop box...\"",
+    "from": "NOT in subject.json. Claude's own stored answer (pick.why) for category 26b681fc25d7 in C:/dev/intelligence-ranking/data/current/home-and-kitchen.jsonl: 'It combines a capable microwave, a true convection oven and an air fryer in one countertop box with smart presets, so it can replace a second oven for small households without installation.' Its middle only: each part is a maker spec"
+   },
+   {
+    "text": "GPT picked the built-in one: the GE Profile Advantium wall oven",
+    "from": "gpt.pick; products.gpt_pick (PSB9120SFSS)"
+   },
+   {
+    "text": "Halogen speedcook, skips the preheating in GE's words; 2 to 4 times faster than a regular oven, GE says; built-in 30 in., 1.7 cu ft, 175+ menus",
+    "from": "criteria Maker specs, ge_psb9120sfss (the speed claim is the maker's: 'two to four times faster than a conventional oven')"
+   },
+   {
+    "text": "\"Combines microwave, convection, and halogen cooking for versatile meals...\"",
+    "from": "NOT in subject.json. GPT's own stored answer for category 26b681fc25d7 in C:/dev/intelligence-ranking/data/jury/us/jury.jsonl: 'Combines microwave, convection, and halogen cooking for versatile meals with better browning than a basic microwave.' Its opening only: 'better browning' is not a maker spec read"
+   },
+   {
+    "text": "Gemini judged them blind, five times; A and B swapped at every ask",
+    "from": "judge.asks[*].chose and .A; judge.blind; judge.verdict (run of 2026-12-15)"
+   },
+   {
+    "text": "Breville. x5, 5 of 5",
+    "from": "judge.asks[*].chose"
+   },
+   {
+    "text": "Its first reason, every time: the price. $499.95 against $2,799",
+    "from": "judge.asks[*].reasons[0]: all five open on $499.95 against $2,799.00; the quote is ask 1's"
+   },
+   {
+    "text": "$2,799 is GE's regular price; it was $2,519 on sale. No meal was cooked",
+    "from": "products.gpt_pick.price (regular, on sale at $2,519.00 on the maker page); the judge read a dossier, not an oven"
+   },
+   {
+    "text": "Search: 1 Billion Models, 1billionmodels.com, product picks by AI",
+    "from": "C:/dev/intelligence-ranking/config/markets/en-US.site.json: brand.name, site_url, brand.descriptor"
+   },
+   {
+    "text": "We may earn a commission when you buy through our site.",
+    "from": "The site's affiliate disclosure (D-142, rule 6): the site earns a commission from store links; the video has no link."
+   },
+   {
+    "text": "copy: 1billionmodels.com/home-and-kitchen/kitchen-and-dining/kitchen-small-appliances/microwave-ovens/speed-cooking-microwave-ovens",
+    "from": "category.page_url, written without its scheme: the category's own page, where both picks are shown"
+   }
+  ]
+ }
+}

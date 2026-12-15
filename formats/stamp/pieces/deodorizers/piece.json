@@ -1,0 +1,210 @@
+{
+ "slug": "deodorizers",
+ "subject_file": "C:/dev/social-samples-2026-12-15/subjects/deodorizers/subject.json",
+ "question": [
+  "A $13 charcoal bag,",
+  "or a $15 jar of odor gel?"
+ ],
+ "claude": {
+  "photo": "moso_200g_cutout.png",
+  "picked": "picked the charcoal bag:",
+  "name": "the Moso Natural<br>Air Purifying Bag,",
+  "price": "about $12.95",
+  "price_note": "200 g &middot; mosonatural.com, Dec 15, 2026",
+  "facts": [
+   [
+    "Fragrance-free",
+    "bamboo charcoal, one ingredient"
+   ],
+   [
+    "Reusable up to 2 years",
+    "with an hour of sun a month"
+   ]
+  ],
+  "quote": "These bamboo charcoal bags absorb odors passively without adding fragrance&hellip;",
+  "stamp": "MOSO.",
+  "say": "Moso.",
+  "credit": "Photo: Moso Natural"
+ },
+ "gpt": {
+  "photo": "freshwave_gel15_cutout.png",
+  "picked": "picked the gel:",
+  "name": "the Fresh Wave<br>Odor Removing Gel,",
+  "price": "about $14.99",
+  "price_note": "15 oz &middot; freshwaveworks.com, Dec 15, 2026",
+  "facts": [
+   [
+    "Plant-based",
+    "Safer Choice certified, its maker says"
+   ],
+   [
+    "30 to 60 days",
+    "a typical jar lasts, the maker says"
+   ],
+   [
+    "15 oz jar",
+    "four scents; refills sold"
+   ]
+  ],
+  "quote": "An easy&hellip; gel for managing everyday household odors&hellip;",
+  "stamp": "FRESH WAVE.",
+  "say": "Fresh Wave.",
+  "credit": "Photo: Fresh Wave"
+ },
+ "judge": {
+  "a_is": [
+   "claude",
+   "gpt",
+   "claude",
+   "gpt",
+   "claude"
+  ],
+  "blind_note": "Blind: not told which AI picked which",
+  "swap_note": "A and B swapped each time. Same answer.",
+  "votes": [
+   "claude",
+   "claude",
+   "claude",
+   "claude",
+   "claude"
+  ]
+ },
+ "reason": {
+  "lead": "Its first reason, every time:",
+  "big": "it costs<br>less.",
+  "compare": [
+   "$12.95",
+   "<br>$14.99"
+  ],
+  "quote": "Costs less upfront ($12.95 vs. $14.99) and lasts up to two years instead of 30 to 60 days.",
+  "note": "Gemini, in its own words; three asks of five added the two years. It judged the makers' pages; no smell was tested."
+ },
+ "pick": {
+  "brand": "Moso",
+  "rest": "Air Purifying Bag.",
+  "price": "about $12.95",
+  "price_note": "200 g, mosonatural.com, Dec 15, 2026"
+ },
+ "disclosure": "AI-made. Synthetic voices.<br>No smell was tested.",
+ "say": {
+  "n1": "A thirteen dollar charcoal bag, or a fifteen dollar jar of odor gel?",
+  "n2": "We asked two AIs.",
+  "n3": "Claude picked the charcoal bag: |the Moso Natural Air Purifying Bag, |about thirteen dollars.",
+  "n4": "GPT picked the gel: |the Fresh Wave Odor Removing Gel, |about fifteen.",
+  "n5": "So a third AI, Gemini, |judged them blind. |Five times.",
+  "n6": "Its first reason, every time: |it costs less.",
+  "n7": "The pick: |Moso Air Purifying Bag.",
+  "n8": "Search: |one billion models, dot com."
+ },
+ "copy": {
+  "youtube_title": "Home odors: a $13 charcoal bag or a $15 gel jar? | 1billionmodels.com",
+  "youtube_description": "Getting rid of a smell at home: a $13 bamboo charcoal bag or a $15 jar of odor gel? Claude picked the Moso Natural Air Purifying Bag (200 g), GPT picked the Fresh Wave Odor Removing Gel (15 oz). A third AI, Gemini, judged them blind five times: Moso, 5 of 5. Every first reason opened on the price, and three of five added that the bag is reusable for up to two years, where a jar of gel lasts 30 to 60 days. Claude also names Fresh Wave for strong odors across a whole room.\nBoth picks on 1 Billion Models, product picks by AI: 1billionmodels.com/home-and-kitchen/heating-cooling-and-air-quality/deodorizers\nAI-made, synthetic voices. No smell was tested. Prices are approximate, read on the makers' sites on Dec 15, 2026: about $12.95 for the Moso bag and about $14.99 for the Fresh Wave gel. We may earn a commission when you buy through our site.",
+  "tiktok_caption": "Charcoal bag or odor gel? Two AIs split on the $13 Moso bag and the $15 Fresh Wave jar, so a third judged them blind. Five times. Same answer: the bag that recharges in the sun.\nAI-made by 1 Billion Models. We may earn a commission when you buy through our site. Both picks: 1billionmodels.com/home-and-kitchen/heating-cooling-and-air-quality/deodorizers\n#odor #cleaninghacks #ai"
+ },
+ "sources": {
+  "data": "social-samples-2026-12-15/subjects/deodorizers/subject.json (prices and judge run of 2026-12-15, see company/social/stamp/READY-2026-12-15.md): every fact on screen or spoken is a field of that file, except the two models' quotes, which come from the site's stored answers (see facts)",
+  "page": "https://1billionmodels.com/home-and-kitchen/heating-cooling-and-air-quality/deodorizers",
+  "photos": [
+   {
+    "used_as": "Moso Natural 200 gram Air Purifying Bag (Charcoal) (Claude's pick)",
+    "file": "moso_200g_cutout.png, from subjects/deodorizers/photos/claude_moso_200g_main.jpg",
+    "maker": "Moso Natural",
+    "url": "https://cdn11.bigcommerce.com/s-7xsxtbn47g/images/stencil/original/products/2/915/main-200g__45307.1761242610.jpg?c=2",
+    "page": "https://mosonatural.com/moso-bag-200g/",
+    "fetched": "2026-12-15",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Cut out of its plain white ground with format/cutout.py (alpha only, no pixel of the bag changed), cropped to its bounds, resized. A trace of the maker's floor shadow stays under the bag.",
+    "credit_on_screen": "Photo: Moso Natural"
+   },
+   {
+    "used_as": "Fresh Wave Odor Removing Gel, 15 oz (Original) (GPT's pick)",
+    "file": "freshwave_gel15_cutout.png, from subjects/deodorizers/photos/gpt_freshwave_gel15_original.png",
+    "maker": "Fresh Wave",
+    "url": "https://cdn.shopify.com/s/files/1/0676/7116/3166/files/FW26_PDP_15ozOriginalGel_POW_1094x956_f8461638-3218-446b-9bd6-c5f62327d6f8.webp?v=1774434368&format=png",
+    "page": "https://www.freshwaveworks.com/products/odor-removing-gel-15oz",
+    "fetched": "2026-12-15",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Already on a transparent ground in the maker's PNG; cropped to its bounds with format/cutout.py (alpha only, no pixel of the jar changed), resized. The jar is 578 px wide in the maker's largest image.",
+    "credit_on_screen": "Photo: Fresh Wave"
+   }
+  ],
+  "prices": [
+   {
+    "product": "Moso Natural 200 gram Air Purifying Bag (Charcoal)",
+    "shown": "about $12.95",
+    "spoken": "about thirteen dollars",
+    "source": "https://mosonatural.com/moso-bag-200g/",
+    "date": "2026-12-15",
+    "note": "read live on the maker's own page; JSON-LD InStock; Add to Cart shown; no sale noted in the subject file",
+    "as_in_subject_file": "about $12.95 (maker price, read live 2026-12-15)"
+   },
+   {
+    "product": "Fresh Wave Odor Removing Gel, 15 oz (Original)",
+    "shown": "about $14.99",
+    "spoken": "about fifteen",
+    "source": "https://www.freshwaveworks.com/products/odor-removing-gel-15oz",
+    "date": "2026-12-15",
+    "note": "read live on the maker's own page; Add to cart shown; no sale noted in the subject file",
+    "as_in_subject_file": "about $14.99 (maker price, read live 2026-12-15)"
+   }
+  ],
+  "facts": [
+   {
+    "text": "A $13 charcoal bag, or a $15 jar of odor gel?",
+    "from": "buyer_question, shortened: 'Getting rid of a smell at home: a $13 bamboo charcoal bag or a $15 jar of odor gel?'; $12.95 and $14.99 read live, rounded"
+   },
+   {
+    "text": "Claude picked the charcoal bag: the Moso Natural Air Purifying Bag",
+    "from": "claude.pick (the Air Purifying Bag line; shown as products.claude_pick, the 200 g bag)"
+   },
+   {
+    "text": "Fragrance-free, bamboo charcoal, one ingredient; reusable up to 2 years with an hour of sun a month",
+    "from": "criteria Maker specs, moso_200g"
+   },
+   {
+    "text": "\"These bamboo charcoal bags absorb odors passively without adding fragrance...\"",
+    "from": "NOT in subject.json. Claude's own stored answer (pick.why) for category 1cb5615a10b9 in C:/dev/intelligence-ranking/data/current/home-and-kitchen.jsonl: 'These bamboo charcoal bags absorb odors passively without adding fragrance or ozone, and you can recharge them in sunlight, which suits closets, cars, shoes, bathrooms and pet areas.' Its opening only: 'ozone' is not in the maker specs read and is not shown. The same record names Fresh Wave for stronger room-scale odors (picks_by_need), said in the description"
+   },
+   {
+    "text": "GPT picked the gel: the Fresh Wave Odor Removing Gel",
+    "from": "gpt.pick; products.gpt_pick (15 oz, Original)"
+   },
+   {
+    "text": "Plant-based, Safer Choice certified, its maker says; a typical jar lasts 30 to 60 days, the maker says; 15 oz jar, four scents, refills sold",
+    "from": "criteria Maker specs, freshwave_gel15"
+   },
+   {
+    "text": "\"An easy... gel for managing everyday household odors...\"",
+    "from": "NOT in subject.json. GPT's own stored answer for category 1cb5615a10b9 in C:/dev/intelligence-ranking/data/jury/us/jury.jsonl: 'An easy, electricity-free gel for managing everyday household odors in bathrooms, closets, and other small spaces.' Shortened: 'electricity-free' and 'closets' are not maker words read"
+   },
+   {
+    "text": "Gemini judged them blind, five times; A and B swapped at every ask",
+    "from": "judge.asks[*].chose and .A; judge.blind; judge.verdict (run of 2026-12-15)"
+   },
+   {
+    "text": "Moso. x5, 5 of 5",
+    "from": "judge.asks[*].chose"
+   },
+   {
+    "text": "Its first reason, every time: it costs less. $12.95 against $14.99",
+    "from": "judge.asks[*].reasons[0]: all five open on $12.95 against $14.99; asks 3, 4 and 5 add 'lasts up to two years instead of 30 to 60 days'; the quote is ask 3's"
+   },
+   {
+    "text": "Three asks of five added the two years. No smell was tested",
+    "from": "judge.asks[2..4].reasons[0]; the judge read a dossier"
+   },
+   {
+    "text": "Search: 1 Billion Models, 1billionmodels.com, product picks by AI",
+    "from": "C:/dev/intelligence-ranking/config/markets/en-US.site.json: brand.name, site_url, brand.descriptor"
+   },
+   {
+    "text": "We may earn a commission when you buy through our site.",
+    "from": "The site's affiliate disclosure (D-142, rule 6): the site earns a commission from store links; the video has no link."
+   },
+   {
+    "text": "copy: 1billionmodels.com/home-and-kitchen/heating-cooling-and-air-quality/deodorizers",
+    "from": "category.page_url, written without its scheme: the category's own page, where both picks are shown"
+   }
+  ]
+ }
+}

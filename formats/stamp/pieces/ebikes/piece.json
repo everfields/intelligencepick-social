@@ -1,0 +1,210 @@
+{
+ "slug": "ebikes",
+ "subject_file": "C:/dev/social-samples-2026-12-15/subjects/ebikes/subject.json",
+ "question": [
+  "A $1,999 Aventon,",
+  "or a $3,999 Specialized?"
+ ],
+ "claude": {
+  "photo": "aventon_level4rec_cutout.png",
+  "picked": "picked the Aventon:",
+  "name": "the Aventon<br>Level 4 REC,",
+  "price": "about $1,999",
+  "price_note": "regular; $1,799 on sale &middot; aventon.com, Dec 15, 2026",
+  "facts": [
+   [
+    "750W hub motor",
+    "throttle, up to 28 mph"
+   ],
+   [
+    "Rack and fenders included",
+    "up to 75 miles, Aventon says"
+   ]
+  ],
+  "quote": "&hellip;rack and fenders from an established brand with a parts and service network.",
+  "stamp": "AVENTON.",
+  "say": "Aventon.",
+  "credit": "Photo: Aventon"
+ },
+ "gpt": {
+  "photo": "specialized_vado2_40_cutout.png",
+  "picked": "picked the Specialized:",
+  "name": "the Specialized<br>Turbo Vado 4.0,",
+  "price": "about $3,999.99",
+  "price_note": "2nd generation; $3,499.99 on sale &middot; specialized.com, Dec 15, 2026",
+  "facts": [
+   [
+    "Mid-drive motor",
+    "70 Nm, assist up to 28 mph"
+   ],
+   [
+    "710Wh battery",
+    "up to 90 miles, Specialized says"
+   ],
+   [
+    "Lights, fenders, rack",
+    "and a motor lock in the app"
+   ]
+  ],
+  "quote": "Smooth mid-drive assistance, hydraulic disc brakes, integrated lights&hellip;",
+  "stamp": "SPECIALIZED.",
+  "say": "Specialized.",
+  "credit": "Photo: Specialized"
+ },
+ "judge": {
+  "a_is": [
+   "claude",
+   "gpt",
+   "claude",
+   "gpt",
+   "claude"
+  ],
+  "blind_note": "Blind: not told which AI picked which",
+  "swap_note": "A and B swapped each time. Same answer.",
+  "votes": [
+   "claude",
+   "claude",
+   "claude",
+   "claude",
+   "claude"
+  ]
+ },
+ "reason": {
+  "lead": "Its first reason, every time:",
+  "big": "half<br>the price.",
+  "compare": [
+   "$1,999",
+   "<br>$3,999.99"
+  ],
+  "quote": "Costs half as much ($1,999 vs. $3,999.99) while offering comparable 28 mph assist, range, and commuter accessories.",
+  "note": "Gemini, in its own words. Both are regular prices; that day Aventon asked $1,799 and Specialized $3,499.99. No bike was ridden."
+ },
+ "pick": {
+  "brand": "Aventon",
+  "rest": "Level 4 REC.",
+  "price": "about $1,999",
+  "price_note": "regular; $1,799 on sale, aventon.com, Dec 15, 2026"
+ },
+ "disclosure": "AI-made. Synthetic voices.<br>No bike was ridden.",
+ "say": {
+  "n1": "A nineteen ninety-nine Aventon, or a thirty-nine ninety-nine Specialized?",
+  "n2": "We asked two AIs.",
+  "n3": "Claude picked the Aventon: |the Aventon Level four REC, |about two thousand dollars.",
+  "n4": "GPT picked the Specialized: |the Turbo Vado four point oh, |about four thousand.",
+  "n5": "So a third AI, Gemini, |judged them blind. |Five times.",
+  "n6": "Its first reason, every time: |half the price.",
+  "n7": "The pick: |Aventon Level four REC.",
+  "n8": "Search: |one billion models, dot com."
+ },
+ "copy": {
+  "youtube_title": "E-bike: $1,999 Aventon or $3,999 Specialized? | 1billionmodels.com",
+  "youtube_description": "A commuter e-bike: a $1,999 Aventon or a $3,999 Specialized? Claude picked the Aventon Level 4 REC, a 750W hub-motor commuter with rack and fenders. GPT picked the Specialized Turbo Vado 4.0, a mid-drive; the maker now sells its second generation, the Turbo Vado 2 4.0. A third AI, Gemini, judged them blind five times: Aventon, 5 of 5. Its first reason every time: half the price.\nBoth picks on 1 Billion Models, product picks by AI: 1billionmodels.com/sports-and-outdoors/outdoor-recreation/cycling-equipment/bikes/adult-electric-bicycles\nAI-made, synthetic voices. No bike was ridden. Prices are approximate, read on the makers' sites on Dec 15, 2026: about $1,999 for the Aventon (on sale at $1,799 that day) and about $3,999.99 for the Specialized (on sale at $3,499.99). We may earn a commission when you buy through our site.",
+  "tiktok_caption": "A $1,999 Aventon hub motor or a $3,999 Specialized mid-drive for the commute? Two AIs disagreed, so a third judged them blind. Five times. Same answer, and it went for the bike at half the price.\nAI-made by 1 Billion Models. We may earn a commission when you buy through our site. Both picks: 1billionmodels.com/sports-and-outdoors/outdoor-recreation/cycling-equipment/bikes/adult-electric-bicycles\n#ebike #commute #ai"
+ },
+ "sources": {
+  "data": "social-samples-2026-12-15/subjects/ebikes/subject.json (prices and judge run of 2026-12-15, see company/social/stamp/READY-2026-12-15.md): every fact on screen or spoken is a field of that file, except the two models' quotes, which come from the site's stored answers (see facts)",
+  "page": "https://1billionmodels.com/sports-and-outdoors/outdoor-recreation/cycling-equipment/bikes/adult-electric-bicycles",
+  "photos": [
+   {
+    "used_as": "Aventon Level 4 REC Ebike (Claude's pick)",
+    "file": "aventon_level4rec_cutout.png, from subjects/ebikes/photos/claude_aventon_level4rec_side.jpg",
+    "maker": "Aventon",
+    "url": "https://cdn.shopify.com/s/files/1/1520/2468/files/Level-4-SO-REC-Mate-Black-01.jpg?v=1774046241",
+    "page": "https://www.aventon.com/products/level-4-rec-ebike",
+    "fetched": "2026-12-15",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Cut out of its plain white ground with format/cutout.py (alpha only, no pixel of the bike changed), cropped to its bounds, resized.",
+    "credit_on_screen": "Photo: Aventon"
+   },
+   {
+    "used_as": "Specialized Turbo Vado 2 4.0 (GPT's pick)",
+    "file": "specialized_vado2_40_cutout.png, from subjects/ebikes/photos/gpt_specialized_vado2_40_hero.png",
+    "maker": "Specialized",
+    "url": "https://resources.specialized.com/image/95026-50_VADO-40-CALSUN-ORGZST_HERO-SQUARE?q=90&w=2000&h=2880&fit=max&fm=png",
+    "page": "https://www.specialized.com/us/en/turbo-vado-2-40/p/4274953",
+    "fetched": "2026-12-15",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Already on a transparent ground in the maker's PNG; cropped to its bounds with format/cutout.py (alpha only, no pixel of the bike changed), resized. The maker's faint floor shadow stays under the wheels.",
+    "credit_on_screen": "Photo: Specialized"
+   }
+  ],
+  "prices": [
+   {
+    "product": "Aventon Level 4 REC Ebike",
+    "shown": "about $1,999",
+    "spoken": "about two thousand dollars",
+    "source": "https://www.aventon.com/products/level-4-rec-ebike",
+    "date": "2026-12-15",
+    "note": "read live on the maker's own page; Add to Cart shown; also sold at bike shops; on sale at $1,799.00 that day",
+    "as_in_subject_file": "about $1,999.00 (regular, maker price, read live 2026-12-15; on sale at $1,799.00 on the maker page)"
+   },
+   {
+    "product": "Specialized Turbo Vado 2 4.0",
+    "shown": "about $3,999.99",
+    "spoken": "about four thousand",
+    "source": "https://www.specialized.com/us/en/turbo-vado-2-40/p/4274953",
+    "date": "2026-12-15",
+    "note": "read live on the maker's own page; JSON-LD InStock; ship to home not available, in-store pickup; on sale at $3,499.99 that day",
+    "as_in_subject_file": "about $3,999.99 (regular, maker price, read live 2026-12-15; on sale at $3,499.99 on the maker page)"
+   }
+  ],
+  "facts": [
+   {
+    "text": "A $1,999 Aventon, or a $3,999 Specialized?",
+    "from": "buyer_question, shortened: 'A commuter e-bike: a $1,999 Aventon or a $3,999 Specialized?'; both regular prices read live ($3,999.99 shown as $3,999)"
+   },
+   {
+    "text": "Claude picked the Aventon: the Aventon Level 4 REC",
+    "from": "claude.pick (the Level line; shown as products.claude_pick, the Level 4 REC, the line's current commuter)"
+   },
+   {
+    "text": "750W hub motor, throttle, up to 28 mph; rack and fenders included; up to 75 miles, Aventon says",
+    "from": "criteria Maker specs, aventon_level4rec (range: the maker's estimate, Eco mode, 165 lb rider, flat road)"
+   },
+   {
+    "text": "\"...rack and fenders from an established brand with a parts and service network.\"",
+    "from": "NOT in subject.json. Claude's own stored answer (pick.why) for category f35d7ad82bda in C:/dev/intelligence-ranking/data/current/sports-and-outdoors.jsonl: 'A well-equipped commuter e-bike with integrated lights, rack and fenders from an established brand with a parts and service network.' Its end only: 'integrated lights' is not in the maker specs read and is not shown; the 2,000+ bike shops are"
+   },
+   {
+    "text": "GPT picked the Specialized: the Turbo Vado 4.0; 2nd generation",
+    "from": "gpt.pick ('Specialized Turbo Vado 4.0'); products.gpt_pick is the maker's current Turbo Vado 2 4.0, said in the small line and the description"
+   },
+   {
+    "text": "Mid-drive motor, 70 Nm, assist up to 28 mph; 710Wh battery, up to 90 miles, Specialized says; lights, fenders, rack and a motor lock in the app",
+    "from": "criteria Maker specs, specialized_vado2_40"
+   },
+   {
+    "text": "\"Smooth mid-drive assistance, hydraulic disc brakes, integrated lights...\"",
+    "from": "NOT in subject.json. GPT's own stored answer for category f35d7ad82bda in C:/dev/intelligence-ranking/data/jury/us/jury.jsonl: 'Smooth mid-drive assistance, hydraulic disc brakes, integrated lights, and practical cargo capability make it a versatile everyday commuter.' Its opening: each is a maker spec"
+   },
+   {
+    "text": "Gemini judged them blind, five times; A and B swapped at every ask",
+    "from": "judge.asks[*].chose and .A; judge.blind; judge.verdict (run of 2026-12-15)"
+   },
+   {
+    "text": "Aventon. x5, 5 of 5",
+    "from": "judge.asks[*].chose"
+   },
+   {
+    "text": "Its first reason, every time: half the price. $1,999 against $3,999.99",
+    "from": "judge.asks[*].reasons[0]: all five open on the Aventon costing half as much; the quote is ask 1's"
+   },
+   {
+    "text": "Both are regular prices; that day Aventon asked $1,799 and Specialized $3,499.99. No bike was ridden",
+    "from": "products.*.price (regular, with the sale prices on the maker pages); the judge read a dossier"
+   },
+   {
+    "text": "Search: 1 Billion Models, 1billionmodels.com, product picks by AI",
+    "from": "C:/dev/intelligence-ranking/config/markets/en-US.site.json: brand.name, site_url, brand.descriptor"
+   },
+   {
+    "text": "We may earn a commission when you buy through our site.",
+    "from": "The site's affiliate disclosure (D-142, rule 6): the site earns a commission from store links; the video has no link."
+   },
+   {
+    "text": "copy: 1billionmodels.com/sports-and-outdoors/outdoor-recreation/cycling-equipment/bikes/adult-electric-bicycles",
+    "from": "category.page_url, written without its scheme: the category's own page, where both picks are shown"
+   }
+  ]
+ }
+}
