@@ -1,0 +1,206 @@
+{
+ "slug": "ph-meters",
+ "subject_file": "C:/dev/social-samples-2026-12-15/subjects/ph-meters/subject.json",
+ "question": [
+  "A $110 pH tester kit,",
+  "or a $99 pH pen?"
+ ],
+ "claude": {
+  "photo": "apera_ph60_cutout.png",
+  "picked": "picked the kit:",
+  "name": "the Apera PH60<br>Pocket pH Tester,",
+  "price": "about $110",
+  "price_note": "kit with 3 buffers &middot; aperainst.com, Dec 15, 2026",
+  "facts": [
+   [
+    "Replaceable probe",
+    "lead-free glass, its maker says"
+   ],
+   [
+    "&plusmn;0.01 pH",
+    "3-point calibration, IP67"
+   ]
+  ],
+  "quote": "A waterproof pen with&hellip; automatic temperature compensation and a replaceable probe&hellip;",
+  "stamp": "APERA.",
+  "say": "Apera.",
+  "credit": "Photo: Apera"
+ },
+ "gpt": {
+  "photo": "bluelab_penph_cutout.png",
+  "picked": "picked the pen:",
+  "name": "the Bluelab<br>pH Pen,",
+  "price": "about $99",
+  "price_note": "PENPH &middot; bluelab.com, Dec 15, 2026",
+  "facts": [
+   [
+    "Double-junction probe",
+    "not replaceable, its maker's table says"
+   ],
+   [
+    "2-point calibration",
+    "with a 30-day reminder"
+   ],
+   [
+    "Waterproof",
+    "and it floats; 1-year warranty"
+   ]
+  ],
+  "quote": "Waterproof construction&hellip; and a clear display make routine nutrient-solution pH checks straightforward.",
+  "stamp": "BLUELAB.",
+  "say": "Bluelab.",
+  "credit": "Photo: Bluelab"
+ },
+ "judge": {
+  "a_is": [
+   "claude",
+   "gpt",
+   "claude",
+   "gpt",
+   "claude"
+  ],
+  "blind_note": "Blind: not told which AI picked which",
+  "swap_note": "A and B swapped each time. Same answer.",
+  "votes": [
+   "claude",
+   "claude",
+   "claude",
+   "claude",
+   "claude"
+  ]
+ },
+ "reason": {
+  "lead": "Its first reason, every time:",
+  "big": "a probe<br>you can<br>replace.",
+  "quote": "Includes a replaceable pH probe for longer lifespan, whereas the Bluelab pen's probe cannot be replaced.",
+  "note": "Gemini, in its own words. All five asks also said the kit costs $11 more. It judged the makers' specs and prices; no water was tested."
+ },
+ "pick": {
+  "brand": "Apera",
+  "rest": "PH60 pH Tester Kit.",
+  "price": "about $110",
+  "price_note": "kit, aperainst.com, Dec 15, 2026"
+ },
+ "disclosure": "AI-made. Synthetic voices.<br>No water was tested.",
+ "say": {
+  "n1": "A hundred and ten dollar pH tester kit, or a ninety-nine dollar pH pen?",
+  "n2": "We asked two AIs.",
+  "n3": "Claude picked the kit: |the Apera PH60 pocket tester, |about a hundred and ten dollars.",
+  "n4": "GPT picked the pen: |the Bluelab pH Pen, |about ninety-nine.",
+  "n5": "So a third AI, Gemini, |judged them blind. |Five times.",
+  "n6": "Its first reason, every time: |a probe you can replace.",
+  "n7": "The pick: |Apera PH60.",
+  "n8": "Search: |one billion models, dot com."
+ },
+ "copy": {
+  "youtube_title": "pH meter: a $110 Apera kit or a $99 Bluelab pen? | 1billionmodels.com",
+  "youtube_description": "Checking pH in a hydroponic reservoir: a $110 pocket tester kit or a $99 pH pen? Claude picked the Apera Instruments PH60 (the kit with pH 4, 7 and 10 buffers), GPT picked the Bluelab pH Pen. A third AI, Gemini, judged them blind five times: Apera, 5 of 5. Every first reason was the probe: the PH60's can be replaced, and Bluelab's own comparison table lists the pH Pen's probe as not replaceable. All five asks also said the kit costs $11 more. Claude also names a Bluelab Combo Meter for pH, EC and temperature in one device.\nBoth picks on 1 Billion Models, product picks by AI: 1billionmodels.com/patio-lawn-and-garden/gardening-and-lawn-care/indoor-gardening-and-hydroponics/hydroponic-ph-testing-and-control\nAI-made, synthetic voices. No water was tested. Prices are approximate, read on the makers' sites on Dec 15, 2026: about $110 for the Apera PH60 kit and about $99 for the Bluelab pH Pen. We may earn a commission when you buy through our site.",
+  "tiktok_caption": "Two AIs split on a pH meter for a hydroponic grow: the $110 Apera PH60 kit or the $99 Bluelab pen. A blind third AI picked the same one five times, for the part Bluelab lists as not replaceable on its pen: the probe.\nAI-made by 1 Billion Models. We may earn a commission when you buy through our site. Both picks: 1billionmodels.com/patio-lawn-and-garden/gardening-and-lawn-care/indoor-gardening-and-hydroponics/hydroponic-ph-testing-and-control\n#hydroponics #indoorgarden #ai"
+ },
+ "sources": {
+  "data": "social-samples-2026-12-15/subjects/ph-meters/subject.json (prices and judge run of 2026-12-15, see company/social/stamp/READY-2026-12-15.md): every fact on screen or spoken is a field of that file, except the two models' quotes, which come from the site's stored answers (see facts)",
+  "page": "https://1billionmodels.com/patio-lawn-and-garden/gardening-and-lawn-care/indoor-gardening-and-hydroponics/hydroponic-ph-testing-and-control",
+  "photos": [
+   {
+    "used_as": "Apera Instruments PH60 Premium Pocket pH Tester (Claude's pick)",
+    "file": "apera_ph60_cutout.png, from subjects/ph-meters/photos/claude_apera_ph60_main.jpg",
+    "maker": "Apera Instruments",
+    "url": "https://zmedia.zoeysite.com/zcom-media/sites/a0i0L00000VJHGsQAP/media/catalog/product/p/h/ph60-main.jpg",
+    "page": "https://aperainst.com/ph60-premium-waterproof-ph-tester-ph-meter-with-replaceable-probe-and-blacklight-apera-instruments",
+    "fetched": "2026-12-15",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Cut out of its plain white ground with format/cutout.py (alpha only, no pixel of the tester changed), cropped to its bounds, then set on a wider transparent canvas so its credit clears the networks' buttons; resized. The clear probe guard is partly see-through, as in the photo. The photo shows the tester; the kit's buffers and case are not pictured.",
+    "credit_on_screen": "Photo: Apera (Apera Instruments; shortened so it clears the networks' buttons)"
+   },
+   {
+    "used_as": "Bluelab pH Pen, PENPH (GPT's pick)",
+    "file": "bluelab_penph_cutout.png, from subjects/ph-meters/photos/gpt_bluelab_penph.png",
+    "maker": "Bluelab",
+    "url": "https://cdn.shopify.com/s/files/1/0652/9758/0150/files/PENPH.png?v=1756853026",
+    "page": "https://bluelab.com/products/bluelab-ph-pen",
+    "fetched": "2026-12-15",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "Already on a transparent ground in the maker's PNG; cropped to its bounds with format/cutout.py (alpha only, no pixel of the pen changed), then set on a wider transparent canvas so its credit clears the networks' buttons; resized.",
+    "credit_on_screen": "Photo: Bluelab"
+   }
+  ],
+  "prices": [
+   {
+    "product": "Apera Instruments PH60 Premium Pocket pH Tester Kit (SKU AI311)",
+    "shown": "about $110",
+    "spoken": "about a hundred and ten dollars",
+    "source": "https://aperainst.com/ph60-premium-waterproof-ph-tester-ph-meter-with-replaceable-probe-and-blacklight-apera-instruments",
+    "date": "2026-12-15",
+    "note": "read live on the maker's own page: $110.00, ADD TO CART shown; no sale noted in the subject file",
+    "as_in_subject_file": "about $110.00 (maker price, read live 2026-12-15)"
+   },
+   {
+    "product": "Bluelab pH Pen (PENPH)",
+    "shown": "about $99",
+    "spoken": "about ninety-nine",
+    "source": "https://bluelab.com/products/bluelab-ph-pen",
+    "date": "2026-12-15",
+    "note": "read live on the maker's own page: Shopify price 9900, JSON-LD 99.00 USD InStock; no sale noted in the subject file",
+    "as_in_subject_file": "about $99.00 (maker price, read live 2026-12-15)"
+   }
+  ],
+  "facts": [
+   {
+    "text": "A $110 pH tester kit, or a $99 pH pen?",
+    "from": "buyer_question, shortened: 'Testing pH for a hydroponic grow: a $110 Apera kit or a $99 Bluelab pen?'; $110.00 and $99.00 read live"
+   },
+   {
+    "text": "Claude picked the kit: the Apera PH60 Pocket pH Tester",
+    "from": "claude.pick (Apera Instruments PH60, sku); shown as products.claude_pick, the PH60 kit AI311"
+   },
+   {
+    "text": "Replaceable probe, lead-free glass; plus or minus 0.01 pH, 3-point calibration, IP67; kit with 3 buffers",
+    "from": "criteria Maker specs, apera_ph60"
+   },
+   {
+    "text": "\"A waterproof pen with... automatic temperature compensation and a replaceable probe...\"",
+    "from": "NOT in subject.json. Claude's own stored answer (pick.why) for category 914b4a030f0b in data/current/patio-lawn-and-garden.jsonl: 'A waterproof pen with 0.01 resolution, automatic temperature compensation and a replaceable probe, so it stays accurate and usable for years of reservoir checks.' Shortened: '0.01 resolution' is not a maker word read (the maker states 0.01 accuracy). The same record names a Bluelab Combo Meter for pH, EC and temperature in one device (picks_by_need), said in the description"
+   },
+   {
+    "text": "GPT picked the pen: the Bluelab pH Pen",
+    "from": "gpt.pick; products.gpt_pick (PENPH)"
+   },
+   {
+    "text": "Double-junction probe, not replaceable, its maker's table says; 2-point calibration with a 30-day reminder; waterproof and it floats; 1-year warranty",
+    "from": "criteria Maker specs, bluelab_penph; warranty from the maker's comparison table (spec file)"
+   },
+   {
+    "text": "\"Waterproof construction... and a clear display make routine nutrient-solution pH checks straightforward.\"",
+    "from": "NOT in subject.json. GPT's own stored answer for category 914b4a030f0b in data/jury/us/jury.jsonl: 'Waterproof construction, automatic temperature compensation, and a clear display make routine nutrient-solution pH checks straightforward.' Shortened: automatic temperature compensation is not in the Bluelab specs read"
+   },
+   {
+    "text": "Gemini judged them blind, five times; A and B swapped at every ask",
+    "from": "judge.asks[*].chose and .A; judge.blind; judge.verdict (run of 2026-12-15)"
+   },
+   {
+    "text": "Apera. x5, 5 of 5",
+    "from": "judge.asks[*].chose"
+   },
+   {
+    "text": "Its first reason, every time: a probe you can replace",
+    "from": "judge.asks[*].reasons[0]: all five name the PH60's replaceable probe against the pen's non-replaceable one; the quote is ask 2's"
+   },
+   {
+    "text": "All five asks also said the kit costs $11 more. No water was tested",
+    "from": "judge.asks[*].reasons[2]: each ends 'for only $11 more'; the judge read a dossier"
+   },
+   {
+    "text": "Search: 1 Billion Models, 1billionmodels.com, product picks by AI",
+    "from": "config/markets/en-US.site.json: brand.name, site_url, brand.descriptor"
+   },
+   {
+    "text": "We may earn a commission when you buy through our site.",
+    "from": "The site's affiliate disclosure (D-142, rule 6): the site earns a commission from store links; the video has no link."
+   },
+   {
+    "text": "copy: 1billionmodels.com/patio-lawn-and-garden/gardening-and-lawn-care/indoor-gardening-and-hydroponics/hydroponic-ph-testing-and-control",
+    "from": "category.page_url, written without its scheme: the category's own page, where both picks are shown"
+   }
+  ]
+ }
+}
