@@ -1,0 +1,22 @@
+{
+  "id": "2026-W52-answer-crayola-super-mario-kids-crayons-novelty-youtube",
+  "network": "youtube",
+  "format": "answer",
+  "batch": "2026-W52",
+  "media": {
+    "file": "2026-W52-answer-crayola-super-mario-kids-crayons-novelty.mp4",
+    "sha256": "6eb4710e1d5cd4b65bd590ccb93dcece9ed6bdba97efb60367dab5c2b91f7527",
+    "kind": "video"
+  },
+  "caption": "Crayola announced four Super Mario art sets, made with Nintendo, on November 23. On December 15 none was on sale at any store we read: crayola.com lists them with no price and no store, says the rollout at major US retailers begins this December, and plans full distribution for early 2027. Only the 58-piece Art Case has crayons; the 96-page coloring book comes without any. Each set, its page and the day we checked: https://1billionmodels.com/radar/crayola-super-mario/kids-crayons?src=youtube&utm_source=youtube&utm_medium=short&utm_campaign=novelty&utm_content=crayola-super-mario-kids-crayons\n\n#crayola #supermario #coloring\n\nIndependent: not made or paid for by Crayola or Nintendo. The AI pick (Claude Opus 5.5) was made with no web access; nobody tested these products. Synthetic voice. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "Crayola Super Mario: the four sets, what is in each, and where to buy them",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-19T13:00:01Z",
+  "latest": "2027-01-15T00:00:00Z"
+}
