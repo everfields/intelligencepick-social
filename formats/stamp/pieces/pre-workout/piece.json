@@ -1,0 +1,210 @@
+{
+ "slug": "pre-workout",
+ "subject_file": "C:/dev/social-samples-2026-12-16/subjects/pre-workout/subject.json",
+ "question": [
+  "A $50 tub of pre-workout,",
+  "or a $28 one?"
+ ],
+ "claude": {
+  "photo": "legion_pulse_cutout.png",
+  "credit": "Photo: Legion",
+  "picked": "picked the pricier one:",
+  "name": "Legion Pulse,<br>20 servings,",
+  "price": "about $49.99",
+  "price_note": "listed (a one-time order shows $39.99 today) &middot; legionathletics.com, Dec 16, 2026",
+  "facts": [
+   [
+    "350 mg",
+    "caffeine a serving, the maker lists"
+   ],
+   [
+    "$2.50",
+    "a serving: 20 servings a tub"
+   ]
+  ],
+  "quote": "&hellip;its full formula with no proprietary blend&hellip;",
+  "stamp": "LEGION.",
+  "say": "Legion."
+ },
+ "gpt": {
+  "photo": "on_gold_pre_cutout.png",
+  "credit": "Photo: Optimum Nutrition",
+  "picked": "picked the cheaper one:",
+  "name": "Optimum Nutrition<br>Gold Standard Pre-Workout,",
+  "price": "about $28.49",
+  "price_note": "optimumnutrition.com, Dec 16, 2026",
+  "facts": [
+   [
+    "175 mg",
+    "caffeine a serving, the maker lists"
+   ],
+   [
+    "$0.94",
+    "a serving: 30 servings a tub"
+   ]
+  ],
+  "quote": "A straightforward formula with moderate caffeine&hellip;",
+  "stamp": "OPTIMUM NUTRITION.",
+  "say": "Optimum Nutrition."
+ },
+ "judge": {
+  "a_is": [
+   "claude",
+   "gpt",
+   "claude",
+   "gpt",
+   "claude"
+  ],
+  "blind_note": "Blind: not told which AI picked which",
+  "swap_note": "A and B swapped each time. Same answer.",
+  "votes": [
+   "gpt",
+   "gpt",
+   "gpt",
+   "gpt",
+   "gpt"
+  ]
+ },
+ "reason": {
+  "lead": "Its first reason, every time:",
+  "big": "less than half<br>the price a serving.",
+  "compare": [
+   "$0.94",
+   "<br>$2.50"
+  ],
+  "quote": "Costs far less at $28.49 for 30 servings ($0.94/serving) versus $49.99 for 20 servings ($2.50/serving).",
+  "note": "Gemini, in its own words. Its second reason, every time: the lower caffeine. It judged the makers' labels and prices; no supplement was taken."
+ },
+ "pick": {
+  "brand": "Optimum Nutrition",
+  "rest": "Gold Standard Pre-Workout.",
+  "price": "about $28.49",
+  "price_note": "optimumnutrition.com, Dec 16, 2026"
+ },
+ "disclosure": "AI-made. Synthetic voices.<br>No supplement was tested.",
+ "say": {
+  "n1": "A fifty dollar tub of pre-workout, or a twenty-eight dollar one?",
+  "n2": "We asked two AIs.",
+  "n3": "Claude picked the pricier one: |Legion Pulse, |about fifty.",
+  "n4": "GPT picked the cheaper one: |Optimum Nutrition Gold Standard, |about twenty-eight.",
+  "n5": "So a third AI, Gemini, |judged them blind. |Five times.",
+  "n6": "Its first reason, every time: |less than half the price a serving.",
+  "n7": "The pick: |Optimum Nutrition Gold Standard.",
+  "n8": "Search: |one billion models, dot com."
+ },
+ "copy": {
+  "youtube_title": "Pre-workout: $50 Legion or $28 Gold Standard? | 1billionmodels.com",
+  "youtube_description": "A tub of pre-workout: $50 or $28? Claude picked Legion Pulse, GPT picked Optimum Nutrition Gold Standard Pre-Workout. A third AI, Gemini, judged them blind five times: Optimum Nutrition, 5 of 5. Its first reason every time was the price a serving ($0.94 against $2.50); its second, the lower caffeine (175 mg against 350 mg a serving, the makers list).\nBoth picks on 1 Billion Models, product picks by AI: 1billionmodels.com/health-and-household/sports-nutrition-products/sports-nutrition-pre-workout-products\nClaude named the Pulse line; the tub priced is the 20-serving Pulse with caffeine.\nAI-made, synthetic voices. No supplement was tested, and this is not health advice. Prices are approximate, read on the makers' sites on Dec 16, 2026: about $49.99 listed for Legion Pulse (20 servings; a one-time order showed $39.99 that day), and about $28.49 for Optimum Nutrition Gold Standard Pre-Workout (30 servings). We may earn a commission when you buy through our site.",
+  "tiktok_caption": "One has 350 mg of caffeine a serving, the other 175 mg, the makers list. Claude took Legion Pulse, GPT took Optimum Nutrition, and a blind judge picked the same one five times.\nAI-made by 1 Billion Models. Not health advice. We may earn a commission when you buy through our site. Both picks: 1billionmodels.com/health-and-household/sports-nutrition-products/sports-nutrition-pre-workout-products\n#preworkout #gym #ai"
+ },
+ "sources": {
+  "data": "social-samples-2026-12-16/subjects/pre-workout/subject.json (prices read live and judge run on 2026-12-16): every fact on screen or spoken is a field of that file or of facts.json beside it",
+  "page": "https://1billionmodels.com/health-and-household/sports-nutrition-products/sports-nutrition-pre-workout-products",
+  "photos": [
+   {
+    "used_as": "Legion Pulse Pre-Workout, Strawberry Blast, 20 servings (Claude's pick)",
+    "file": "legion_pulse_cutout.png, from subjects/pre-workout/photos/legion_pulse.png",
+    "maker": "Legion Athletics",
+    "url": "https://legionathletics.com/wp-content/uploads/2025/09/Pulse-20S-STRW-BLAST-B-USA-1000x1000-Roman-Berezecky.png",
+    "page": "https://legionathletics.com/products/supplements/pulse-pre-workout/",
+    "fetched": "2026-12-16",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "The maker's PNG on a transparent ground (the page's og:image), converted from palette to RGBA and cropped to its bounds with format/cutout.py. Alpha only, no pixel of the product changed.",
+    "credit_on_screen": "Photo: Legion"
+   },
+   {
+    "used_as": "Optimum Nutrition Gold Standard Pre-Workout Powder, Fruit Punch, 30 servings (GPT's pick)",
+    "file": "on_gold_pre_cutout.png, from subjects/pre-workout/photos/on_gold_pre.png",
+    "maker": "Optimum Nutrition",
+    "url": "https://cdn.shopify.com/s/files/1/0794/9991/9627/files/on-1146471_Image_01.png?v=1755790955",
+    "page": "https://www.optimumnutrition.com/en-us/products/gold-standard-pre-workout-powder",
+    "fetched": "2026-12-16",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "The maker's PNG on a transparent ground (the page's og:image), cropped to its bounds with format/cutout.py. Alpha only, no pixel of the product changed.",
+    "credit_on_screen": "Photo: Optimum Nutrition"
+   }
+  ],
+  "prices": [
+   {
+    "product": "Legion Pulse Pre-Workout (20 servings, with caffeine)",
+    "shown": "about $49.99",
+    "spoken": "about fifty",
+    "source": "https://legionathletics.com/products/supplements/pulse-pre-workout/",
+    "date": "2026-12-16",
+    "note": "listed price, the one the judge saw, read live on the maker's store (JSON-LD offers 49.99 InStock); the page offers 20% off a one-time order ($39.99) and 25% off a subscription ($37.49), said in the small line and the description",
+    "as_in_subject_file": "about $49.99 (maker price, read live 2026-12-16)"
+   },
+   {
+    "product": "Optimum Nutrition Gold Standard Pre-Workout Powder (30 servings)",
+    "shown": "about $28.49",
+    "spoken": "about twenty-eight",
+    "source": "https://www.optimumnutrition.com/en-us/products/gold-standard-pre-workout-powder",
+    "date": "2026-12-16",
+    "note": "read live on the maker's store; the page labels it 'Sale price' but the product JSON has no compare-at price, so it is the regular price",
+    "as_in_subject_file": "about $28.49 (maker price, read live 2026-12-16)"
+   }
+  ],
+  "facts": [
+   {
+    "text": "A $50 tub of pre-workout, or a $28 one?",
+    "from": "buyer_question: 'A pre-workout powder: a $50 tub of Legion Pulse or a $28 tub of Optimum Nutrition Gold Standard?'; $49.99 is said as $50, $28.49 as $28"
+   },
+   {
+    "text": "Claude picked the pricier one: Legion Pulse, 20 servings",
+    "from": "claude.pick ('Legion Pulse', line level); products.claude_pick; criteria Price (regular): $49.99 against $28.49"
+   },
+   {
+    "text": "350 mg caffeine a serving, the maker lists; $2.50 a serving, 20 servings a tub",
+    "from": "criteria Maker specs, legion_pulse ('20 servings per tub ($2.50 a serving at the regular price)', 'Caffeine: 350 mg per serving'); $49.99 / 20 = $2.50"
+   },
+   {
+    "text": "\"...its full formula with no proprietary blend...\"",
+    "from": "Claude's stored why for the category, a fragment: 'Pulse lists its full formula with no proprietary blend, and its citrulline, beta-alanine and caffeine are dosed near the amounts used in research...'; the research claim is not shown"
+   },
+   {
+    "text": "GPT picked the cheaper one: Optimum Nutrition Gold Standard Pre-Workout",
+    "from": "gpt.pick; products.gpt_pick; criteria Price (regular)"
+   },
+   {
+    "text": "175 mg caffeine a serving, the maker lists; $0.94 a serving, 30 servings a tub",
+    "from": "criteria Maker specs, on_gold_pre ('30 servings per tub ($0.94 a serving)', 'Caffeine: 175 mg per serving'); the page shows 'Price per serving: $0.94'"
+   },
+   {
+    "text": "\"A straightforward formula with moderate caffeine...\"",
+    "from": "GPT's stored why (data/jury/us/jury.jsonl), the start of its sentence: 'A straightforward formula with moderate caffeine, creatine, and beta-alanine from an established sports nutrition brand.'"
+   },
+   {
+    "text": "Gemini judged them blind, five times; A and B swapped at every ask",
+    "from": "judge.asks[*].chose and .A; judge.blind; judge.verdict (run of 2026-12-16 on the live prices)"
+   },
+   {
+    "text": "OPTIMUM NUTRITION. x5, 5 of 5",
+    "from": "judge.asks[*].chose"
+   },
+   {
+    "text": "Its first reason, every time: less than half the price a serving ($0.94 vs $2.50)",
+    "from": "judge.asks[*].reasons[0]: all five put the price first, four of them per serving; $0.94 is less than half of $2.50; the quote is ask 3's, which names both totals"
+   },
+   {
+    "text": "Its second reason, every time: the lower caffeine",
+    "from": "judge.asks[*].reasons[1]: all five name the 175 mg dose against 350 mg"
+   },
+   {
+    "text": "It judged the makers' labels and prices; no supplement was taken",
+    "from": "honesty: the judge read a dossier of maker facts, prices and specs"
+   },
+   {
+    "text": "Search: 1 Billion Models, 1billionmodels.com, product picks by AI",
+    "from": "C:/dev/intelligence-ranking/config/markets/en-US.site.json: brand.name, site_url, brand.descriptor"
+   },
+   {
+    "text": "We may earn a commission when you buy through our site.",
+    "from": "The site's affiliate disclosure (D-142, rule 6): the site earns a commission from store links; the video has no link."
+   },
+   {
+    "text": "copy: 1billionmodels.com/health-and-household/sports-nutrition-products/sports-nutrition-pre-workout-products",
+    "from": "category.page_url, written without its scheme: the category's own page, where both picks are shown (read live 2026-12-16, status 200, noindex, follow)"
+   }
+  ]
+ }
+}
