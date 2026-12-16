@@ -40,7 +40,8 @@
       "title": "youtube: 0.0 days of posts left"
     },
     "unread-pinterest": {
-      "cleared": false,
+      "cleared": true,
+      "cleared_at": "2026-12-16T00:43:51Z",
       "sent_at": "2026-12-15T23:20:12Z",
       "title": "pinterest: its public feed cannot be read"
     }
