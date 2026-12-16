@@ -1,0 +1,214 @@
+{
+ "slug": "ebook-lights",
+ "subject_file": "C:/dev/social-samples-2026-12-16/subjects/ebook-lights/subject.json",
+ "question": [
+  "A $40 neck reading light,",
+  "or a $20 clip-on?"
+ ],
+ "claude": {
+  "photo": "glocusent_original_cutout.png",
+  "credit": "Photo: Glocusent",
+  "picked": "picked the neck light:",
+  "name": "the Glocusent<br>Neck Reading Light,",
+  "price": "about $40",
+  "price_note": "regular (on sale at $24.79) &middot; glocusent.com, Dec 16, 2026",
+  "facts": [
+   [
+    "Up to 80 hours",
+    "on one USB-C charge, one head on, its maker says"
+   ],
+   [
+    "3 color temps",
+    "and 3 brightness levels"
+   ]
+  ],
+  "quote": "&hellip;hands-free, even light for readers without a built-in front light&hellip;",
+  "stamp": "GLOCUSENT.",
+  "say": "Glocusent."
+ },
+ "gpt": {
+  "photo": "xtraflex2_cutout.png",
+  "credit": "Photo: Mighty Bright",
+  "picked": "picked the clip-on:",
+  "name": "the Mighty Bright<br>XtraFlex2,",
+  "price": "about $20",
+  "price_note": "mightybright.com, Dec 16, 2026",
+  "facts": [
+   [
+    "3 AAA batteries",
+    "up to 40 hours, its maker says"
+   ],
+   [
+    "20 lumens",
+    "2 light levels, an 8-inch gooseneck"
+   ]
+  ],
+  "quote": "Its flexible neck and two brightness settings&hellip;",
+  "stamp": "MIGHTY BRIGHT.",
+  "say": "Mighty Bright."
+ },
+ "judge": {
+  "a_is": [
+   "claude",
+   "gpt",
+   "claude",
+   "gpt",
+   "claude"
+  ],
+  "blind_note": "Blind: not told which AI picked which",
+  "swap_note": "A and B swapped each time. Same answer.",
+  "votes": [
+   "claude",
+   "claude",
+   "claude",
+   "claude",
+   "claude"
+  ]
+ },
+ "reason": {
+  "lead": "Its first reason, every time:",
+  "big": "a battery<br>you<br>recharge.",
+  "quote": "USB-C rechargeable battery lasts up to 80 hours, avoiding the ongoing cost of disposable AAA batteries.",
+  "note": "Gemini, in its own words. All five also named the 3 color temperatures and 3 brightness levels. It judged the makers' specs and regular prices; no light was tested."
+ },
+ "pick": {
+  "brand": "Glocusent",
+  "rest": "Neck Reading Light.",
+  "price": "about $40",
+  "price_note": "regular, $24.79 on sale &middot; glocusent.com, Dec 16, 2026"
+ },
+ "disclosure": "AI-made. Synthetic voices.<br>No product was tested.",
+ "say": {
+  "n1": "A forty dollar neck reading light, or a twenty dollar clip-on?",
+  "n2": "We asked two AIs.",
+  "n3": "Claude picked the neck light: |Glocusent, |about forty dollars.",
+  "n4": "GPT picked the clip-on: |the Mighty Bright XtraFlex2, |about twenty.",
+  "n5": "So a third AI, Gemini, |judged them blind. |Five times.",
+  "n6": "Its first reason, every time: |a battery you recharge.",
+  "n7": "The pick: |the Glocusent neck light.",
+  "n8": "Search: |one billion models, dot com."
+ },
+ "copy": {
+  "youtube_title": "Book light: $40 Glocusent or $20 Mighty Bright? | 1billionmodels.com",
+  "youtube_description": "Reading a paper book, or an e-reader with no front light, in bed: a neck light or a clip-on? Claude picked Glocusent's Original LED Neck Reading Light, GPT picked the Mighty Bright XtraFlex2 Book Light. A third AI, Gemini, judged them blind five times: Glocusent, 5 of 5. Its first reason every time was the battery: USB-C rechargeable, up to 80 hours with one head on, against the XtraFlex2's 3 AAA batteries (up to 40 hours, the makers say). All five also named its 3 color temperatures and 3 brightness levels, against 2 levels of white light.\nBoth picks on 1 Billion Models, product picks by AI: 1billionmodels.com/electronics/ebook-readers-and-accessories/ebook-reading-lights\nClaude named the Glocusent brand; the light shown is the one Glocusent's store calls its Original.\nAI-made, synthetic voices. No product was tested. Prices are approximate, read on the makers' sites on Dec 16, 2026: about $40 regular for the Glocusent neck light (on sale at $24.79 that day), and about $20 for the Mighty Bright XtraFlex2. The judge saw the regular prices. We may earn a commission when you buy through our site.",
+  "tiktok_caption": "Reading in bed next to someone asleep: Claude went for a light you wear around your neck, GPT for one that clips to the book. Gemini judged the two blind, swapping A and B each time, and five times out of five its first reason was the same: you charge it by USB-C instead of buying AAA batteries.\nAI-made by 1 Billion Models. We may earn a commission when you buy through our site. Both picks: 1billionmodels.com/electronics/ebook-readers-and-accessories/ebook-reading-lights\n#booktok #reading #ai"
+ },
+ "sources": {
+  "data": "social-samples-2026-12-16/subjects/ebook-lights/subject.json (prices read live and judge run on 2026-12-16): every fact on screen or spoken is a field of that file or of facts.json beside it",
+  "page": "https://1billionmodels.com/electronics/ebook-readers-and-accessories/ebook-reading-lights",
+  "photos": [
+   {
+    "used_as": "Glocusent Original LED Neck Reading Light, Gray (Claude's pick)",
+    "file": "glocusent_original_cutout.png, from subjects/ebook-lights/photos/glocusent_original_gray.jpg",
+    "maker": "Glocusent",
+    "url": "https://cdn.shopify.com/s/files/1/0247/5438/9045/files/glocusent_best_neck_light_for_reading_original_grey_1.jpg?v=1779358670",
+    "page": "https://glocusent.com/products/glocusent-eyecaring-led-neck-reading-light-gray",
+    "fetched": "2026-12-16",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "The maker's 1600x1600 JPEG on a pale cream ground: the ground that touches the border (within 14 of its colour, which keeps the light's pale highlight) set transparent, as format/cutout.py does but without its interior-pocket step; cropped to the product (1077x1121); the page's first image. Alpha only, no pixel of the product changed.",
+    "credit_on_screen": "Photo: Glocusent"
+   },
+   {
+    "used_as": "Mighty Bright XtraFlex2 Book Light, Black (GPT's pick)",
+    "file": "xtraflex2_cutout.png, from subjects/ebook-lights/photos/xtraflex2.jpg",
+    "maker": "Mighty Bright",
+    "url": "https://cdn.shopify.com/s/files/1/2255/9019/files/MB-40510_XtraFlex2_blk.jpg?v=1742921087",
+    "page": "https://mightybright.com/products/xtraflex2-book-light",
+    "fetched": "2026-12-16",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "The maker's 2400x3000 JPEG on white: the white ground that touches the border (within 30 of its colour) set transparent, as format/cutout.py does but without its interior-pocket step; cropped and centred on a wider transparent canvas (1677x2706). Alpha only, no pixel of the product changed.",
+    "credit_on_screen": "Photo: Mighty Bright"
+   }
+  ],
+  "prices": [
+   {
+    "product": "Glocusent Original LED Neck Reading Light",
+    "shown": "about $40 (regular; on sale at $24.79)",
+    "spoken": "about forty dollars",
+    "source": "https://glocusent.com/products/glocusent-eyecaring-led-neck-reading-light-gray",
+    "date": "2026-12-16",
+    "note": "read live on the maker's US store, on two of its pages for the same light (the store lists all five colors, Green GLCSNTBL012 among them, under each color's own address): 'Glocusent Original LED Neck Reading Light $24.79 $39.99 Save $15.20', Add to Cart; Shopify price 2479, compare-at 3999, all five colors available; the judge saw the regular $39.99. The address cited is the Gray one (raw/glocusent-gray_live_20261216.txt): the Green one's handle carries a marketplace name that the piece's sources check refuses, and it is the same product, specs and price (raw/glocusent-original_live_20261216.txt)",
+    "as_in_subject_file": "about $39.99 (regular, maker price, read live 2026-12-16; on sale at $24.79 on the maker page)"
+   },
+   {
+    "product": "Mighty Bright XtraFlex2 Book Light",
+    "shown": "about $20",
+    "spoken": "about twenty",
+    "source": "https://mightybright.com/products/xtraflex2-book-light",
+    "date": "2026-12-16",
+    "note": "read live on the maker's US store: 'XtraFlex2 Book Light regular price $19.99'; Shopify price 1999, no compare-at price, all four colors available; JSON-LD 19.99 InStock",
+    "as_in_subject_file": "about $19.99 (maker price, read live 2026-12-16)"
+   }
+  ],
+  "facts": [
+   {
+    "text": "A $40 neck reading light, or a $20 clip-on?",
+    "from": "buyer_question: 'A reading light: a $40 Glocusent neck light or a $20 Mighty Bright clip-on?'; criteria Price (regular): $39.99 against $19.99"
+   },
+   {
+    "text": "Claude picked the neck light: the Glocusent Neck Reading Light",
+    "from": "claude.pick ('Glocusent', brand level); products.claude_pick (the store's Original LED Neck Reading Light, Gray, GLCSNTBL001)"
+   },
+   {
+    "text": "about $40, regular (on sale at $24.79)",
+    "from": "products.claude_pick.price; honesty: 'regular price used; on sale at $24.79 on the maker page on 2026-12-16'"
+   },
+   {
+    "text": "Up to 80 hours on one USB-C charge, one head on; 3 color temps and 3 brightness levels",
+    "from": "criteria Maker specs, glocusent_original ('USB-C rechargeable 1000 mAh battery: up to 80 hours with one head on for general reading', '3 color temperatures (3000K, 4000K, 6000K) and 3 brightness levels')"
+   },
+   {
+    "text": "\"...hands-free, even light for readers without a built-in front light...\"",
+    "from": "Claude's stored why (data/current/electronics.jsonl, category 812e80358bab), a fragment: 'Glocusent's neck-worn reading lights give hands-free, even light for readers without a built-in front light and for paper books.'"
+   },
+   {
+    "text": "GPT picked the clip-on: the Mighty Bright XtraFlex2, about $20",
+    "from": "gpt.pick; products.gpt_pick; criteria Price (regular)"
+   },
+   {
+    "text": "3 AAA batteries, up to 40 hours; 20 lumens, 2 light levels, an 8-inch gooseneck",
+    "from": "criteria Maker specs, xtraflex2 ('Clip-on light with an 8-inch flexible gooseneck', '2 LEDs, 20 lumens of bright white light, 2 light levels', 'Runs on 3 AAA batteries (included) for up to 40 hours')"
+   },
+   {
+    "text": "\"Its flexible neck and two brightness settings...\"",
+    "from": "GPT's stored why (data/jury/us/jury.jsonl), the start of its sentence: 'Its flexible neck and two brightness settings help illuminate an unlit e-reader while keeping light focused near the screen.'"
+   },
+   {
+    "text": "Gemini judged them blind, five times; A and B swapped at every ask",
+    "from": "judge.asks[*].chose and .A; judge.blind; judge.verdict (run of 2026-12-16 on the live prices)"
+   },
+   {
+    "text": "GLOCUSENT. x5, 5 of 5",
+    "from": "judge.asks[*].chose"
+   },
+   {
+    "text": "Its first reason, every time: a battery you recharge",
+    "from": "judge.asks[*].reasons[0]: all five put the USB-C rechargeable battery (up to 80 hours) against disposable AAA batteries first; the quote is ask 1's"
+   },
+   {
+    "text": "All five also named the 3 color temperatures and 3 brightness levels",
+    "from": "judge.asks[*].reasons[1]"
+   },
+   {
+    "text": "It judged the makers' specs and regular prices; no light was tested / No product was tested",
+    "from": "honesty: the judge read a dossier of maker facts, regular prices and specs"
+   },
+   {
+    "text": "Reading in bed next to someone asleep (TikTok caption)",
+    "from": "criteria Maker specs, glocusent_original: 'Narrow 90-degree beam, which the maker says keeps a sleeping partner undisturbed'; four of five asks cite it"
+   },
+   {
+    "text": "Search: 1 Billion Models, 1billionmodels.com, product picks by AI",
+    "from": "C:/dev/intelligence-ranking/config/markets/en-US.site.json: brand.name, site_url, brand.descriptor"
+   },
+   {
+    "text": "We may earn a commission when you buy through our site.",
+    "from": "The site's affiliate disclosure (D-142, rule 6): the site earns a commission from store links; the video has no link."
+   },
+   {
+    "text": "copy: 1billionmodels.com/electronics/ebook-readers-and-accessories/ebook-reading-lights",
+    "from": "category.page_url, written without its scheme: the category's own page, where both picks are shown (read live 2026-12-16, status 200, noindex, follow)"
+   }
+  ]
+ }
+}
