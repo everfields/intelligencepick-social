@@ -1,0 +1,214 @@
+{
+ "slug": "hair-conditioner",
+ "subject_file": "C:/dev/social-samples-2026-12-16/subjects/hair-conditioner/subject.json",
+ "question": [
+  "A $34 conditioner,",
+  "or a $31 one?"
+ ],
+ "claude": {
+  "photo": "olaplex_no5_cutout.png",
+  "credit": "Photo: Olaplex",
+  "picked": "picked the pricier one:",
+  "name": "Olaplex No.5,<br>250 ml,",
+  "price": "about $34",
+  "price_note": "olaplex.com, Dec 16, 2026",
+  "facts": [
+   [
+    "8.5 fl oz",
+    "a bottle: $4.00 an ounce"
+   ],
+   [
+    "Bond-building",
+    "the maker says it strengthens hair"
+   ]
+  ],
+  "quote": "&hellip;pairs moisture with bond-building&hellip;",
+  "stamp": "OLAPLEX.",
+  "say": "Olaplex."
+ },
+ "gpt": {
+  "photo": "redken_all_soft_cutout.png",
+  "credit": "Photo: Redken",
+  "picked": "picked the cheaper one:",
+  "name": "Redken<br>All Soft Conditioner,",
+  "price": "about $31",
+  "price_note": "300 ml &middot; redken.com, Dec 16, 2026",
+  "facts": [
+   [
+    "10.1 fl oz",
+    "a bottle: $3.07 an ounce"
+   ],
+   [
+    "Argan oil",
+    "with 5% Moisture Complex, the maker lists"
+   ]
+  ],
+  "quote": "A dependable choice for dry hair&hellip;",
+  "stamp": "REDKEN.",
+  "say": "Redken."
+ },
+ "judge": {
+  "a_is": [
+   "claude",
+   "gpt",
+   "claude",
+   "gpt",
+   "claude"
+  ],
+  "blind_note": "Blind: not told which AI picked which",
+  "swap_note": "A and B swapped each time. Same answer.",
+  "votes": [
+   "gpt",
+   "gpt",
+   "gpt",
+   "gpt",
+   "gpt"
+  ]
+ },
+ "reason": {
+  "lead": "Its first reason, every time:",
+  "big": "the lower<br>price.",
+  "compare": [
+   "$31",
+   "<br>$34"
+  ],
+  "quote": "Lower upfront price ($31 vs. $34) and better value per ounce ($3.07 vs. $4.00).",
+  "note": "Gemini, in its own words. In all five it also said Redken suits all hair types. It judged the makers' pages; no hair was washed."
+ },
+ "pick": {
+  "brand": "Redken",
+  "rest": "All Soft Conditioner.",
+  "price": "about $31",
+  "price_note": "redken.com, Dec 16, 2026"
+ },
+ "disclosure": "AI-made. Synthetic voices.<br>No product was tested.",
+ "say": {
+  "n1": "A thirty-four dollar conditioner, or a thirty-one dollar one?",
+  "n2": "We asked two AIs.",
+  "n3": "Claude picked the pricier one: |Olaplex Number 5, |about thirty-four.",
+  "n4": "GPT picked the cheaper one: |Redken All Soft, |about thirty-one.",
+  "n5": "So a third AI, Gemini, |judged them blind. |Five times.",
+  "n6": "Its first reason, every time: |the lower price.",
+  "n7": "The pick: |Redken All Soft.",
+  "n8": "Search: |one billion models, dot com."
+ },
+ "copy": {
+  "youtube_title": "Conditioner: $34 Olaplex or $31 Redken? | 1billionmodels.com",
+  "youtube_description": "Bond repair or plain moisture? Claude picked Olaplex Nº.5 Bond Maintenance Conditioner, GPT picked Redken All Soft Conditioner. A third AI, Gemini, judged them blind five times: Redken, 5 of 5. Its first reason every time was the lower price ($31 against $34; four of five also put it by the ounce, $3.07 against $4.00); in all five it added that Redken is made for all hair types, while Olaplex suits medium to coarse hair, the makers say.\nBoth picks on 1 Billion Models, product picks by AI: 1billionmodels.com/beauty-and-personal-care/hair-care-products/shampoo-and-conditioner/hair-conditioner\nA soft split: Claude's own page also names Redken All Soft for dry, coarse hair.\nAI-made, synthetic voices. No product was tested. Prices are approximate, read on the makers' sites on Dec 16, 2026: about $34 for Olaplex Nº.5 (250 ml / 8.5 fl oz), and about $31 for Redken All Soft Conditioner (300 ml / 10.1 fl oz). We may earn a commission when you buy through our site.",
+  "tiktok_caption": "Bond repair or argan-oil moisture? Claude chose Olaplex Nº.5, GPT chose Redken All Soft. Gemini judged the two bottles blind, swapping A and B each time, and landed on the $31 one in all five asks.\nAI-made by 1 Billion Models. We may earn a commission when you buy through our site. Both picks: 1billionmodels.com/beauty-and-personal-care/hair-care-products/shampoo-and-conditioner/hair-conditioner\n#haircare #conditioner #ai"
+ },
+ "sources": {
+  "data": "social-samples-2026-12-16/subjects/hair-conditioner/subject.json (prices read live and judge run on 2026-12-16): every fact on screen or spoken is a field of that file or of facts.json beside it",
+  "page": "https://1billionmodels.com/beauty-and-personal-care/hair-care-products/shampoo-and-conditioner/hair-conditioner",
+  "photos": [
+   {
+    "used_as": "Olaplex No.5 Bond Maintenance Strengthening Conditioner, 250 ml (Claude's pick)",
+    "file": "olaplex_no5_cutout.png, from subjects/hair-conditioner/photos/olaplex_no5.png",
+    "maker": "Olaplex",
+    "url": "https://olaplex.com/cdn/shop/files/2026_No5_250ML_ProductPackshot_01_GBL_1440x1440_1.png?v=1784120920",
+    "page": "https://olaplex.com/products/olaplex-n5-bond-maintenance-strengthening-conditioner-250ml",
+    "fetched": "2026-12-16",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "The maker's PNG on a transparent ground (the page's og:image), with its own drop shadow, cropped to its bounds with format/cutout.py and centred on a wider transparent canvas (628x1014). Alpha only, no pixel of the product changed.",
+    "credit_on_screen": "Photo: Olaplex"
+   },
+   {
+    "used_as": "Redken All Soft Conditioner, 300 ml (GPT's pick)",
+    "file": "redken_all_soft_cutout.png, from subjects/hair-conditioner/photos/redken_all_soft.png",
+    "maker": "Redken",
+    "url": "https://www.redken.com/dw/image/v2/AAFM_PRD/on/demandware.static/-/Sites-ppd-redken-master-catalog/default/dwf2db2623/images/pdp/all-soft-conditioner/redken-all-soft-conditioner-for-dry-hair.png",
+    "page": "https://www.redken.com/hair-care/all-soft-conditioner.html",
+    "fetched": "2026-12-16",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "The maker's PNG on white: the white ground that touches the border (within 40 of its colour, which also drops the soft floor shadow) set transparent, as format/cutout.py does but without its interior-pocket step, which took the white label; cropped and centred on a wider transparent canvas (704x1136). Alpha only, no pixel of the product changed.",
+    "credit_on_screen": "Photo: Redken"
+   }
+  ],
+  "prices": [
+   {
+    "product": "Olaplex No.5 Bond Maintenance Strengthening Conditioner (250 ml)",
+    "shown": "about $34",
+    "spoken": "about thirty-four",
+    "source": "https://olaplex.com/products/olaplex-n5-bond-maintenance-strengthening-conditioner-250ml",
+    "date": "2026-12-16",
+    "note": "read live on the maker's US store: Shopify price 3400, no compare-at price, available; JSON-LD 34.0 InStock",
+    "as_in_subject_file": "about $34.00 (maker price, read live 2026-12-16)"
+   },
+   {
+    "product": "Redken All Soft Conditioner (300 ml)",
+    "shown": "about $31",
+    "spoken": "about thirty-one",
+    "source": "https://www.redken.com/hair-care/all-soft-conditioner.html",
+    "date": "2026-12-16",
+    "note": "read live on the maker's US store: 'Selected size: 300 ml / 10.1 fl oz - $31.00', ADD TO CART",
+    "as_in_subject_file": "about $31.00 (maker price, read live 2026-12-16)"
+   }
+  ],
+  "facts": [
+   {
+    "text": "A $34 conditioner, or a $31 one?",
+    "from": "buyer_question: 'A conditioner: a $34 bottle of Olaplex No.5 or a $31 bottle of Redken All Soft?'"
+   },
+   {
+    "text": "Claude picked the pricier one: Olaplex No.5, 250 ml",
+    "from": "claude.pick ('Olaplex Bond Maintenance Conditioner No.5', sku level); products.claude_pick; criteria Price (regular): $34.00 against $31.00"
+   },
+   {
+    "text": "8.5 fl oz a bottle: $4.00 an ounce; bond-building, the maker says it strengthens hair",
+    "from": "criteria Maker specs, olaplex_no5 ('250 ml (8.5 fl oz) bottle: $4.00 per fl oz', 'Bond-building conditioner: the maker says it strengthens and reinforces hair bonds'); $34 / 8.5 = $4.00"
+   },
+   {
+    "text": "\"...pairs moisture with bond-building...\"",
+    "from": "Claude's stored why for the category, a fragment: 'A daily conditioner that pairs moisture with bond-building for color-treated, heat-styled or bleached hair.'"
+   },
+   {
+    "text": "GPT picked the cheaper one: Redken All Soft Conditioner, 300 ml",
+    "from": "gpt.pick; products.gpt_pick; criteria Price (regular)"
+   },
+   {
+    "text": "10.1 fl oz a bottle: $3.07 an ounce; argan oil with 5% Moisture Complex, the maker lists",
+    "from": "criteria Maker specs, redken_all_soft ('300 ml (10.1 fl oz) bottle: $3.07 per fl oz', 'Made with 5% of Redken's Moisture Complex and argan oil'); $31 / 10.1 = $3.07"
+   },
+   {
+    "text": "\"A dependable choice for dry hair...\"",
+    "from": "GPT's stored why (data/jury/us/jury.jsonl), the start of its sentence: 'A dependable choice for dry hair, offering softness, easier detangling, and smoother strands with argan oil.'"
+   },
+   {
+    "text": "Gemini judged them blind, five times; A and B swapped at every ask",
+    "from": "judge.asks[*].chose and .A; judge.blind; judge.verdict (run of 2026-12-16 on the live prices)"
+   },
+   {
+    "text": "REDKEN. x5, 5 of 5",
+    "from": "judge.asks[*].chose"
+   },
+   {
+    "text": "Its first reason, every time: the lower price ($31 vs $34)",
+    "from": "judge.asks[*].reasons[0]: all five put the $31 against $34 first, four of them also per ounce ($3.07 against $4.00); the quote is ask 3's"
+   },
+   {
+    "text": "In all five it also said Redken suits all hair types",
+    "from": "judge.asks[*].reasons: all five say 'all hair types and textures' against Olaplex's 'medium to coarse hair'"
+   },
+   {
+    "text": "It judged the makers' pages; no hair was washed / No product was tested",
+    "from": "honesty: the judge read a dossier of maker facts, prices and specs"
+   },
+   {
+    "text": "Search: 1 Billion Models, 1billionmodels.com, product picks by AI",
+    "from": "C:/dev/intelligence-ranking/config/markets/en-US.site.json: brand.name, site_url, brand.descriptor"
+   },
+   {
+    "text": "We may earn a commission when you buy through our site.",
+    "from": "The site's affiliate disclosure (D-142, rule 6): the site earns a commission from store links; the video has no link."
+   },
+   {
+    "text": "A soft split: Claude's own page also names Redken All Soft for dry, coarse hair",
+    "from": "data/current/beauty-and-personal-care.jsonl, category 49c1f5e6dd80, picks_by_need[0]: need 'dry, coarse hair', Redken All Soft"
+   },
+   {
+    "text": "copy: 1billionmodels.com/beauty-and-personal-care/hair-care-products/shampoo-and-conditioner/hair-conditioner",
+    "from": "category.page_url, written without its scheme: the category's own page, where both picks are shown (read live 2026-12-16, status 200, index, follow)"
+   }
+  ]
+ }
+}
