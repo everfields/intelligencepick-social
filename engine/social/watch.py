@@ -69,7 +69,9 @@ def read_feed(url: str) -> bytes:
 def outside(cfg: Config, alarms: Alarms, now: datetime, fetch: Callable[[str], bytes] | None = None) -> dict:
     """Networks that post by another route (social.json `outside`: {"pinterest": {"feed": "<public RSS>"}}): the newest
     item of the account's own public feed, `silent-<net>` past silent_alarm_days, `unread-<net>` when the feed cannot be
-    read (a feed the runner can't reach is itself a blind spot)."""
+    read `unread_after` times in a row (default 3; a feed the runner can't reach is itself a blind spot). One failed read
+    is not an alarm: Pinterest's RSS answered 404 "User not found" for every account, its own included, for a few
+    hours on 2026-12-15/16, and read again in between (Intelligence Pick #561, #562: an incident run each)."""
     if cfg.cron != "live":
         return {}
     fetch = fetch or read_feed
@@ -83,9 +85,15 @@ def outside(cfg: Config, alarms: Alarms, now: datetime, fetch: Callable[[str], b
             root = ET.fromstring(fetch(url))
             dates = [d for d in (pub_date(e.text or "") for e in root.iter("pubDate")) if d]
         except (OSError, ET.ParseError, ValueError) as e:
-            out[name] = {"error": str(e)[:200]}
-            alarms.raise_(f"unread-{name}", f"{name}: its public feed cannot be read", f"{url}: {str(e)[:300]}")
+            key = f"feed-{name}"
+            alarms.state.failures[key] = alarms.state.failures.get(key, 0) + 1
+            n, after = alarms.state.failures[key], max(1, int((o or {}).get("unread_after", 3)))
+            out[name] = {"error": str(e)[:200], "failed_reads": n}
+            if n >= after:
+                alarms.raise_(f"unread-{name}", f"{name}: its public feed cannot be read",
+                              f"{url}: {str(e)[:300]} ({n} failed reads in a row)")
             continue
+        alarms.state.failures.pop(f"feed-{name}", None)
         alarms.clear(f"unread-{name}", "the feed was read")
         newest = max(dates, default=None)
         out[name] = {"newest": iso(newest) if newest else ""}

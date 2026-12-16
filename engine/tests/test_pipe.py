@@ -951,8 +951,11 @@ class TestWatch(TmpCase):
             return (f"<rss><channel><item><pubDate>{day} Nov 2026 11:05:41 GMT</pubDate></item>"
                     f"<item><pubDate>14 Nov 2026 11:05:41 GMT</pubDate></item></channel></rss>").encode()
 
+        st = GuardState(self.r.state / "state.json")  # one state across runs: the failed-read count is kept in it
+
         def keys(fetch):
-            a = self._alarms(now)
+            a = alarms_mod.Alarms(st, {"COS_EVENT_TOKEN": "t"}, live=True, company_repo="o/c",
+                                  transport=Stub(lambda q: HttpResponse(204)), now=now)
             watch.check(self.r.dir, self.r.state, self.r.cfg, a, now, fetch=fetch)
             return {x["key"] for x in a.sent if x["type"] == "social-alarm"}
 
@@ -962,6 +965,13 @@ class TestWatch(TmpCase):
         def down(u):
             raise OSError("403")
 
+        # One failed read is not an alarm (Pinterest's RSS flapped for every account, 2026-12-16); the third in a row is,
+        # and a good read resets the count.
+        self.assertNotIn("unread-pinterest", keys(down))
+        self.assertNotIn("unread-pinterest", keys(down))
+        self.assertNotIn("unread-pinterest", keys(lambda u: rss("Wed, 25")))
+        self.assertNotIn("unread-pinterest", keys(down))
+        self.assertNotIn("unread-pinterest", keys(down))
         self.assertIn("unread-pinterest", keys(down))
 
     def test_dry_run_raises_no_runway_alarm(self):
