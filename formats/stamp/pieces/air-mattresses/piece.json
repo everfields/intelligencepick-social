@@ -1,0 +1,206 @@
+{
+ "slug": "air-mattresses",
+ "subject_file": "C:/dev/social-samples-2026-12-16/subjects/air-mattresses/subject.json",
+ "question": [
+  "A $70 air mattress for guests,",
+  "or a $210 one?"
+ ],
+ "claude": {
+  "photo": "intex_q18_cutout.png",
+  "credit": "Photo: Intex",
+  "picked": "picked the cheaper one:",
+  "name": "the Intex Dura-Beam<br>Deluxe, 18-inch queen,",
+  "price": "about $69.99",
+  "price_note": "intexcorp.com, Dec 16, 2026",
+  "facts": [
+   [
+    "600 lb",
+    "max weight, the maker lists"
+   ],
+   [
+    "About 4 minutes",
+    "to inflate, with its built-in pump"
+   ]
+  ],
+  "quote": "&hellip;pumps, valves, patch kits and replacement parts are sold everywhere&hellip;",
+  "stamp": "INTEX.",
+  "say": "Intex."
+ },
+ "gpt": {
+  "photo": "soundasleep_dream_q_cutout.png",
+  "credit": "Photo: SoundAsleep",
+  "picked": "picked the pricier one:",
+  "name": "the SoundAsleep<br>Dream Series queen,",
+  "price": "about $209.95",
+  "price_note": "regular (on sale at $149.95) &middot; soundasleepproducts.com, Dec 16, 2026",
+  "facts": [
+   [
+    "40 air coils",
+    "inside the bed, the maker lists"
+   ],
+   [
+    "19 in tall",
+    "an inch taller than the Intex"
+   ]
+  ],
+  "quote": "Its built-in pump, raised profile, and flocked top make it a practical choice for overnight guests.",
+  "stamp": "SOUNDASLEEP.",
+  "say": "Sound Asleep."
+ },
+ "judge": {
+  "a_is": [
+   "claude",
+   "gpt",
+   "claude",
+   "gpt",
+   "claude"
+  ],
+  "blind_note": "Blind: not told which AI picked which",
+  "swap_note": "A and B swapped each time. Same answer.",
+  "votes": [
+   "claude",
+   "claude",
+   "claude",
+   "claude",
+   "claude"
+  ]
+ },
+ "reason": {
+  "lead": "Its first reason, every time:",
+  "big": "it costs<br>$140 less.",
+  "compare": [
+   "$69.99",
+   "$209.95"
+  ],
+  "quote": "Costs $69.99 versus $209.95, offering substantially better value for a typical buyer.",
+  "note": "Gemini, in its own words. It saw regular prices, not the SoundAsleep's $149.95 sale. It judged the makers' specs and prices; no mattress was slept on."
+ },
+ "pick": {
+  "brand": "Intex",
+  "rest": "Dura-Beam Deluxe.",
+  "price": "about $69.99",
+  "price_note": "18-inch queen, intexcorp.com, Dec 16, 2026"
+ },
+ "disclosure": "AI-made. Synthetic voices.<br>No mattress was tested.",
+ "say": {
+  "n1": "A seventy dollar air mattress for guests, or a two hundred and ten dollar one?",
+  "n2": "We asked two AIs.",
+  "n3": "Claude picked the cheaper one: |the Intex Dura-Beam Deluxe, |about seventy dollars.",
+  "n4": "GPT picked the pricier one: |the Sound Asleep Dream Series, |about two hundred and ten.",
+  "n5": "So a third AI, Gemini, |judged them blind. |Five times.",
+  "n6": "Its first reason, every time: |it costs a hundred and forty dollars less.",
+  "n7": "The pick: |Intex Dura-Beam.",
+  "n8": "Search: |one billion models, dot com."
+ },
+ "copy": {
+  "youtube_title": "Guest air bed: $70 Intex or $210 SoundAsleep? | 1billionmodels.com",
+  "youtube_description": "Guests coming for the holidays: a $70 air mattress or a $210 one? Claude picked the Intex Dura-Beam, GPT picked the SoundAsleep Dream Series. A third AI, Gemini, judged them blind five times: Intex, 5 of 5.\nBoth picks on 1 Billion Models, product picks by AI: 1billionmodels.com/home-and-kitchen/bedding/air-mattresses-and-accessories\nClaude named the Dura-Beam line; the bed priced here is its 18-inch queen with a built-in pump, the closest to the SoundAsleep queen. Intex sells Dura-Beam beds from $21.99 to $109.99 on its own site.\nAI-made, synthetic voices. No mattress was tested. Prices are approximate, read on the makers' sites on Dec 16, 2026: about $69.99 for the Intex 18-inch queen and about $209.95 regular for the SoundAsleep Dream Series queen, on sale at $149.95. We may earn a commission when you buy through our site.",
+  "tiktok_caption": "One has 40 air coils inside and stands 19 inches tall. The other costs $140 less. Two AIs split on a guest bed, and a blind judge picked the same one five times.\nAI-made by 1 Billion Models. We may earn a commission when you buy through our site. Both picks: 1billionmodels.com/home-and-kitchen/bedding/air-mattresses-and-accessories\n#airmattress #guestroom #ai"
+ },
+ "sources": {
+  "data": "social-samples-2026-12-16/subjects/air-mattresses/subject.json (prices read live and judge run on 2026-12-16): every fact on screen or spoken is a field of that file or of facts.json beside it",
+  "page": "https://1billionmodels.com/home-and-kitchen/bedding/air-mattresses-and-accessories",
+  "photos": [
+   {
+    "used_as": "Intex 18in Queen Dura-Beam Deluxe Fiber-Tech Comfort-Plush Air Mattress with Built-In Electric Pump, 64413ED (Claude's pick)",
+    "file": "intex_q18_cutout.png, from subjects/air-mattresses/photos/64413ED_A01_right.jpg",
+    "maker": "Intex",
+    "url": "https://cdn11.bigcommerce.com/s-u7yn5f7nmq/images/stencil/original/products/3867/13099/64413ED_A01_right-2000x2500-9ccac2e__25137.1688142893.jpg",
+    "page": "https://intexcorp.com/products/air-mattresses/dura-beam-deluxe-series/18in-queen-dura-beam-comfort-plush-elevated-airbed-with-quickfill-plus-internal-pump/",
+    "fetched": "2026-12-16",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "The maker's 2000x2500 gallery image (A01_right), the bed alone on white, cut out of its ground with format/cutout.py --tol 10 and cropped to its bounds. Alpha only, no pixel of the product changed.",
+    "credit_on_screen": "Photo: Intex"
+   },
+   {
+    "used_as": "SoundAsleep Dream Series Air Mattress, Queen, Blue (GPT's pick)",
+    "file": "soundasleep_dream_q_cutout.png, from subjects/air-mattresses/photos/sa_queen8.jpg",
+    "maker": "SoundAsleep Products",
+    "url": "https://cdn.shopify.com/s/files/1/2568/5088/files/SA_Queen8.jpg",
+    "page": "https://soundasleepproducts.com/products/dreamseries-queen",
+    "fetched": "2026-12-16",
+    "licence": "Maker's own product image, no licence stated; used under D-142",
+    "treatment": "The maker's gallery image shows the bed with a drawn 80-inch dimension line and label beside it. Cropped to the bed; the grey pixels of the drawn line, which lie on the white ground outside the bed, were set to the ground's white before the cut; cut out with format/cutout.py --tol 8; the separate '80\"' label dropped by keeping only the bed's own alpha region; cropped to bounds. Checked against the maker's file: 0 of the 867,092 visible pixels differ from the original. Alpha only on the product.",
+    "credit_on_screen": "Photo: SoundAsleep"
+   }
+  ],
+  "prices": [
+   {
+    "product": "Intex 18in Queen Dura-Beam Deluxe Fiber-Tech Comfort-Plush Air Mattress with Built-In Electric Pump",
+    "shown": "about $69.99",
+    "spoken": "about seventy dollars",
+    "source": "https://intexcorp.com/products/air-mattresses/dura-beam-deluxe-series/18in-queen-dura-beam-comfort-plush-elevated-airbed-with-quickfill-plus-internal-pump/",
+    "date": "2026-12-16",
+    "note": "read live on the maker's store, JSON-LD InStock, no sale shown",
+    "as_in_subject_file": "about $69.99 (maker price, read live 2026-12-16)"
+   },
+   {
+    "product": "SoundAsleep Dream Series Air Mattress, Queen",
+    "shown": "about $209.95",
+    "spoken": "about two hundred and ten",
+    "source": "https://soundasleepproducts.com/products/dreamseries-queen",
+    "date": "2026-12-16",
+    "note": "regular price, the one the judge saw, read live on the maker's store ('Queen / Blue. Available.', ADD TO CART); on sale at $149.95 there, said in the small line and the description",
+    "as_in_subject_file": "about $209.95 (regular, maker price, read live 2026-12-16; on sale at $149.95 on the maker page)"
+   }
+  ],
+  "facts": [
+   {
+    "text": "A $70 air mattress for guests, or a $210 one?",
+    "from": "buyer_question, shortened: 'An air mattress for guests: a $70 Intex or a $210 SoundAsleep?'; $69.99 is said as $70 and $209.95 as $210"
+   },
+   {
+    "text": "Claude picked the cheaper one: the Intex Dura-Beam Deluxe, 18-inch queen",
+    "from": "claude.pick ('Intex Dura-Beam', line level); products.claude_pick is the line's 18in queen with a built-in pump (honesty: the closest to the SoundAsleep queen; the line runs $21.99 to $109.99); criteria Price (regular): $69.99 against $209.95"
+   },
+   {
+    "text": "600 lb max weight, the maker lists; about 4 minutes to inflate, with its built-in pump",
+    "from": "criteria Maker specs, intex_q18"
+   },
+   {
+    "text": "\"...pumps, valves, patch kits and replacement parts are sold everywhere...\"",
+    "from": "Claude's stored why (data/current/home-and-kitchen.jsonl, pick.why), a fragment: 'Intex Dura-Beam beds are the easiest system to own because the brand's pumps, valves, patch kits and replacement parts are sold everywhere and fit one another.'"
+   },
+   {
+    "text": "GPT picked the pricier one: the SoundAsleep Dream Series queen",
+    "from": "gpt.pick; products.gpt_pick; criteria Price (regular)"
+   },
+   {
+    "text": "40 air coils inside the bed, the maker lists; 19 in tall, an inch taller than the Intex",
+    "from": "criteria Maker specs: soundasleep_dream_q 'ComfortCoil Technology: 40 internal air coils' and 'Inflated size 80 x 60 x 19 in'; intex_q18 '60 x 80 x 18 in'"
+   },
+   {
+    "text": "\"Its built-in pump, raised profile, and flocked top make it a practical choice for overnight guests.\"",
+    "from": "GPT's stored why (data/jury/us/jury.jsonl), whole"
+   },
+   {
+    "text": "Gemini judged them blind, five times; A and B swapped at every ask",
+    "from": "judge.asks[*].chose and .A; judge.blind; judge.verdict (run of 2026-12-16 on the live prices)"
+   },
+   {
+    "text": "INTEX. x5, 5 of 5",
+    "from": "judge.asks[*].chose"
+   },
+   {
+    "text": "Its first reason, every time: it costs $140 less ($69.99 vs $209.95)",
+    "from": "judge.asks[*].reasons[0]: all five put $69.99 against $209.95 first; $209.95 minus $69.99 is $139.96, and ask 2 says 'saving roughly $140'; the quote is ask 1's; the prices are the regular ones the judge saw. The second reasons (warranty and carry bag 'not listed' for the SoundAsleep) are not shown: the SoundAsleep page text lists no warranty, and its gallery shows a bag its text doesn't list"
+   },
+   {
+    "text": "It saw regular prices, not the SoundAsleep's $149.95 sale. It judged the makers' specs and prices; no mattress was slept on",
+    "from": "criteria Price (regular); honesty: regular price used, on sale at $149.95; the judge read a dossier of maker facts and prices"
+   },
+   {
+    "text": "Search: 1 Billion Models, 1billionmodels.com, product picks by AI",
+    "from": "C:/dev/intelligence-ranking/config/markets/en-US.site.json: brand.name, site_url, brand.descriptor"
+   },
+   {
+    "text": "We may earn a commission when you buy through our site.",
+    "from": "The site's affiliate disclosure (D-142, rule 6): the site earns a commission from store links; the video has no link."
+   },
+   {
+    "text": "copy: 1billionmodels.com/home-and-kitchen/bedding/air-mattresses-and-accessories",
+    "from": "category.page_url, written without its scheme: the category's own page, where both picks are shown (read live 2026-12-16, status 200, meta robots noindex, follow)"
+   }
+  ]
+ }
+}
