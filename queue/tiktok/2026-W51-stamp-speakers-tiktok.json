@@ -1,0 +1,21 @@
+{
+  "id": "2026-W51-stamp-speakers-tiktok",
+  "network": "tiktok",
+  "format": "stamp",
+  "batch": "2026-W51",
+  "media": {
+    "file": "2026-W51-stamp-speakers.mp4",
+    "sha256": "f3be3f72ebdc0d2c680697141c56d94ea708b925bee298d781cdfaa253bcf6cb",
+    "kind": "video"
+  },
+  "caption": "Both are IP67 and both last 12 hours, the makers say. So what split them? Claude took the Bose, GPT the JBL, and a blind judge picked the same one five times.\nAI-made by 1 Billion Models. We may earn a commission when you buy through our site. Both picks: 1billionmodels.com/electronics/portable-audio-and-video/portable-cell-phone-and-mp3-player-speakers-and-audio-docks\n#bluetoothspeaker #jbl #ai\n\nPhotos: Bose, JBL, from their own product pages. The models judged from their trained knowledge, with no web access; nobody tested these products. AI-made video, synthetic voices. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "A speaker for the beach: $159 Bose or $130 JBL? | 1billionmodels.com",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": true,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-21T13:00:21Z"
+}
