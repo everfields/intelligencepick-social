@@ -50,7 +50,6 @@
   "brake_reason": {},
   "brake_until": {},
   "failures": {
-    "feed-pinterest": 1,
     "tiktok": 0,
     "youtube": 0
   },
@@ -197,6 +196,11 @@
     "6b22cd702c4d4e4a72e4129a": {
       "first_seen": "2026-12-16T17:42:00Z",
       "item": "2026-W51-stamp-code-readers-tiktok",
+      "network": "tiktok"
+    },
+    "6b22f5d2ffc0cf8cfc15cc32": {
+      "first_seen": "2026-12-16T20:34:23Z",
+      "item": "2026-W51-stamp-grill-smokers-tiktok",
       "network": "tiktok"
     },
     "6joVO5ha-dY": {
