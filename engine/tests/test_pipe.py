@@ -1197,6 +1197,31 @@ class TestMetrics(TmpCase):
         self.assertEqual(len([x for x in a.sent[before:] if x["type"] == "metric-social-breakout"]), 0)
 
 
+    def test_young_posts_do_not_trip_the_reach_brake_and_a_young_trip_is_lifted(self):
+        # Intelligence Pick, 2026-12-15, #559: three posts 3-9 h old (106-226 views) against day-old posts (~650)
+        # tripped the brake and halved the posts for 72 h.
+        now = et(2026, 12, 15, 18)
+        col = metrics.Collection()
+        for i in range(22):
+            at = iso(now - timedelta(days=30 - i))
+            col.posts.append(metrics.PostNumbers("tiktok", f"r{i}", f"u{i}", f"i{i}", "f", at, views=650))
+        for i, h in enumerate((9, 6, 3)):
+            col.posts.append(metrics.PostNumbers("tiktok", f"y{i}", f"v{i}", f"k{i}", "f", iso(now - timedelta(hours=h)),
+                                                 views=150))
+        metrics.write(self.r.state, col, now)
+        st = GuardState.load(self.r.state / "state.json")
+        st.trip("tiktok", now - timedelta(hours=1), "reach fell from a median of 626.5 to 226", 72)
+        st.alarms["brake-tiktok"] = {"at": iso(now)}
+        a = alarms_mod.Alarms(st, {"COS_EVENT_TOKEN": "t"}, live=True, company_repo="o/c", transport=Stub(lambda q: HttpResponse(204)), now=now)
+        metrics.react(self.r.state, self.r.cfg, metrics.Collection(), a, now)
+        self.assertFalse(st.braked("tiktok", now))
+        self.assertTrue(any(x["type"] == "social-clear" and x["key"] == "brake-tiktok" for x in a.sent))
+        self.assertFalse(any(x.get("key") == "brake-tiktok" and x["type"] != "social-clear" for x in a.sent))
+        # A brake from a limit error is not lifted by the reach reading.
+        st.trip("tiktok", now, "limit error: 429", 72)
+        metrics.react(self.r.state, self.r.cfg, metrics.Collection(), a, now)
+        self.assertTrue(st.braked("tiktok", now))
+
 class TestPages(TmpCase):
     def test_runway_keeps_unposted_and_recent(self):
         now = et(2026, 11, 12, 12)

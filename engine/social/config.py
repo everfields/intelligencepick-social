@@ -81,6 +81,9 @@ class Config:
     brake_hours: int = 72
     reach_floor: int = 100
     reach_ratio: float = 0.5
+    # Only posts at least this old count for the reach brake: a post hours old has not had its views yet (Intelligence
+    # Pick, 2026-12-15, #559: three stamps 3-9 h old at 106-226 views tripped it against day-old stamps at 489-703).
+    reach_mature_hours: float = 48
     runway_alarm_days: float = 5
     runway_target_days: float = 10
     heartbeat_alarm_hours: float = 36
@@ -183,6 +186,7 @@ def load(root: Path, env: Mapping[str, str]) -> Config:
         brake_hours=int(b.get("hours", 72)),
         reach_floor=int(b.get("reach_floor", 100)),
         reach_ratio=float(b.get("reach_ratio", 0.5)),
+        reach_mature_hours=float(b.get("mature_hours", 48)),
         runway_alarm_days=float(r.get("alarm_days", 5)),
         runway_target_days=float(r.get("target_days", 10)),
         heartbeat_alarm_hours=float(raw.get("heartbeat_alarm_hours", 36)),
