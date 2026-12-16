@@ -1,0 +1,21 @@
+{
+  "id": "2026-W51-stamp-air-mattresses-youtube",
+  "network": "youtube",
+  "format": "stamp",
+  "batch": "2026-W51",
+  "media": {
+    "file": "2026-W51-stamp-air-mattresses.mp4",
+    "sha256": "9588543fb1a7a4074d98d94152b26153631d7a8c8dd39d7ea730ef2fb770756f",
+    "kind": "video"
+  },
+  "caption": "Guests coming for the holidays: a $70 air mattress or a $210 one? Claude picked the Intex Dura-Beam, GPT picked the SoundAsleep Dream Series. A third AI, Gemini, judged them blind five times: Intex, 5 of 5.\nBoth picks on 1 Billion Models, product picks by AI: 1billionmodels.com/home-and-kitchen/bedding/air-mattresses-and-accessories\nClaude named the Dura-Beam line; the bed priced here is its 18-inch queen with a built-in pump, the closest to the SoundAsleep queen. Intex sells Dura-Beam beds from $21.99 to $109.99 on its own site.\nAI-made, synthetic voices. No mattress was tested. Prices are approximate, read on the makers' sites on Dec 16, 2026: about $69.99 for the Intex 18-inch queen and about $209.95 regular for the SoundAsleep Dream Series queen, on sale at $149.95. We may earn a commission when you buy through our site.\n\nPhotos: Intex, SoundAsleep Products, from their own product pages. The models judged from their trained knowledge, with no web access; nobody tested these products. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "Guest air bed: $70 Intex or $210 SoundAsleep? | 1billionmodels.com",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": true,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-21T13:00:22Z"
+}
