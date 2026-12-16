@@ -1,0 +1,21 @@
+{
+  "id": "2026-W51-stamp-ebook-lights-youtube",
+  "network": "youtube",
+  "format": "stamp",
+  "batch": "2026-W51",
+  "media": {
+    "file": "2026-W51-stamp-ebook-lights.mp4",
+    "sha256": "4287a511017d0aa5c43e83706717b00ea8e42d906ff0e1c50e0da452210ea404",
+    "kind": "video"
+  },
+  "caption": "Reading a paper book, or an e-reader with no front light, in bed: a neck light or a clip-on? Claude picked Glocusent's Original LED Neck Reading Light, GPT picked the Mighty Bright XtraFlex2 Book Light. A third AI, Gemini, judged them blind five times: Glocusent, 5 of 5. Its first reason every time was the battery: USB-C rechargeable, up to 80 hours with one head on, against the XtraFlex2's 3 AAA batteries (up to 40 hours, the makers say). All five also named its 3 color temperatures and 3 brightness levels, against 2 levels of white light.\nBoth picks on 1 Billion Models, product picks by AI: 1billionmodels.com/electronics/ebook-readers-and-accessories/ebook-reading-lights\nClaude named the Glocusent brand; the light shown is the one Glocusent's store calls its Original.\nAI-made, synthetic voices. No product was tested. Prices are approximate, read on the makers' sites on Dec 16, 2026: about $40 regular for the Glocusent neck light (on sale at $24.79 that day), and about $20 for the Mighty Bright XtraFlex2. The judge saw the regular prices. We may earn a commission when you buy through our site.\n\nPhotos: Glocusent, Mighty Bright, from their own product pages. The models judged from their trained knowledge, with no web access; nobody tested these products. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "Book light: $40 Glocusent or $20 Mighty Bright? | 1billionmodels.com",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": true,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-22T13:00:25Z"
+}

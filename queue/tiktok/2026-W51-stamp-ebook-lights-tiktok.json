@@ -1,0 +1,21 @@
+{
+  "id": "2026-W51-stamp-ebook-lights-tiktok",
+  "network": "tiktok",
+  "format": "stamp",
+  "batch": "2026-W51",
+  "media": {
+    "file": "2026-W51-stamp-ebook-lights.mp4",
+    "sha256": "4287a511017d0aa5c43e83706717b00ea8e42d906ff0e1c50e0da452210ea404",
+    "kind": "video"
+  },
+  "caption": "Reading in bed next to someone asleep: Claude went for a light you wear around your neck, GPT for one that clips to the book. Gemini judged the two blind, swapping A and B each time, and five times out of five its first reason was the same: you charge it by USB-C instead of buying AAA batteries.\nAI-made by 1 Billion Models. We may earn a commission when you buy through our site. Both picks: 1billionmodels.com/electronics/ebook-readers-and-accessories/ebook-reading-lights\n#booktok #reading #ai\n\nPhotos: Glocusent, Mighty Bright, from their own product pages. The models judged from their trained knowledge, with no web access; nobody tested these products. AI-made video, synthetic voices. As an Amazon Associate I earn from qualifying purchases.",
+  "title": "Book light: $40 Glocusent or $20 Mighty Bright? | 1billionmodels.com",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": true,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-22T13:00:25Z"
+}
