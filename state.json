@@ -5,9 +5,8 @@
       "sent_at": "2026-12-17T17:56:58Z"
     },
     "brake-tiktok": {
-      "cleared": true,
-      "cleared_at": "2026-12-16T11:47:36Z",
-      "sent_at": "2026-12-15T23:20:12Z",
+      "cleared": false,
+      "sent_at": "2026-12-17T22:11:46Z",
       "title": "tiktok: reach halved; the brake tripped"
     },
     "heartbeat": {
@@ -47,8 +46,12 @@
       "title": "pinterest: its public feed cannot be read"
     }
   },
-  "brake_reason": {},
-  "brake_until": {},
+  "brake_reason": {
+    "tiktok": "reach fell from a median of 626.5 to 234"
+  },
+  "brake_until": {
+    "tiktok": "2026-12-20T22:11:32Z"
+  },
   "failures": {
     "tiktok": 0,
     "youtube": 0
