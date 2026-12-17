@@ -13,7 +13,7 @@
         },
         "stamp": {
           "posts": 10,
-          "median_views": 238.5,
+          "median_views": 245.0,
           "best_views": 703,
           "best_vs_floor": 1.21,
           "state": "kill"
@@ -21,25 +21,25 @@
       }
     },
     "youtube": {
-      "posts_with_numbers": 26,
-      "floor": 47.0,
+      "posts_with_numbers": 27,
+      "floor": 40.0,
       "formats": {
         "answer": {
           "posts": 17,
           "median_views": 43,
-          "best_views": 198,
-          "best_vs_floor": 4.21,
+          "best_views": 200,
+          "best_vs_floor": 5.0,
           "state": "live"
         },
         "stamp": {
-          "posts": 9,
-          "median_views": 44,
-          "best_views": 752,
-          "best_vs_floor": 16.0,
+          "posts": 10,
+          "median_views": 35.5,
+          "best_views": 753,
+          "best_vs_floor": 18.82,
           "state": "double"
         }
       }
     }
   },
-  "at": "2026-12-16T21:10:17Z"
+  "at": "2026-12-17T01:48:04Z"
 }
