@@ -6,7 +6,7 @@
     },
     "brake-tiktok": {
       "cleared": false,
-      "sent_at": "2026-12-17T22:11:46Z",
+      "sent_at": "2026-12-19T00:37:18Z",
       "title": "tiktok: reach halved; the brake tripped"
     },
     "heartbeat": {
@@ -47,10 +47,10 @@
     }
   },
   "brake_reason": {
-    "tiktok": "reach fell from a median of 626.5 to 234"
+    "tiktok": "reach fell from a median of 626.5 to 238"
   },
   "brake_until": {
-    "tiktok": "2026-12-20T22:11:32Z"
+    "tiktok": "2026-12-22T00:37:04Z"
   },
   "failures": {
     "tiktok": 0,
