@@ -2,20 +2,20 @@
   "networks": {
     "tiktok": {
       "posts_with_numbers": 32,
-      "floor": 592.5,
+      "floor": 609.0,
       "formats": {
         "answer": {
           "posts": 18,
           "median_views": 626.5,
           "best_views": 670,
-          "best_vs_floor": 1.13,
+          "best_vs_floor": 1.1,
           "state": "kill"
         },
         "stamp": {
           "posts": 14,
-          "median_views": 414.5,
-          "best_views": 732,
-          "best_vs_floor": 1.24,
+          "median_views": 434.5,
+          "best_views": 733,
+          "best_vs_floor": 1.2,
           "state": "kill"
         }
       }
@@ -27,19 +27,19 @@
         "answer": {
           "posts": 17,
           "median_views": 43,
-          "best_views": 205,
-          "best_vs_floor": 6.83,
+          "best_views": 207,
+          "best_vs_floor": 6.9,
           "state": "double"
         },
         "stamp": {
           "posts": 16,
           "median_views": 30.0,
-          "best_views": 928,
-          "best_vs_floor": 30.93,
+          "best_views": 937,
+          "best_vs_floor": 31.23,
           "state": "double"
         }
       }
     }
   },
-  "at": "2026-12-19T00:37:04Z"
+  "at": "2026-12-19T09:20:56Z"
 }
