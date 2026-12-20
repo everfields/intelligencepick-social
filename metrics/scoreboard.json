@@ -1,45 +1,45 @@
 {
   "networks": {
     "tiktok": {
-      "posts_with_numbers": 33,
-      "floor": 609.0,
+      "posts_with_numbers": 34,
+      "floor": 451.0,
       "formats": {
         "answer": {
           "posts": 18,
           "median_views": 626.5,
           "best_views": 670,
-          "best_vs_floor": 1.1,
+          "best_vs_floor": 1.49,
           "state": "kill"
         },
         "stamp": {
-          "posts": 15,
-          "median_views": 617,
+          "posts": 16,
+          "median_views": 275.5,
           "best_views": 733,
-          "best_vs_floor": 1.2,
+          "best_vs_floor": 1.63,
           "state": "kill"
         }
       }
     },
     "youtube": {
-      "posts_with_numbers": 35,
-      "floor": 31.0,
+      "posts_with_numbers": 37,
+      "floor": 27.5,
       "formats": {
         "answer": {
           "posts": 19,
           "median_views": 36,
-          "best_views": 209,
-          "best_vs_floor": 6.74,
+          "best_views": 210,
+          "best_vs_floor": 7.64,
           "state": "double"
         },
         "stamp": {
-          "posts": 16,
-          "median_views": 39.5,
+          "posts": 18,
+          "median_views": 31.0,
           "best_views": 948,
-          "best_vs_floor": 30.58,
+          "best_vs_floor": 34.47,
           "state": "double"
         }
       }
     }
   },
-  "at": "2026-12-20T12:29:34Z"
+  "at": "2026-12-20T19:22:26Z"
 }
