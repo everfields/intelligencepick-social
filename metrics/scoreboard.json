@@ -13,7 +13,7 @@
         },
         "stamp": {
           "posts": 15,
-          "median_views": 257,
+          "median_views": 275,
           "best_views": 733,
           "best_vs_floor": 1.38,
           "state": "kill"
@@ -27,8 +27,8 @@
         "answer": {
           "posts": 19,
           "median_views": 36,
-          "best_views": 208,
-          "best_vs_floor": 6.71,
+          "best_views": 209,
+          "best_vs_floor": 6.74,
           "state": "double"
         },
         "stamp": {
@@ -41,5 +41,5 @@
       }
     }
   },
-  "at": "2026-12-19T23:54:23Z"
+  "at": "2026-12-20T05:12:27Z"
 }
