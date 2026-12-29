@@ -40,6 +40,11 @@
       "sent_at": "2026-12-03T16:50:15Z",
       "title": "youtube: 0.0 days of posts left"
     },
+    "silent-pinterest": {
+      "cleared": false,
+      "sent_at": "2026-12-29T14:14:19Z",
+      "title": "pinterest: no post in 7 days"
+    },
     "unread-pinterest": {
       "cleared": true,
       "cleared_at": "2026-12-16T03:12:13Z",
