@@ -45,6 +45,11 @@
       "sent_at": "2026-12-31T17:34:21Z",
       "title": "pinterest: no post in 7 days"
     },
+    "silent-tiktok": {
+      "cleared": false,
+      "sent_at": "2026-12-31T17:54:19Z",
+      "title": "tiktok: no post in 7 days"
+    },
     "silent-youtube": {
       "cleared": false,
       "sent_at": "2026-12-31T17:34:21Z",
